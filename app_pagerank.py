@@ -23,7 +23,22 @@ from scipy.sparse import csr_matrix
 
 st.set_page_config(page_title="Web Crawler & PageRank", page_icon="🕸️", layout="wide")
 
-VIEWER_DIR = Path(__file__).parent / "viewer"
+BASE_DIR = Path(__file__).resolve().parent
+D3_CDN = "https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"
+
+
+def find_viewer_dir():
+    """Cari folder viewer (index.html, style.css, app.js) di beberapa lokasi umum."""
+    candidates = [BASE_DIR / "viewer", BASE_DIR / "web-viewer",
+                  BASE_DIR / "graph" / "web-viewer", BASE_DIR / "graph" / "viewer",
+                  BASE_DIR.parent / "viewer", BASE_DIR.parent / "web-viewer"]
+    for c in candidates:
+        if all((c / f).exists() for f in ("index.html", "style.css", "app.js")):
+            return c
+    return None
+
+
+VIEWER_DIR = find_viewer_dir()
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; PageRankCrawler/1.0; student-project)"}
 SKIP_EXT = (".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".ico", ".pdf", ".zip", ".rar", ".gz",
             ".mp3", ".mp4", ".avi", ".mov", ".css", ".js", ".xml", ".json", ".doc", ".docx", ".xls",
@@ -254,8 +269,11 @@ def analyze(edges, depth_items, level, damping, viewer_nodes):
 # ============================================================================ Viewer (HTML/CSS/JS tertanam)
 @st.cache_resource
 def viewer_assets():
-    names = {"html": "index.html", "css": "style.css", "js": "app.js", "d3": "vendor/d3.min.js"}
-    return {k: (VIEWER_DIR / v).read_text(encoding="utf-8") for k, v in names.items()}
+    names = {"html": "index.html", "css": "style.css", "js": "app.js"}
+    assets = {k: (VIEWER_DIR / v).read_text(encoding="utf-8") for k, v in names.items()}
+    d3_file = VIEWER_DIR / "vendor" / "d3.min.js"
+    assets["d3"] = d3_file.read_text(encoding="utf-8") if d3_file.exists() else None   # None -> pakai CDN
+    return assets
 
 
 def build_viewer_html(data):
@@ -263,7 +281,8 @@ def build_viewer_html(data):
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     html = a["html"]
     html = html.replace('<link rel="stylesheet" href="style.css">', f"<style>{a['css']}</style>")
-    html = html.replace('<script src="vendor/d3.min.js"></script>', f"<script>{a['d3']}</script>")
+    d3_tag = f"<script>{a['d3']}</script>" if a["d3"] else f'<script src="{D3_CDN}"></script>'
+    html = html.replace('<script src="vendor/d3.min.js"></script>', d3_tag)
     html = html.replace('<script src="app.js"></script>',
                         f"<script>window.__GRAPH_DATA__={payload};</script><script>{a['js']}</script>")
     return html
@@ -273,8 +292,13 @@ def build_viewer_html(data):
 st.title("🕸️ Web Crawling & Analisis PageRank")
 st.caption("Crawl tautan antarwebsite, bentuk graph, lalu hitung website yang paling berpengaruh dengan PageRank.")
 
-if not (VIEWER_DIR / "index.html").exists():
-    st.error(f"Folder viewer tidak ditemukan: `{VIEWER_DIR}`. Salin folder `viewer/` ke samping file ini.")
+if VIEWER_DIR is None:
+    st.error("Folder viewer tidak ditemukan. Pastikan folder yang berisi `index.html`, `style.css`, dan `app.js` "
+             "ada di repository (misalnya `viewer/` atau `graph/web-viewer/`) dan sudah di-push ke GitHub.")
+    st.stop()
+if "__GRAPH_DATA__" not in (VIEWER_DIR / "app.js").read_text(encoding="utf-8"):
+    st.error(f"File viewer di `{VIEWER_DIR.relative_to(BASE_DIR)}` adalah versi lama. Ganti `index.html`, `app.js`, "
+             "dan `style.css` dengan versi terbaru lalu push ulang.")
     st.stop()
 
 with st.sidebar:
