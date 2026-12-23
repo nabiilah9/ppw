@@ -1,0 +1,981 @@
+﻿doc_id,kategori,node,textrank,pagerank_networkx(x n),jumlah_tetangga,kalimat,peringkat
+0,finance,S0,1.5593,1.5592,9,Menteri Keuangan Suahasil Nazara mengungkapkan sederet pelaku usaha dalam negeri yang dirugikan akibat masuknya pakaian bekas impor ilegal.,2
+0,finance,S1,1.2951,1.295,8,Dampaknya dirasakan mulai dari industri benang hingga tukang jahit.,6
+0,finance,S2,2.057,2.057,11,"Suahasil mengatakan, masuknya pakaian bekas impor ilegal menyebabkan permintaan terhadap produk industri benang dan kain dalam negeri berkurang.",1
+0,finance,S3,0.9036,0.9037,4,"Pasalnya, barang yang masuk ke Indonesia sudah berupa pakaian jadi.",14
+0,finance,S4,1.173,1.1729,5,"Pertama, industri benang sudah pasti berkurang permintaannya.",8
+0,finance,S5,0.7521,0.7521,5,"Baju sudah jadi, tidak perlu beli benang di Indonesia.",17
+0,finance,S6,1.113,1.1129,5,Industri kain akan berkurang permintaannya.,10
+0,finance,S7,0.9338,0.9338,7,"Kenapa mesti beli kain di Indonesia, kalau sudah ada yang diimpor secara ilegal?"" kata Suahasil dalam konferensi pers di Kantor Pusat Bea Cukai, Jakarta, Rabu (23/12/2026).",13
+0,finance,S8,1.0682,1.0682,5,"Selain itu, dampaknya turut dirasakan pelaku usaha kancing, konveksi hingga penjahit lokal.",12
+0,finance,S9,0.6544,0.6544,3,"Padahal, sebagian besar pelaku usaha tersebut merupakan usaha mikro, kecil dan menengah (UMKM).",18
+0,finance,S10,0.6418,0.6418,2,"""Bisnis kancing, bisnis konveksi, tukang jahit lokal, dan ini semua, hampir semua seperti tukang jahit, bisnis konveksi, yang sifatnya lokal adalah UMKM Indonesia.",19
+0,finance,S11,0.3191,0.3191,2,"Di sinilah tugas dari teman-teman Bea dan Cukai, menjadi community protector .",21
+0,finance,S12,0.5423,0.5422,3,"Melindungi komunitas Indonesia supaya bisa berusaha, pelaku usaha bisa berusaha dengan baik,"" ujarnya.",20
+0,finance,S13,1.5166,1.5165,9,"Sementara itu, Direktur Jenderal Bea dan Cukai Kementerian Keuangan Djaka Budhi Utama mengatakan kerugian akibat masuknya pakaian bekas impor ilegal dilihat dari dampaknya terhadap perekonomian.",3
+0,finance,S14,1.3238,1.3239,9,"Pasalnya, pakaian bekas termasuk barang yang dilarang untuk diimpor.",5
+0,finance,S15,1.4609,1.4608,9,Djaka menjelaskan masuknya pakaian bekas impor ilegal dapat memperlambat aktivitas industri tekstil hingga industri bahan baku.,4
+0,finance,S16,1.1643,1.1644,5,Kerugian yang ditimbulkan pun tidak sebatas nilai barang yang diamankan petugas.,9
+0,finance,S17,0.8287,0.8289,2,"""Kalau secara nilai, mungkin nilai yang kita dapat hanya nilai dari potensi ini, nilai ekonomi yang ada di balpres ini.",15
+0,finance,S18,0.2825,0.2825,1,"Tetapi secara keseluruhan kerugian yang diderita oleh negara adalah dari pertumbuhan ataupun kegiatan ekonomi yang ada di Indonesia,"" jelasnya.",22
+0,finance,S19,1.278,1.278,7,Djaka melaporkan pihaknya telah melakukan 577 kali penindakan terhadap impor ilegal pakaian bekas atau balpres sepanjang 2026 hingga 20 Desember.,7
+0,finance,S20,0.2412,0.2412,1,Jumlah penindakan tersebut meningkat 68% dibandingkan tahun lalu.,23
+0,finance,S21,0.779,0.779,6,"Terbaru, Bea Cukai Tanjung Priok bersama Polres Pelabuhan Tanjung Priok mengamankan 10 kontainer berisi 2.720 bal pakaian bekas yang diduga berasal dari impor ilegal.",16
+0,finance,S22,1.1124,1.1126,4,"Nilai barang tersebut diperkirakan mencapai Rp 21,76 miliar.",11
+1,finance,S0,1.3161,1.3605,8,"Menteri Kelautan dan Perikanan (MKP) Sakti Wahyu Trenggono merespons kepadatan kapal nelayan di Pelabuhan Muara Angke, Jakarta Utara.",5
+1,finance,S1,1.277,1.3202,9,"Trenggono memastikan penumpukan kapal tersebut bukan disebabkan lamanya proses perizinan, melainkan faktor cuaca buruk.",8
+1,finance,S2,0.9793,1.0123,7,"""Kapal nelayan di Muara Angke yang padat, ini menurut saya karena bulan-bulannya juga bulan yang kalau melaut ombaknya sedang tinggi dan seterusnya,"" ujar Trenggono dalam konferensi pers di Gedung Mina Bahari III, Jakarta Pusat, Rabu (23/12/2026).",13
+1,finance,S3,1.4501,1.4991,11,Ia menegaskan tidak ada hambatan dalam pelayanan perizinan kapal nelayan di Kementerian Kelautan dan Perikanan (KKP).,3
+1,finance,S4,0.5437,0.5621,4,"Trenggono menyebut selama seluruh persyaratan dipenuhi sesuai ketentuan yang berlaku, penerbitan izin dipastikan berjalan lancar.",23
+1,finance,S5,0.7359,0.7608,5,"""Tapi, proses perizinan hampir tidak ada masalah karena kita selalu melayani perizinan selama semuanya sesuai dengan ketentuan kita tidak ada masalah.",19
+1,finance,S6,0.5706,0.5899,2,Itu terbukti bisa disampaikan ke saya kalau ada hambatan.,22
+1,finance,S7,0.8498,0.8785,4,"Tidak ada hambatan ada Sesditjen Tangkap di sini, tidak ada untuk hambatan terhadap perizinan,"" beber Trenggono.",16
+1,finance,S8,0.9318,0.9632,5,Trenggono kemudian menceritakan saat Pelabuhan Muara Angke padat pada awal Januari.,15
+1,finance,S9,0.5733,0.5927,3,"Kala itu, pihaknya sempat turun tangan langsung dan membuat alur keluar-masuk kapal tersendat.",21
+1,finance,S10,0.6938,0.7173,6,"Meski pelabuhan tersebut berada di bawah kewenangan Pemerintah Provinsi DKI Jakarta, KKP turut membantu penataan agar aktivitas nelayan kembali lancar.",20
+1,finance,S11,0.15,0.1551,0,"""Bahkan sekali waktu muara angka crowded tidak bisa masuk dan sebagainya, saya hadir itu pelabuhannya Pemerintah Daerah DKI kita selesaikan kita yang atur.",26
+1,finance,S12,0.7798,0.8063,3,Pak Dirjen PSDKP Pak Ipunk yang turun tangan untuk menarik seluruh kapal-kapal itu agar alurnya bisa berjalan dengan baik.,18
+1,finance,S13,0.3383,0.3497,1,"Alhamdulillah semua sudah tertib, sudah berjalan dengan baik,"" jelasnya.",25
+1,finance,S14,1.3083,1.3524,9,"Sebelumnya, puluhan kapal nelayan terlihat menumpuk dan berdesakan di kawasan Pelabuhan Muara Angke, Jakarta Utara, Rabu (23/12).",6
+1,finance,S15,1.7448,1.8039,10,"Dikutip dari detikFoto , penumpukan kapal nelayan ini dipengaruhi dua faktor utama, yakni kondisi cuaca buruk dan masa berlaku Surat Izin Penangkapan Ikan (SIPI) yang akan berakhir secara bersamaan.",1
+1,finance,S16,1.1822,1.2222,10,Cuaca buruk yang melanda perairan membuat sejumlah nelayan memilih kembali ke pelabuhan demi menghindari risiko keselamatan saat melaut.,9
+1,finance,S17,1.0251,1.0597,6,Kondisi tersebut menyebabkan semakin banyak kapal bersandar di Muara Angke.,11
+1,finance,S18,1.442,1.4907,9,"Selain faktor cuaca, masa berlaku SIPI sejumlah kapal nelayan juga akan habis pada 31 Desember 2026.",4
+1,finance,S19,1.1712,1.2109,9,Situasi ini membuat sebagian kapal harus menghentikan sementara aktivitas penangkapan ikan hingga proses perizinan kembali diselesaikan.,10
+1,finance,S20,0.8177,0.8454,4,"Dalam beberapa tahun terakhir, masa berlaku SIPI diketahui hanya satu tahun.",17
+1,finance,S21,1.0,1.0338,6,Kebijakan tersebut berbeda dengan periode sebelumnya ketika izin penangkapan ikan dapat berlaku hingga tiga tahun.,12
+1,finance,S22,1.511,1.5621,11,Berakhirnya masa berlaku izin secara bersamaan membuat aktivitas sejumlah kapal nelayan berpotensi terhenti menjelang pergantian tahun.,2
+1,finance,S23,0.5004,0.5173,3,Para nelayan perlu memastikan kelengkapan administrasi sebelum kembali melaut.,24
+1,finance,S24,0.9546,0.9868,7,"Di sisi lain, keterbatasan lahan tambat dan parkir kapal di kawasan Muara Angke turut memperparah kondisi penumpukan.",14
+1,finance,S25,1.3031,1.3472,10,Kapal yang kembali akibat cuaca buruk harus berbagi ruang dengan kapal lain yang sedang menunggu pengurusan izin.,7
+2,finance,S0,2.5562,2.6307,16,Menteri Keuangan Suahasil Nazara mengungkapkan pakaian bekas impor ilegal hasil penindakan Direktorat Jenderal Bea dan Cukai (DJBC) bisa dimanfaatkan sebagai bahan bakar Pembangkit Listrik Tenaga Uap (PLTU).,1
+2,finance,S1,1.0714,1.1029,4,"Hal ini sudah dilakukan di Karimun, Kepulauan Riau.",10
+2,finance,S2,1.9411,1.9976,13,"Suahasil mengatakan sebagian pakaian bekas impor ilegal yang diamankan DJBC di berbagai wilayah Indonesia telah dimusnahkan, salah satu caranya dengan memanfaatkan pakaian tersebut sebagai bahan bakar PLTU yang biasanya menggunakan batu bara.",5
+2,finance,S3,1.1026,1.1347,9,"""Di Karimun, sebagian dari baju bekas ini, baju yang betul-betul ilegal ini, dapat digunakan sebagai, dimasukkan ke dalam pembakaran PLTU.",8
+2,finance,S4,0.7464,0.7681,2,"PLTU kita tahu, pembangkit tenaga listrik, pembangkit listrik tenaga uap.",18
+2,finance,S5,1.0117,1.0412,8,Masukin baju aja yang ilegal sebagai bahan bakarnya.,11
+2,finance,S6,0.3887,0.4,3,"Bisa,"" kata Suahasil dalam konferensi pers di Kantor Pusat DJBC, Jakarta Timur, Rabu (23/12/2026).",25
+2,finance,S7,2.22,2.2846,12,"Meski begitu, Suahasil menjelaskan pakaian bekas impor ilegal tidak bisa langsung digunakan sebagai bahan bakar PLTU.",4
+2,finance,S8,0.8801,0.9058,4,"Mengingat standardisasi mesin pembangkit listrik, pakaian tersebut harus melalui proses pengolahan terlebih dahulu.",13
+2,finance,S9,0.6972,0.7176,3,"""Jadi kalau mau dilakukan seperti itu, ya harus ada proses sebelumnya.",20
+2,finance,S10,0.3056,0.3145,1,"Termasuk memisahkan mana yang katun, mana yang plastik.",27
+2,finance,S11,0.5826,0.5996,3,"Jadi, nggak bisa dimasukkan aja semuanya gitu, karena ada kancingnya, kancingnya ada yang plastik, ada yang dari logam,"" jelasnya.",21
+2,finance,S12,2.2246,2.2894,13,Suahasil mengatakan pihaknya akan terus menjajaki kemungkinan pemanfaatan pakaian bekas impor ilegal sebagai bahan bakar PLTU.,3
+2,finance,S13,0.431,0.4436,3,"Sementara itu, Direktur Jenderal Bea dan Cukai Djaka Budhi Utama menjelaskan keberadaan sejumlah komponen pakaian dapat menyebabkan pembakaran tidak sempurna.",22
+2,finance,S14,0.254,0.2614,1,"""Kemudian untuk yang dibakar, ya pastinya sebelum dibakar, kita lakukan pengolahan dulu.",29
+2,finance,S15,0.8837,0.9094,7,"Karena dari, contohnya PLN, PLTU yang menerima bahan bakar ini, tidak akan terima ketika masih ada kandungan-kandungan seperti misalnya ada ritsleting, kemudian ada kancingnya, yang akan berakibat pada pembakaran yang tidak sempurna,"" terang Djaka.",12
+2,finance,S16,0.8385,0.863,5,"Berdasarkan laporan Kanwil Khusus Bea Cukai Kepulauan Riau, sebanyak 1.730 balpres hasil tegahan 2022 yang telah berkekuatan hukum tetap dimusnahkan di PLTU Karimun pada 2026.",14
+2,finance,S17,0.7932,0.8165,3,Pemusnahan dilakukan bersama Kejaksaan Tinggi Kepulauan Riau dan Kejaksaan Negeri Karimun.,17
+2,finance,S18,2.2901,2.3568,11,"Selain dimanfaatkan sebagai bahan bakar PLTU, pakaian bekas impor ilegal juga bisa disumbangkan kepada masyarakat.",2
+2,finance,S19,0.4288,0.4413,2,Ia telah meminta jajarannya mempelajari kemungkinan tersebut.,23
+2,finance,S20,0.7986,0.8219,5,"""Kita juga eksplorasi kemungkinan untuk disumbangkan.",16
+2,finance,S21,0.3183,0.3276,1,"Ini saya minta untuk dipelajari, seperti apa.",26
+2,finance,S22,1.0804,1.1119,8,"Karena kita tidak mau menyumbangkan barang bekas yang berbahaya,"" kata Suahasil.",9
+2,finance,S23,0.7426,0.7642,5,"Suahasil mengatakan Kementerian Keuangan sebelumnya pernah menyumbangkan barang hasil penindakan penyelundupan, salah satunya karpet masjid yang dibersihkan terlebih dahulu sebelum disumbangkan.",19
+2,finance,S24,1.7055,1.7552,11,"Meski demikian, Suahasil mengingatkan adanya risiko kesehatan apabila pakaian bekas impor ilegal disumbangkan kepada masyarakat.",6
+2,finance,S25,0.2621,0.2697,1,"Pasalnya, belum diketahui secara pasti apakah pakaian tersebut mengandung bibit penyakit, virus maupun bakteri.",28
+2,finance,S26,0.8168,0.8406,7,"Selain itu, lamanya waktu pengiriman hingga penyimpanan pakaian bekas di pelabuhan juga tidak diketahui.",15
+2,finance,S27,1.2044,1.2394,8,"Atas pertimbangan kesehatan masyarakat, pemusnahan masih menjadi pilihan utama dalam menangani pakaian bekas impor ilegal.",7
+2,finance,S28,0.4238,0.4362,3,"""Nah, untuk baju bekas ini, tentu teman-teman melihat ini sudah bisa melihat ada risiko-risiko.",24
+2,finance,S29,0.15,0.1544,0,"Tentu harus kita jaga masyarakat kita supaya terjaga kesehatannya, karena itulah aktivitas paling awal adalah dimusnahkan,"" tutupnya.",30
+3,finance,S0,1.292,1.292,5,Kementerian Energi dan Sumber Daya Mineral (ESDM) mengungkapkan sebanyak 69 dari total 128 cekungan sedimen migas di Indonesia belum dieksplorasi.,4
+3,finance,S1,0.6085,0.6085,2,Sejauh ini baru 20 cekungan sedimen saja yang sudah mulai diolah dan bahkan berproduksi.,9
+3,finance,S2,1.6202,1.6202,4,"Direktur Pembinaan Usaha Hulu Minyak dan Gas Bumi Kementerian ESDM Diyan Wahyudi mengatakan bahwa dari 20 cekungan yang berproduksi itu memiliki cadangan terbukti sebesar 2,25 miliar barel minyak dan 33,9 triliun kaki kubik (TCF) gas bumi.",1
+3,finance,S3,0.3596,0.3596,1,Pihaknya menduga dari 69 cekungan yang belum tergarap tadi kemungkinan potensi migasnya jauh lebih besar.,10
+3,finance,S4,1.4438,1.4438,3,"""Dari 20 cekungan produksi tersebut, saat ini kita memiliki cadangan terbukti sebesar 2,25 miliar barel minyak dan 33,9 triliun kaki kubik (TCF) gas bumi,"" ujar Diyan dalam keterangan tertulis, Rabu (23/12/2026).",3
+3,finance,S5,1.586,1.586,5,Diyan mengatakan pemerintah terus mendorong eksplorasi untuk meningkatkan produksi migas nasional.,2
+3,finance,S6,1.029,1.029,4,Hal ini diperlukan untuk mengantisipasi penurunan produksi alamiah dari lapangan migas yang sudah beroperasi.,8
+3,finance,S7,1.1683,1.1683,4,"Untuk itu, pemerintah menyiapkan tiga strategi utama, yakni optimalisasi produksi lapangan yang aktif produksi melalui penerapan teknologi, reaktivasi 9.453 sumur tidak aktif, serta peningkatan eksplorasi untuk menemukan cadangan baru.",6
+3,finance,S8,0.2993,0.2993,1,"Strategi tersebut didukung perbaikan iklim investasi melalui fleksibilitas skema kontrak, pemberian insentif, serta penyederhanaan regulasi dan perizinan.",11
+3,finance,S9,1.0453,1.0453,5,"Pada 2026, investasi hulu migas ditargetkan mencapai US$ 18,87 miliar.",7
+3,finance,S10,0.2977,0.2977,1,"""Untuk menjaga momentum ini, pemerintah telah menyiapkan lebih dari 60 wilayah kerja (WK) yang akan ditawarkan dari periode 2025 lalu hingga 2027 mendatang.",12
+3,finance,S11,1.2504,1.2504,5,"Sejak perbaikan fiskal pada 2021, sebanyak 51 WK migas baru telah ditandatangani,"" jelas Diyan.",5
+4,finance,S0,1.2734,1.2734,7,Presiden Prabowo Subianto mengizinkan para menteri Kabinet Merah Putih untuk libur akhir tahun.,3
+4,finance,S1,0.5366,0.5366,2,"Meski demikian, terdapat syarat selama berlibur yakni harus tetap bisa dihubungi.",10
+4,finance,S2,1.2151,1.2151,6,Awalnya Prabowo mengaku mendapat permohonan libur akhir tahun dari para menteri.,4
+4,finance,S3,0.8683,0.8683,6,Kemudian ia berkelakar bahwa libur hanya boleh dua hari.,9
+4,finance,S4,1.2798,1.2797,6,"""Ini menteri-menteri minta libur akhir tahun.",2
+4,finance,S5,1.1837,1.1836,6,Perlu libur akhir tahun atau tidak?,5
+4,finance,S6,0.2086,0.2086,1,"Bohong,"" kata Prabowo dalam acara Akad Massal 71.000 Unit KPR Rumah Subdisi di Malang, dikutip dari Youtube Sekretariat Presiden, Rabu (23/12/2026).",11
+4,finance,S7,0.9285,0.9284,6,"""Boleh libur, dua hari aja,"" tambah Prabowo.",8
+4,finance,S8,1.5773,1.5773,7,Prabowo kemudian mempersilakan para menteri untuk libur akhir tahun.,1
+4,finance,S9,0.937,0.937,2,"Menurutnya, saat ini sistem kerja sudah fleksibel yang memungkinkan seseorang dari lokasi mana saja (work from anywhere), asalkan tetap bisa dihubungi.",7
+4,finance,S10,0.9918,0.9919,3,"Sekarang work from anywhere, yang penting bisa dihubungi,"" ucap Prabowo.",6
+5,finance,S0,1.0934,1.1396,3,Wakil Presiden (Wapres) Andi Amran Sulaiman menyebut terdapat sekitar 134 ribu pengangguran di Papua.,8
+5,finance,S1,1.2082,1.2591,4,Pemerintah akan mendorong pembangunan industri di wilayah tersebut sekaligus membuka peluang kerja bagi masyarakat lokal.,4
+5,finance,S2,1.4597,1.5212,5,"Menurutnya, Papua punya potensi sumber daya alam yang besar, salah satunya sagu dengan potensi lahan mencapai 3,9 juta hektare (ha).",2
+5,finance,S3,0.7939,0.8273,3,"Ia menuturkan, Presiden telah memerintahkan pembangunan industri untuk mengembangkan potensi tersebut.",14
+5,finance,S4,0.9738,1.015,2,"""Tenaga kerja ada pengangguran di sana 134 ribu orang.",12
+5,finance,S5,0.7818,0.8149,2,"Kalau ini bergerak semua, itu (mengurangi) pengangguran tidak cukup.",15
+5,finance,S6,1.6099,1.6779,6,"Tetapi kita selesaikan dulu persoalan ini di Papua,"" ujar Amran, kata dia di kediamannya, Kalibata, Jakarta Selatan, Rabu (23/12/2026) Dengan sumber daya alam yang kaya, pemerintah ingin masyarakat Papua bukan jadi penonton.",1
+5,finance,S7,0.6702,0.6985,3,"Tetapi, terlibat langsung dalam pengembangan, sehingga sumber daya manusia yang terserap juga dari warga lokal.",18
+5,finance,S8,1.0127,1.0553,3,"Misalnya, kata Amran, penciptaan lapangan kerja bisa melalui pengembangan komoditas kopi dan sagu.",9
+5,finance,S9,0.9597,1.0003,3,"""Kita libatkan, bukan jadi penonton.",13
+5,finance,S10,1.1977,1.2481,4,"Contoh kopi, mereka yang punya.",5
+5,finance,S11,0.776,0.8086,2,"Kita tanam kopi, miliknya mereka.",16
+5,finance,S12,1.1594,1.2082,3,"Kemudian sagu, dia punya sagu.",6
+5,finance,S13,0.15,0.1563,0,"Kita tinggal bangun industrinya,"" tegasnya.",21
+5,finance,S14,1.1117,1.1587,3,"Ia meyakini, pendekatan tersebut diharapkan dapat menggerakkan ekonomi Papua.",7
+5,finance,S15,0.7466,0.7781,2,"Ia ingin pembangunan di wilayah tersebut tidak hanya menciptakan keamanan dan kedamaian, tetapi juga menghadirkan kesejahteraan bagi masyarakat.",17
+5,finance,S16,1.3213,1.3772,4,"Jadi bagaimana melibatkan empowering , kita menggerakkan ekonomi.",3
+5,finance,S17,0.566,0.5899,2,Tapi bersama-sama masyarakatnya menjadi penggerak ekonomi.,19
+5,finance,S18,0.558,0.5816,2,"Jadi damainya bukan di mulut, di lidah.",20
+5,finance,S19,1.0,1.0422,1,Tapi damai sampai di hati.,10
+5,finance,S20,1.0,1.0422,1,"Itulah mimpi kita aman, damai, sejahtera,"" pungkasnya.",11
+6,finance,S0,1.3404,1.3404,9,Menteri Keuangan (Menkeu) Suahasil Nazara meminta negara lain tidak mengirimkan pakaian bekas ke Indonesia.,2
+6,finance,S1,1.1509,1.1509,7,Ia menegaskan impor pakaian bekas merupakan aktivitas ilegal di Indonesia.,7
+6,finance,S2,1.4973,1.4973,10,Suahasil mengatakan pemerintah selama ini telah menelusuri negara asal pakaian bekas yang masuk ke Indonesia.,1
+6,finance,S3,0.9568,0.9568,6,"Namun, jawaban yang kerap diterima pemerintah adalah kegiatan ekspor pakaian bekas diperbolehkan di negara asalnya.",12
+6,finance,S4,0.4026,0.4026,2,"""Ada satu jawaban yang sering disampaikan kepada pemerintah Republik Indonesia.",17
+6,finance,S5,0.8415,0.8415,5,"Jawabannya adalah, kita tahu dari negara mana, katakanlah dari negara A. Negara A-nya mengatakan bahwa, Pak kalau dari negara kami dibawa keluar dari negara kami, itu legal, diperbolehkan,"" kata Suahasil dalam konferensi pers di Kantor Pusat Bea Cukai, Jakarta Timur, Rabu (23/12/2026).",13
+6,finance,S6,0.8289,0.8289,5,Suahasil menegaskan Indonesia melarang impor pakaian bekas yang tertuang dalam Peraturan Menteri Perdagangan (Permendag) Nomor 47 Tahun 2025 tentang Barang yang Dilarang untuk Impor.,14
+6,finance,S7,1.1752,1.1752,6,Suahasil meminta pelaku usaha hingga pemangku kebijakan di negara lain memahami aturan yang berlaku di Indonesia dan meminta masing-masing negara menjaga wilayah perbatasannya.,5
+6,finance,S8,1.2477,1.2477,9,"""Seyogianya semua pihak, baik pelaku usaha maupun kebijakan dari negara lain, mohon untuk memahami bahwa Indonesia tidak bisa mengimpor pakaian bekas.",4
+6,finance,S9,0.4677,0.4677,2,"Mohon kita menjaga perbatasan kita masing-masing,"" tegasnya.",16
+6,finance,S10,1.1179,1.1179,7,"Suahasil menjelaskan larangan impor pakaian bekas bertujuan melindungi perekonomian dan pelaku usaha dalam negeri, di antaranya UMKM konveksi, penjahit, hingga industri tekstil, benang dan kain.",8
+6,finance,S11,0.9732,0.9732,6,"""Yaitu melindungi perekonomian Indonesia, melindungi pelaku usaha Indonesia, termasuk UMKM-UMKM yang perusahaan menjahit, konveksi, para penjahit, industri tekstil, industri benang, industri kain,"" tuturnya Hingga 20 Desember 2026, Direktorat Jenderal Bea dan Cukai (DJBC) telah melakukan 577 kali penindakan terhadap pakaian bekas impor ilegal di seluruh Indonesia.",11
+6,finance,S12,1.3062,1.3062,3,"Dari ratusan penindakan tersebut, sebanyak 12.260 balpres berhasil diamankan.",3
+6,finance,S13,1.151,1.1511,2,Suahasil memperkirakan setiap balpres memiliki bobot sekitar 100 kilogram (kg).,6
+6,finance,S14,0.9924,0.9924,2,"Dengan demikian, total berat barang yang diamankan mencapai sedikitnya 1.200 ton.",10
+6,finance,S15,1.0547,1.0547,2,"""Tadi saya minta di luar ditimbang, dan tadi dapat timbangannya 98 kilogram satu balpres ini.",9
+6,finance,S16,0.4957,0.4957,1,"Jadi Anda bisa kalikan, kira-kira ini nanti totalnya adalah tidak kurang dari 1.200 ton,"" tutup Suahasil.",15
+7,finance,S0,1.6517,1.6517,6,Presiden Prabowo Subianto mengaku bangga bisa menjadi kepala negara Indonesia.,1
+7,finance,S1,0.4571,0.4572,1,Meski dalam pekerjaannya terdapat banyak gangguan.,11
+7,finance,S2,0.5707,0.5707,1,"""Saya merasa sekarang bangga jadi Presiden Republik Indonesia.",8
+7,finance,S3,0.7057,0.7057,2,"Ada gangguan, ada,"" kata Prabowo dalam acara Akad Massal 71.000 Unit KPR Rumah Subdisi di Malang, dikutip dari Youtube Sekretariat Presiden, Rabu (23/12/2026).",7
+7,finance,S4,1.5658,1.5658,6,Prabowo menyebut banyak pihak yang mengganggu karena negara Indonesia besar dan kaya.,2
+7,finance,S5,0.9713,0.9713,2,Ia mengklaim banyak pihak yang mau merampok kekayaan Indonesia.,6
+7,finance,S6,0.5418,0.5418,1,"""Negara sebesar kita ratusan tahun diganggu kok karena kita besar, karena kita kaya.",10
+7,finance,S7,1.515,1.515,5,"Banyak yang iri sama Indonesia, banyak yang mau merampok kekayaan Indonesia,"" ucap Prabowo.",3
+7,finance,S8,1.4698,1.4698,4,"Oleh karena itu, Prabowo meminta para pemimpin dan tokoh-tokoh di Indonesia untuk kompak dan bekerja sama.",4
+7,finance,S9,0.9906,0.9906,1,"""Para pemimpin dan ini tokoh-tokoh kita harus kompak, harus kerja sama.",5
+7,finance,S10,0.5605,0.5605,3,"Berbeda nggak ada masalah,"" imbuh Prabowo.",9
+8,finance,S0,1.477,1.5599,8,Menteri Kelautan dan Perikanan (MKP) Sakti Wahyu Trenggono membeberkan progres pembangunan Kampung Nelayan Merah Putih (KNMP).,3
+8,finance,S1,1.6588,1.7518,8,Sebanyak 5.000 KNMP ditargetkan dapat beroperasi pada akhir 2029.,1
+8,finance,S2,1.6356,1.7273,8,"Trenggono mengatakan dari pertengahan 2025 hingga 2026, pembangunan 100 KNMP sudah selesai dan menuju tahap operasional.",2
+8,finance,S3,1.3903,1.4682,6,"Sementara itu, sebanyak 1.269 KNMP masih dalam proses konstruksi.",4
+8,finance,S4,1.018,1.0751,4,"""Ini harapannya akhir Februari 2027 seluruhnya bisa selesai.",7
+8,finance,S5,0.6468,0.683,2,Lalu Juli 2027 harapannya sudah bisa beroperasi.,11
+8,finance,S6,0.5256,0.555,2,"Itu totalnya 1.269 plus 100 jadi 1.369 lokasi,"" ujar Trenggono dalam konferensi pers di Gedung Mina Bahari IV Kementerian Kelautan dan Perikanan, Jakarta Pusat, Rabu (23/12/2026).",13
+8,finance,S7,1.2371,1.3065,6,"Lebih lanjut, pada 2027, Trenggono menyebut ada 2.000 lokasi tambahan yang akan dibidik untuk dibangun KNMP.",6
+8,finance,S8,0.5905,0.6236,3,"Namun, ribuan lokasi tersebut dalam proses survei yang melibatkan perguruan tinggi, pemerintah daerah, hingga lembaga swadaya masyarakat demi memastikan desain KNMP sesuai kebutuhan masyarakat.",12
+8,finance,S9,0.5185,0.5476,2,Ia menargetkan pembangunan ribuan titik baru ini mulai dapat dilaksanakan pada Mei 2027.,14
+8,finance,S10,1.3153,1.3891,5,"""Ini sekarang sedang proses mudah-mudahan harapan kita akhir April sudah terdeteksi dan sudah selesai desainnya sehingga Mei sudah mulai pembangunan proses berikutnya dari target sebanyak 5.000 titik yang diharapkan selesai akhir 2029,"" beber ia.",5
+8,finance,S11,0.8911,0.9412,4,Trenggono memastikan program tersebut merupakan arahan langsung dari Presiden Prabowo Subianto untuk memperbaiki serta meningkatkan kesejahteraan nelayan.,8
+8,finance,S12,0.8369,0.8839,3,"""Ada 12.900 desa pesisir dan 2.910 desa nelayan yang 100% mereka nelayan.",9
+8,finance,S13,0.7883,0.8326,3,"Dengan jumlah nelayan 3,2 juta orang.",10
+8,finance,S14,0.15,0.1584,0,"Ini tersebar tidak hanya di pesisir pulau-pulau besar, tapi juga pulau-pulau kecil terluar dan sulit dijangkau itu mereka hidupnya di sana.",16
+8,finance,S15,0.4702,0.4966,2,"Ini yang diperintahkan Bapak Presiden untuk dikoreksi diperbaiki,"" terang Trenggono.",15
+9,finance,S0,1.2157,1.3083,9,PT Perusahaan Gas Negara (PGN) dan PT Pertamina Gas (Pertagas) bakal digabung menjadi satu perusahaan atau merger .,4
+9,finance,S1,1.0011,1.0774,8,Keduanya akan membentuk sebuah perusahaan gas besar terintegrasi di Indonesia.,6
+9,finance,S2,0.15,0.1614,0,Rencana ini disampaikan oleh Kepala BP BUMN sekaligus COO Danantara Dony Oskaria dalam pertemuan dengan jajaran direksi PT Pertamina (Persero) di Wisma Danantara.,12
+9,finance,S3,1.2664,1.3629,9,"Dony menyampaikan konsolidasi tersebut diarahkan untuk membentuk satu perusahaan gas yang dapat menjadi penggerak pengembangan sektor gas nasional, sekaligus menyusun peta jalan pengelolaan gas ke depan.",3
+9,finance,S4,1.2869,1.385,9,"""Intinya kita ingin punya satu saja perusahaan gas yang diharapkan itu menjadi perusahaan gas negara membangun road map gas kita,"" ujar Dony dalam keterangan tertulis, Rabu (23/12/2026).",2
+9,finance,S5,0.8302,0.8935,8,"Melalui konsolidasi ini, pengelolaan bisnis gas di lingkungan Pertamina diharapkan dapat terintegrasi dalam satu entitas.",8
+9,finance,S6,0.8984,0.9668,8,Perusahaan tersebut nantinya akan menjalankan peran utama dalam distribusi dan penyediaan gas untuk memenuhi kebutuhan masyarakat serta sektor industri.,7
+9,finance,S7,1.2004,1.292,9,"""Namanya perusahaan gas negara, itu kan mestinya yang melakukan distribusi dan penyediaan gas,"" ujar Dony.",5
+9,finance,S8,0.8025,0.8636,9,"Dony menjelaskan, PGN ke depan diharapkan lebih berfokus pada pengembangan bisnis hilir atau downstream , khususnya distribusi gas, dibandingkan kegiatan hulu atau upstream .",9
+9,finance,S9,0.3479,0.3744,3,"Untuk mendukung hal tersebut, PGN juga telah mengembangkan model distribusi berbasis klaster yang saat ini tengah diuji coba.",11
+9,finance,S10,0.8024,0.8636,10,Model ini diharapkan dapat menjadi pendekatan dalam mengoptimalkan penyaluran gas sesuai kebutuhan di berbagai wilayah.,10
+9,finance,S11,1.3482,1.451,10,"""Konsolidasi PGN dan Pertagas diharapkan dapat memperkuat peran perusahaan gas nasional dalam mengembangkan infrastruktur dan memperluas distribusi gas secara lebih terintegrasi, sekaligus mendukung pemenuhan kebutuhan energi masyarakat dan industri,"" terangnya.",1
+10,finance,S0,1.0482,1.0482,4,"Bursa Efek Indonesia (BEI) resmi membuka perdagangan efek PT Waskita Karya (Persero) Tbk (WSKT) sejak sesi pra-pembukaan hari ini, Rabu (23/12/2026).",6
+10,finance,S1,1.0876,1.0876,5,Hal ini dilakukan menyusul persetujuan restrukturisasi atas empat obligasi dan dipenuhinya kewajiban pembayaran kepada pihak lain termasuk pemegang obligasi WSKT03A.,4
+10,finance,S2,1.0568,1.0568,6,"Mengutip pengumuman BEI, WSKT dinilai telah memperbaiki kondisi kelangsungan usahanya (going concern) yang sebelumnya menjadi salah satu penyebab penghentian sementara perdagangan saham selama tiga tahun terakhir.",5
+10,finance,S3,0.6019,0.6019,2,Adapun suspensi perseroan berlangsung sejak pada 8 Mei 2023.,12
+10,finance,S4,0.9896,0.9896,4,"""Perseroan telah memperbaiki kondisi going concern yang menjadi penyebab suspensi Perseroan.",9
+10,finance,S5,1.275,1.275,5,"Atas hal tersebut maka Bursa memutuskan untuk melakukan pencabutan penghentian sementara perdagangan efek saham PT Waskita Karya (Persero) Tbk (WSKT) di seluruh pasar terhitung sejak sesi pra-pembukaan perdagangan efek pada hari Rabu, 23 Desember 2026,"" tulis pengumuman BEI, Rabu (23/12/2026).",2
+10,finance,S6,0.9953,0.9953,6,"Sebagai informasi, empat kewajiban keuangan WSKT yang direstrukturisasi adalah WSKT03BCN4, WSKT04CN1, WSKT03BCN2, dan WSKT03BCN3.",7
+10,finance,S7,1.2825,1.2825,7,WSKT sebelumnya telah mengajukan sejumlah permohonan dan menyampaikan perubahan terkait Obligasi Berkelanjutan III Tahap IV Tahun 2019.,1
+10,finance,S8,0.6133,0.6133,4,"Hal ini mencakup perubahan profil obligasi, perhitungan kupon, serta perjanjian perwaliamanatan.",11
+10,finance,S9,1.0965,1.0965,6,"Kemudian pada 7 Desember 2026, WSKT mengajukan permohonan pencabutan suspensi saham.",3
+10,finance,S10,0.9634,0.9634,5,Perseroan juga telah menyampaikan informasi mengenai skema restrukturisasi kepada pemegang obligasi serta ringkasan hasil Rapat Umum Pemegang Obligasi (RUPO).,10
+10,finance,S11,0.9899,0.9899,6,"Perubahan tersebut juga tercermin dalam pengumuman Kustodian Sentral Efek Indonesia (KSEI) pada 15 Desember 2026 mengenai perubahan tanggal jatuh tempo, jadwal pembayaran bunga, dan tingkat bunga Obligasi Berkelanjutan III Waskita Karya Tahap IV Tahun 2019 Seri B. ""Bursa meminta kepada seluruh pihak yang berkepentingan untuk selalu memperhatikan keterbukaan informasi yang disampaikan oleh Perseroan,"" tutup BEI.",8
+11,finance,S0,1.5449,1.61,14,Kementerian Pekerjaan Umum (PU) melalui Badan Pengatur Jalan Tol (BPJT) menyiapkan pengoperasian rest area atau Tempat Istirahat dan Pelayanan (TIP) KM 43A dan KM 68A Tol Tangerang-Merak sebagai buffer zone untuk mengurai kepadatan kendaraan menuju Pelabuhan Merak.,3
+11,finance,S1,0.9817,1.0231,11,Langkah ini dilakukan untuk mengantisipasi lonjakan volume lalu lintas selama libur Natal 2026 dan Tahun Baru 2027 (Nataru).,9
+11,finance,S2,0.7137,0.7438,8,"Hal tersebut disampaikan Menteri PU Dody Hanggodo usai mengecek langsung kondisi ruas Tol Tangerang-Merak KM 38 di Kecamatan Balaraja, Kabupaten Tangerang, Banten, Selasa (22/12/2026).",16
+11,finance,S3,0.9751,1.0162,11,Dody mengatakan Kementerian PU terus berkomitmen menjaga kelancaran arus lalu lintas selama Nataru dengan meningkatkan layanan infrastruktur jalan.,10
+11,finance,S4,0.874,0.9108,11,"""Pengaturan buffer zone di jalan tol ini dilakukan melalui koordinasi intensif antara BPJT, BUJT, operator pelabuhan, serta kepolisian lalu lintas agar distribusi kendaraan menuju pelabuhan dapat berjalan lebih tertib dan tidak menimbulkan antrean panjang,"" kata Dody dalam keterangan tertulis, Rabu (23/12/2026).",13
+11,finance,S5,1.6075,1.6754,16,"Sementara itu, Kepala BPJT Ni Komang Rasminiati menjelaskan bahwa pengoperasian kedua rest area tersebut disiapkan untuk mengantisipasi lonjakan kendaraan sekaligus menjaga kelancaran arus lalu lintas di sepanjang Jalan Tol Tangerang-Merak.",1
+11,finance,S6,0.7476,0.7791,8,"""Untuk Tempat Istirahat dan Pelayanan (TIP) atau rest area, khususnya TIP KM 43A dan KM 68A, akan difungsikan sebagai buffer zone atau delaying system untuk mengantisipasi lonjakan kendaraan serta menghindari terjadinya penumpukan di Pelabuhan Merak,"" ujar Komang.",15
+11,finance,S7,1.4262,1.4864,14,"Komang juga memastikan kesiapan Jalan Tol Tangerang-Merak sepanjang 72,45 kilometer dalam menghadapi libur Nataru 2026/2027.",4
+11,finance,S8,1.5541,1.6196,16,"Berdasarkan hasil peninjauan langsung dari Gerbang Tol Cikupa menuju Merak, seluruh ruas jalan tol dalam kondisi baik dan siap melayani pengguna jalan selama periode Nataru.",2
+11,finance,S9,0.9667,1.0075,12,"""Sesuai arahan Bapak Menteri PU, kita menyiapkan agar perjalanan seluruh pengguna jalan tol, khususnya dalam menghadapi Nataru ini, baik bagi masyarakat yang akan menjalankan ibadah Natal maupun merayakan liburan Tahun Baru, dapat berlangsung dengan selamat, aman, dan nyaman di jalan tol,"" ungkapnya.",11
+11,finance,S10,1.4192,1.4791,15,"Tingkatkan Layanan Jalan Tol Untuk mengoptimalkan layanan transaksi, PT Marga Mandalasakti (MMS) selaku Badan Usaha Jalan Tol (BUJT) Jalan Tol Tangerang-Merak menyiagakan 100 gardu transaksi yang beroperasi penuh selama 24 jam.",5
+11,finance,S11,0.8518,0.8878,9,"Selain itu, sebanyak 20 unit mobile reader disiagakan di gerbang tol untuk mempercepat transaksi ketika terjadi lonjakan kendaraan.",14
+11,finance,S12,0.9,0.9379,11,"Sebanyak enam unit gardu tandem juga disiapkan, khususnya di tiga gerbang tol utama, yakni Cikupa, Cilegon Timur, dan Merak.",12
+11,finance,S13,0.4495,0.4685,4,"""Dari sisi sumber daya manusia, sebanyak 15 personel transaksi tambahan dikerahkan sehingga total petugas yang disiagakan di seluruh gerbang tol mencapai 169 personel.",19
+11,finance,S14,0.15,0.1563,0,"Fasilitas pengisian ulang saldo uang elektronik juga disediakan untuk mengantisipasi kendala transaksi akibat kekurangan saldo,"" jelasnya.",21
+11,finance,S15,0.621,0.6472,7,"Sementara itu, untuk mendukung layanan lalu lintas, disiapkan tujuh unit kendaraan Patroli Jalan Raya (PJR), tujuh unit kendaraan patroli, satu unit kendaraan penyelamat (rescue), 15 unit kendaraan derek, dua unit derek besar, serta ambulans.",17
+11,finance,S16,1.1165,1.1636,12,Seluruh kamera pengawas atau CCTV di sepanjang Jalan Tol Tangerang-Merak juga dipastikan berfungsi dengan baik untuk mendukung pemantauan kondisi lalu lintas secara berkelanjutan.,7
+11,finance,S17,0.5227,0.5448,6,"Komang mengatakan Kementerian PU turut menyiagakan tim patching, tim [konfirmasi istilah], dan tim pompa untuk mendukung penanganan gangguan jalan selama periode Nataru.",18
+11,finance,S18,0.2704,0.2819,1,Langkah ini dilakukan untuk mengantisipasi potensi curah hujan tinggi pada Desember 2026 hingga Januari 2027.,20
+11,finance,S19,1.05,1.0943,13,"Untuk mendukung kenyamanan pengguna jalan dan mengantisipasi kepadatan pengunjung di rest area, sebanyak 10 unit toilet portabel juga ditambahkan di sepanjang jalur Tangerang-Merak.",8
+11,finance,S20,1.4073,1.4667,15,"""Melalui berbagai langkah kesiapsiagaan tersebut, Kementerian PU berharap pelayanan Jalan Tol Tangerang-Merak selama Nataru dapat berjalan optimal sekaligus mendukung kelancaran mobilitas masyarakat menuju kawasan wisata maupun Pelabuhan Merak,"" tutupnya.",6
+12,finance,S0,1.3028,1.3028,6,"PT ASDP Indonesia Ferry (Persero) membenarkan adanya benturan kapal KMP Amadea dan KMP Calisha di kawasan Dermaga 2 Pelabuhan Merak, Banten, Selasa (22/12/2026) pukul 21.10 WIB.",6
+12,finance,S1,0.7565,0.7565,4,"Berdasarkan laporan awal, insiden tersebut disinyalir terjadi karena kondisi arus dan cuaca.",14
+12,finance,S2,0.9555,0.9555,5,"Corporate Secretary ASDP, Windy Andale, menjelaskan kejadian tersebut terjadi saat KMP Amadea tengah bermanuver untuk memasuki Dermaga 3.",12
+12,finance,S3,0.6842,0.6842,4,"Namun, kapal mengalami pergeseran yang diduga akibat pengaruh arus dan kondisi cuaca hingga akhirnya bertabrakan dengan KMP Calisha.",15
+12,finance,S4,0.2604,0.2604,1,"""Saat ini, kedua kapal telah berhasil dipisahkan melalui proses penarikan menggunakan bantuan kapal tunda (tugboat),"" ungkap Windy dalam keterangan tertulisnya, Rabu (23/12/2026).",20
+12,finance,S5,1.0559,1.0559,7,"Proses penanganan insiden tersebut dilakukan dengan mempertimbangkan kondisi cuaca, arus laut, serta aspek keselamatan pelayaran.",10
+12,finance,S6,1.4858,1.4858,9,ASDP bersama otoritas pelabuhan dan operator kapal juga terus berkoordinasi untuk memantau situasi dan memastikan kondisi kedua kapal serta fasilitas pelabuhan aman setelah penanganan.,4
+12,finance,S7,1.0526,1.0526,5,"""ASDP berkomitmen untuk terus memantau perkembangan situasi serta menyampaikan informasi lebih lanjut apabila diperlukan.",11
+12,finance,S8,0.4608,0.4609,2,"Keselamatan penumpang, awak kapal, dan seluruh pengguna jasa senantiasa menjadi prioritas utama sesuai prinsip Safety, Security, dan Service (3S),"" jelasnya.",17
+12,finance,S9,1.5979,1.5979,8,"Penumpang Jatuh Pada hari yang sama sekitar pukul 21.50 WIB, seorang penumpang KMP Amadea dilaporkan terjtuh ke laut di kawasan Dermaga 2 Pelabuhan Merak, Banten.",3
+12,finance,S10,1.1266,1.1266,7,Penumpang tersebut terjatuh ke laut dan terbawa arus menuju kawasan Dermaga 7.,9
+12,finance,S11,0.4798,0.4799,2,Kemudian awak kapal melakukan penyelamatan dengan melemparkan alat keselamatan berupa pelampung (lifebuoy).,16
+12,finance,S12,0.7623,0.7623,5,Namun arus yang kuat saat itu menyebabkan penumpang tak berhasil menjangkau pelampung yang dilemparkan.,13
+12,finance,S13,0.3744,0.3744,2,Saat ini tim Basarnas tengah melakukan pencarian di area perairan sesuai arah pergerakan arus.,18
+12,finance,S14,1.8115,1.8115,10,"""PT ASDP Indonesia Ferry menyampaikan keprihatinan mendalam atas insiden seorang penumpang KMP Amadea yang dilaporkan jatuh ke laut di kawasan Dermaga 2 Pelabuhan Merak,"" ungkap Corporate Secretary ASDP Indonesia Ferry, Windy Andale.",1
+12,finance,S15,1.4496,1.4496,7,ASDP bersama otoritas pelabuhan dan pihak terkait terus berkoordinasi untuk mendukung proses pencarian penumpang yang dilaporkan hilang.,5
+12,finance,S16,1.1934,1.1933,6,ASDP juga terus memantau perkembangan situasi di lapangan.,7
+12,finance,S17,1.6663,1.6664,8,"Hingga saat ini, penumpang tersebut masih dalam proses pencarian.",2
+12,finance,S18,0.3434,0.3434,2,"Sementara itu, penyebab kejadian masih didalami lebih lanjut.",19
+12,finance,S19,1.1801,1.1801,8,"""ASDP berharap proses pencarian dapat segera membuahkan hasil dan penumpang dapat ditemukan dalam kondisi selamat,"" pungkasnya.",8
+13,finance,S0,1.8,1.7999,9,Kapal tanker MT Pertamina Halmahera mengangkut 955.675 barel minyak mentah dari Aljazair menuju Indonesia.,2
+13,finance,S1,0.9116,0.9115,8,Minyak tersebut merupakan hasil produksi PT Pertamina International EP (PIEP) dari blok migas Pertamina di negara Afrika Utara itu.,13
+13,finance,S2,0.7319,0.7318,5,"Minyak mentah jenis Saharan Blend tersebut dimuat di Pelabuhan Arzew, Aljazair, pada 8 Desember 2026.",15
+13,finance,S3,0.2312,0.2312,1,Kapal dijadwalkan tiba di Pelabuhan Cilacap pada pertengahan Januari 2027.,24
+13,finance,S4,0.5198,0.5198,3,Pelayaran ini menempuh jarak lebih dari 10.540 mil laut atau sekitar 19.500 kilometer dengan perkiraan waktu perjalanan 34 hari.,20
+13,finance,S5,0.6873,0.6874,3,"Kapal melintasi Laut Mediterania, Selat Gibraltar, Samudra Atlantik, kawasan Tanjung Harapan di Afrika Selatan, hingga Samudra Hindia sebelum memasuki perairan Indonesia.",18
+13,finance,S6,1.1725,1.1725,9,Sebanyak 25 awak kapal yang seluruhnya merupakan warga negara Indonesia bertugas dalam pelayaran tersebut.,9
+13,finance,S7,0.3252,0.3252,1,"Mereka menangani berbagai pekerjaan, mulai dari navigasi hingga pengoperasian mesin kapal.",23
+13,finance,S8,1.3903,1.3904,8,"Selama perjalanan, awak kapal menghadapi sejumlah tantangan, seperti perubahan cuaca, gelombang tinggi, arus laut, kepadatan lalu lintas kapal internasional, serta kondisi perairan di sekitar Tanjung Harapan.",6
+13,finance,S9,1.0395,1.0395,7,"Kapten Kapal MT Pertamina Halmahera, Capt.",10
+13,finance,S10,1.9867,1.9867,13,"Sarifudin, mengatakan pengangkutan minyak mentah dari Aljazair ke Indonesia merupakan tanggung jawab besar bagi seluruh awak kapal.",1
+13,finance,S11,1.6368,1.6368,11,"""Bagi saya pribadi dan seluruh awak kapal, dipercaya menjalankan misi pengangkutan minyak mentah dari Aljazair menuju Indonesia merupakan suatu kebanggaan sekaligus kehormatan.",4
+13,finance,S12,0.4454,0.4454,2,"Setiap pelayaran yang kami lakukan bukan hanya membawa muatan, tetapi juga membawa amanah untuk mendukung ketahanan energi negeri.",21
+13,finance,S13,1.2188,1.2189,6,"Di balik perjalanan ribuan mil laut, melintasi berbagai samudra, menghadapi perubahan cuaca, serta menjalani waktu yang cukup panjang jauh dari keluarga, kami menyadari bahwa ada tanggung jawab besar yang kami emban untuk kepentingan masyarakat Indonesia.",8
+13,finance,S14,0.7216,0.7216,5,"Kami juga bangga bahwa pelaut Indonesia memiliki kompetensi dan profesionalisme untuk menjalankan misi pengangkutan energi dalam skala internasional,"" ujar Capt.",17
+13,finance,S15,1.7817,1.7817,11,"Untuk menjaga keselamatan selama pelayaran, awak kapal melakukan pemeriksaan kondisi kapal dan mesin secara berkala.",3
+13,finance,S16,0.3949,0.3949,2,"Mereka juga memantau cuaca dan kondisi laut, mengecek tangki penyimpanan minyak, serta menggelar latihan menghadapi situasi darurat.",22
+13,finance,S17,0.8544,0.8544,6,Koordinasi antara awak kapal dan tim di darat juga dilakukan untuk mengantisipasi risiko selama perjalanan.,14
+13,finance,S18,1.5263,1.5263,12,"Vice President Corporate Communication Pertamina Patra Niaga, Kitty Andhora, mengatakan para awak kapal berperan dalam menjaga kelancaran pengangkutan minyak mentah dari luar negeri ke Indonesia.",5
+13,finance,S19,0.7267,0.7267,3,"""Di balik kelancaran pasokan energi, ada dedikasi para pelaut yang bekerja melintasi samudra dan jauh dari keluarga.",16
+13,finance,S20,0.927,0.9269,8,Kami mengapresiasi profesionalisme seluruh awak MT Pertamina Halmahera yang menjalankan amanah ini dengan mengutamakan keselamatan dan keandalan operasional.,12
+13,finance,S21,0.6214,0.6214,3,"Ini merupakan wujud kontribusi insan maritim Pertamina Patra Niaga dalam mendukung ketahanan energi nasional,"" ujar Kitty.",19
+13,finance,S22,1.3805,1.3804,9,"MT Pertamina Halmahera merupakan kapal tanker pengangkut minyak mentah dengan kapasitas hingga 166,3 juta liter atau sekitar 1,05 juta barel.",7
+13,finance,S23,0.9686,0.9686,7,"Dengan kapasitas tersebut, kapal ini dapat mengangkut muatan hampir sebesar kapasitas maksimalnya dalam pelayaran dari Aljazair ke Indonesia.",11
+14,finance,S0,1.4936,1.5636,8,"Wakil Presiden Andi Amran Sulaiman menggelar pertemuan dengan sekitar 20 ekonom di kediamannya di kawasan Kalibata, Jakarta.",4
+14,finance,S1,0.3418,0.3578,1,"Pertemuan tersebut juga melibatkan sejumlah pejabat, yakni Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo dan Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi Fauzan.",17
+14,finance,S2,2.3928,2.5048,9,"Amran mengatakan pertemuan tersebut membahas sejumlah agenda strategis, mulai dari percepatan pembangunan dan peningkatan kesejahteraan Papua, pembangunan infrastruktur, pengembangan industri dan hilirisasi, hingga percepatan investasi.",1
+14,finance,S3,0.3047,0.319,1,"Ia menyebut pertemuan dimulai sejak pukul 06.00 WIB dan berlangsung sekitar empat jam, hingga pukul 10.00 WIB.",18
+14,finance,S4,1.8245,1.9099,7,"""Saya mengucapkan terima kasih luar biasa masukkan untuk pembangunan percepatan pembangunan kesejahteraan papua termasuk pembangunan industri.",2
+14,finance,S5,1.5438,1.616,5,"Kemudian kita diskusi masalah hilirisasi importasi kita juga melakukan percepatan kami ingin masukkan luar biasa masukkan dari beliau-beliau,"" kata dia di kediamannya, Kalibata, Jakarta Selatan, Rabu (23/12/2026).",3
+14,finance,S6,0.5472,0.5728,3,"Dalam pembahasan mengenai Papua, Amran menyebut pemerintah akan mengutamakan pendekatan kesejahteraan, bukan represif.",15
+14,finance,S7,0.9501,0.9946,4,"Upaya tersebut dilakukan melalui pembangunan pendidikan, kesehatan, infrastruktur, dan pengembangan industri.",8
+14,finance,S8,0.6419,0.672,3,"Menurutnya, infrastruktur menjadi salah satu fondasi penting untuk mendorong aktivitas ekonomi di Papua.",13
+14,finance,S9,1.1746,1.2297,5,"Saat ini, pemerintah tengah mengerjakan pembangunan jalan sepanjang 70 kilometer dengan anggaran Rp 1,9 triliun.",6
+14,finance,S10,0.8117,0.8498,2,"""Kemudian ditambah kami sampaikan laporkan ke Bapak Presiden 152 - 153 kilometer (KM).",12
+14,finance,S11,0.4267,0.4467,1,"Itu anggarannya Rp 2,5 triliun.",16
+14,finance,S12,0.5741,0.601,1,"Bapak Presiden sudah setuju ini ditindaklanjuti sekarang dan berlanjut di 2027,"" tambahnya.",14
+14,finance,S13,1.2568,1.3156,5,Pertemuan tersebut juga membahas percepatan investasi dan hilirisasi.,5
+14,finance,S14,0.8864,0.9279,5,Amran menilai investasi menjadi salah satu motor penggerak pertumbuhan ekonomi.,11
+14,finance,S15,0.9041,0.9465,2,Ia berharap para ekonom dapat terus memberikan pendampingan serta masukan kepada pemerintah.,10
+14,finance,S16,1.0202,1.068,2,"Kami ingin masukkan, luar biasa masukkan dari beliau-beliau.",7
+14,finance,S17,0.905,0.9475,2,Ada 20 ekonom hadir dan memberikan masukan yang positif Untuk negeri yang kita cintai.,9
+14,finance,S18,0.15,0.157,0,"Negeri ini kita harus bangun bersama bagaimana Kita kolaborasi semua pihak tanpa kecuali,"" pungkasnya. [Gambas:Video 20detik]",19
+15,finance,S0,1.8015,1.8015,10,"Sejak diluncurkan tahun lalu, Jago Digital Academy (JDA), platform pembelajaran digital milik PT Bank Jago Tbk, telah menjangkau lebih dari 22 ribu peserta.",1
+15,finance,S1,1.3799,1.3799,7,Program ini dikembangkan untuk meningkatkan keterampilan talenta digital agar sesuai dengan kebutuhan industri saat ini dan masa depan.,3
+15,finance,S2,1.2011,1.2011,7,"Head of People & Culture Bank Jago Pratomo Soedarsono mengatakan pengembangan talenta digital merupakan fondasi generasi muda untuk menjadi motor penggerak inovasi di Indonesia, tidak sekadar menjadi pengguna teknologi.",6
+15,finance,S3,0.6512,0.6512,3,Maka penguatan kapasitas sumber daya manusia (SDM) merupakan kunci utama di era perkembangan industri digital yang pesat ini.,10
+15,finance,S4,1.3554,1.3553,6,"""Ini bermula dari pemahaman bahwa perkembangan ekonomi digital membutuhkan talenta yang memiliki pengetahuan dan keterampilan sesuai dengan kebutuhan industri.",4
+15,finance,S5,1.0975,1.0975,7,"Waktu itu kami melihat adanya keterbatasan sumber daya manusia yang mumpuni di bidang teknologi digital dan terjadi mismatch antara penawaran dan permintaan talent digital di Indonesia,"" ujarnya dalam keterangan tertulis, Selasa (23/12/2026).",7
+15,finance,S6,1.0378,1.0378,5,"Melalui JDA, Bank Jago berkomitmen untuk mengembangkan kualitas SDM Indonesia agar siap terjun dan bersaing di dunia kerja.",8
+15,finance,S7,1.2104,1.2104,7,Kesiapan talenta digital ini tidak hanya pada pengetahuan teori tetapi juga melalui kemampuan praktis yang dapat diterapkan di dunia kerja.,5
+15,finance,S8,0.5512,0.5512,3,"Pratomo menjelaskan kurikulum dan silabus yang disediakan JDA cukup beragam yang berpusat pada lima pilar utama, yaitu software engineering, data science, product management, digital banking, dan soft skills dengan lebih dari 200 modul.",14
+15,finance,S9,0.5925,0.5925,3,"Semuanya mencakup ilmu teknologi digital yang bersifat teoritis atau fundamental, konseptual, serta praktis atau langsung dapat diaplikasikan.",13
+15,finance,S10,0.6435,0.6435,3,"Selain teknologi, JDA secara khusus juga melengkapi pengetahuan peserta dengan soft skills di dunia profesional dan ilmu perbankan, seperti belajar mengelola diri sendiri maupun orang lain serta belajar dasar-dasar perbankan, tata kelola, risk management, dan kepatuhan.",11
+15,finance,S11,0.5399,0.5399,3,"""Kami ingin teman-teman di JDA mendapat pengalaman belajar yang utuh dan dekat dengan kebutuhan industri.",15
+15,finance,S12,0.7526,0.7527,4,"Jadi, selain modul utama, peserta juga bisa menyerap ilmu praktis lewat Learning Snacks, belajar literasi keuangan di Financial Health Program, hingga berdiskusi langsung dengan para pimpinan dan praktisi senior Bank Jago,"" tutur pria yang sehari-hari disapa Tommy.",9
+15,finance,S13,1.585,1.585,7,"Sebagai bank berbasis teknologi yang berkolaborasi dalam ekosistem digital, Bank Jago menjadikan inovasi dan kolaborasi sebagai DNA utama dalam pengembangan JDA.",2
+15,finance,S14,0.6004,0.6004,3,"Bank Jago menggandeng mitra strategis DKatalis dan sejumlah perguruan tinggi untuk menghadirkan pembelajaran mendalam melalui studi kasus, mentorship, hingga ajang hackathon. [Gambas:Video 20detik]",12
+16,finance,S0,1.7281,1.7281,5,Bea Cukai Tanjung Priok bersama Polres Pelabuhan Tanjung Priok mengamankan 10 kontainer berisi pakaian bekas yang diduga berasal dari impor ilegal.,2
+16,finance,S1,1.3204,1.3204,3,"Nilai barang tersebut ditaksir mencapai Rp 21,76 miliar.",5
+16,finance,S2,1.0115,1.0115,4,"Direktur Jenderal Bea dan Cukai Kementerian Keuangan Djaka Budi Utama mengatakan, pakaian bekas tersebut diangkut menggunakan dua kapal, yakni KM SPIL Renata dan KM SPIL Rumi.",7
+16,finance,S3,0.619,0.619,1,Kedua kapal itu berlayar dari Pontianak menuju Tanjung Priok.,11
+16,finance,S4,0.6152,0.6152,2,Djaka menjelaskan masing-masing kontainer berukuran 40 kaki.,12
+16,finance,S5,1.2697,1.2697,4,"Dari 10 kontainer tersebut, petugas menemukan total 2.720 bal pakaian bekas.",6
+16,finance,S6,1.8932,1.8932,4,"""Yang mengangkut 10 kontainer berukuran 40 feet berisi sebanyak 2.720 bal pakaian bekas yang diperkirakan dengan nilai barang mencapai Rp 21,76 miliar.",1
+16,finance,S7,0.3282,0.3282,1,"Atas barang hasil penindakan akan diteliti dan didalami lebih lanjut,"" kata Djaka dalam konferensi pers di Kantor Pusat DJBC, Jakarta Timur, Rabu (23/12/2026).",14
+16,finance,S8,1.412,1.412,4,"Secara keseluruhan, Bea Cukai telah melakukan 577 kali penindakan terhadap impor ilegal pakaian bekas sepanjang 2026 hingga 20 Desember.",3
+16,finance,S9,0.6972,0.6972,1,Jumlah tersebut meningkat 68% dibandingkan tahun lalu.,10
+16,finance,S10,1.4046,1.4046,3,"""Jumlah penindakan balpres yang telah dilakukan oleh Direktorat Jenderal Bea dan Cukai hingga 20 Desember 2026 adalah sebanyak 577 kali atau meningkat 68% dibanding tahun lalu.",4
+16,finance,S11,0.3874,0.3874,1,"Dengan nilai ataupun dengan besaran kuantitas kurang lebih 12.200 ton,"" ungkapnya.",13
+16,finance,S12,0.3135,0.3135,1,Djaka menegaskan pihaknya akan terus memperkuat pengawasan dan penegakan hukum di bidang kepabeanan dan cukai.,15
+16,finance,S13,1.0,1.0,1,Langkah ini dilakukan untuk melindungi industri dalam negeri sekaligus menutup kebocoran penerimaan negara.,8
+16,finance,S14,1.0,1.0,1,"""Kami memastikan bahwa industri dalam negeri tetap berkembang dan berdaya saing, menciptakan perekonomian yang sehat, melindungi masyarakat, serta menutup kebocoran penerimaan negara,"" tutup Djaka. [Gambas:Video 20detik]",9
+17,finance,S0,1.0854,1.0853,14,"Kementerian Perhubungan menyampaikan operasional Bandara Sultan Babullah Ternate dan Bandara Kuabang kembali berjalan normal dan lancar usai terdampak sebaran abu vulkanik Gunung Dukono dan Gunung Ibu di Halmahera, Maluku Utara.",14
+17,finance,S1,0.9858,0.9858,13,"Berdasarkan laporan terkini pada Rabu (23/12/2026) pagi, operasional Bandar Udara Sultan Babullah Ternate kembali berjalan normal dan lancar.",18
+17,finance,S2,0.4778,0.4778,8,Direktur Jenderal Perhubungan Udara Lukman F.,28
+17,finance,S3,0.2728,0.2728,2,"Laisa menyampaikan sejumlah penerbangan, yaitu Lion Air JT3980, Garuda Indonesia GA648, Sriwijaya Air SJ698, dan Batik Air ID6140, telah mendarat sesuai jadwal.",31
+17,finance,S4,1.3028,1.3028,19,"""Perkembangan tersebut menunjukkan pemulihan operasional penerbangan secara bertahap setelah sebelumnya sejumlah penerbangan mengalami pembatalan akibat sebaran abu vulkanik,"" ujar Lukman dalam keterangannya, Rabu (23/12/2026).",6
+17,finance,S5,0.826,0.8261,8,Ia memastikan pelaksanaan penerbangan tetap mengutamakan pemenuhan seluruh persyaratan keselamatan yang berlaku.,21
+17,finance,S6,1.3656,1.3656,19,"Berdasarkan hasil pemantauan dan evaluasi Kantor Otoritas Bandar Udara Wilayah VIII Manado pada Selasa (22/12/2026) hingga pukul 20.00 WIT, hasil pemeriksaan endapan abu vulkanik di permukaan (paper test) pada enam bandar udara yang dipantau, yaitu Bandara Sultan Babullah Ternate, Kuabang, Marimoi, Buli, Gamar Malamo, dan Oesman Sadik Labuha, seluruhnya menunjukkan hasil negatif atau tidak ditemukan endapan abu vulkanik pada lokasi pemeriksaan.",4
+17,finance,S7,1.2347,1.2346,18,"Tak hanya itu, Bandara Kuabang yang sebelumnya ditutup sementara akibat abu vulkanik Gunung Dukono juga telah kembali beroperasi normal sejak Selasa (22/12/2026) pukul 08.22 WIT berdasarkan pemberitahuan resmi informasi penerbangan (NOTAM) C1578/26 yang mencabut NOTAM C1570/26 mengenai penutupan sementara bandar udara tersebut.",9
+17,finance,S8,1.1865,1.1864,12,"Sementara itu, berdasarkan pemberitahuan resmi penerbangan mengenai aktivitas gunung api dan sebaran abu vulkanik (ASHTAM) pada 22 Desember 2026, sebaran abu vulkanik Gunung Dukono terpantau mengarah ke barat daya dengan ketinggian mencapai sekitar 9.000 kaki.",10
+17,finance,S9,1.5214,1.5213,18,"Berdasarkan hasil pemantauan pada tanggal tersebut, Bandar Udara Sultan Babullah Ternate berada di luar area sebaran abu vulkanik Gunung Dukono.",3
+17,finance,S10,1.8644,1.8644,25,"Meskipun hasil pemeriksaan endapan abu vulkanik di seluruh bandar udara pantauan pada 22 Desember 2026 menunjukkan hasil negatif, kondisi tersebut tidak serta-merta berarti seluruh penerbangan dapat dilaksanakan, mengingat sebaran abu vulkanik di ruang udara tetap menjadi pertimbangan dalam menentukan keselamatan operasional penerbangan.",1
+17,finance,S11,0.7429,0.7429,11,Pemeriksaan endapan abu vulkanik melalui paper test terus dilakukan secara berkala.,23
+17,finance,S12,1.0542,1.0542,14,"Selain itu, pembersihan area sisi udara juga menjadi bagian dari langkah mitigasi tambahan dalam mendukung kesiapan operasional bandar udara.",16
+17,finance,S13,0.5882,0.5882,10,"Berdasarkan rekap laporan operasional pada Selasa (22/12/2026) hingga pukul 20.00 WIT, tercatat enam penerbangan telah beroperasi dengan total 290 penumpang.",27
+17,finance,S14,1.1486,1.1486,14,"Pada periode yang sama, sebanyak 15 penerbangan dengan estimasi sekitar 1.744 penumpang terdampak akibat sebaran abu vulkanik Gunung Dukono dan Gunung Ibu.",12
+17,finance,S15,0.8801,0.8801,12,"""Terhadap penumpang terdampak, maskapai penerbangan telah menginformasikan dan menindaklanjuti pembatalan penerbangan melalui opsi pengembalian biaya tiket (refund) maupun penjadwalan ulang penerbangan (reschedule), sesuai dengan ketentuan yang berlaku,"" imbuh Lukman.",20
+17,finance,S16,0.4494,0.4494,6,"Ia meminta maskapai untuk memastikan proses penanganan tersebut berjalan dengan baik, memberikan informasi perubahan jadwal penerbangan sedini mungkin, serta memenuhi hak-hak penumpang sesuai dengan ketentuan peraturan perundang-undangan.",29
+17,finance,S17,1.1708,1.1708,17,"Selain pengawasan terhadap kondisi bandar udara dan ruang udara, ia memastikan pihaknya juga terus memperkuat pengawasan terhadap aspek kelaikudaraan pesawat udara di wilayah terdampak.",11
+17,finance,S18,1.0606,1.0606,16,"Salah satu pesawat Lion Air yang sebelumnya berada di Bandar Udara Sultan Babullah Ternate telah menjalani pemeriksaan teknis, termasuk pengujian pengoperasian mesin, dan dinyatakan laik beroperasi sebelum kembali melaksanakan penerbangan pada Selasa (22/12/2026).",15
+17,finance,S19,0.696,0.696,9,"Maskapai penerbangan diminta untuk melakukan pemeriksaan, perlindungan, dan pembersihan pesawat sesuai dengan prosedur yang berlaku, serta memastikan seluruh persyaratan kelaikudaraan terpenuhi sebelum pesawat kembali dioperasikan.",25
+17,finance,S20,0.9648,0.9648,16,"Dalam rangka memperkuat mitigasi keselamatan, Ditjen Hubud mewajibkan maskapai penerbangan untuk melaksanakan penilaian risiko keselamatan (risk assessment) sebelum mengoperasikan penerbangan di wilayah terdampak.",19
+17,finance,S21,1.2733,1.2733,18,"Penilaian tersebut harus mempertimbangkan informasi sebaran abu vulkanik, kondisi meteorologi, kelaikudaraan pesawat, serta informasi operasional penerbangan lainnya.",7
+17,finance,S22,0.7126,0.7127,7,Pelaksanaan penerbangan harus didasarkan pada hasil evaluasi risiko dan pemenuhan seluruh persyaratan keselamatan yang berlaku.,24
+17,finance,S23,1.1127,1.1127,13,"Pemantauan dan pengawasan terhadap perkembangan sebaran abu vulkanik tetap dilakukan secara intensif, mengingat kondisi sebaran abu vulkanik masih bersifat dinamis dan dapat berubah mengikuti perkembangan aktivitas gunung api, arah angin, serta kondisi meteorologi.",13
+17,finance,S24,1.3161,1.3161,22,"Informasi dari Pusat Penasihat Abu Vulkanik (Volcanic Ash Advisory Centre/VAAC) Darwin serta ASHTAM terus menjadi acuan bagi penyelenggara navigasi penerbangan, bandar udara, dan maskapai dalam mengevaluasi serta menentukan langkah operasional penerbangan.",5
+17,finance,S25,1.0301,1.0301,15,"Untuk memastikan seluruh langkah mitigasi berjalan secara terpadu, Ditjen Hubud melalui Kantor Otoritas Bandar Udara Wilayah VIII Manado terus melakukan koordinasi intensif dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi (PVMBG), Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), AirNav Indonesia, penyelenggara bandar udara, serta maskapai penerbangan.",17
+17,finance,S26,1.6374,1.6374,22,"Koordinasi tersebut difokuskan pada pemantauan perkembangan aktivitas gunung api, pembaruan informasi sebaran abu vulkanik, evaluasi kondisi bandar udara dan ruang udara, serta penyiapan langkah antisipasi apabila terjadi perubahan kondisi yang dapat memengaruhi keselamatan operasional penerbangan.",2
+17,finance,S27,0.3642,0.3642,4,"Ia memahami bahwa penyesuaian dan pembatalan penerbangan sebelumnya telah memengaruhi rencana perjalanan masyarakat, khususnya menjelang perayaan Natal dan Tahun Baru.",30
+17,finance,S28,0.6483,0.6483,8,Berbagai langkah koordinasi dan mitigasi terus dilakukan untuk mendukung kelancaran perjalanan masyarakat dengan tetap menempatkan keselamatan sebagai prioritas utama.,26
+17,finance,S29,1.2677,1.2677,20,Masyarakat yang memiliki rencana perjalanan dari dan menuju wilayah Maluku Utara diimbau untuk secara berkala memantau informasi melalui kanal resmi maskapai dan bandar udara serta memastikan kembali status penerbangan sebelum menuju bandar udara.,8
+17,finance,S30,0.759,0.759,10,"Pihaknya berkomitmen untuk terus memperkuat pengawasan, koordinasi, dan langkah mitigasi guna mendukung kelancaran operasional penerbangan dengan tetap mengutamakan keselamatan, keamanan, dan pelayanan kepada masyarakat selama penyelenggaraan Angkutan Nataru 2026/2027. [Gambas:Video 20detik]",22
+18,finance,S0,0.4981,0.4981,3,Wakil Presiden RI Andi Amran Sulaiman merespons terkait Dolar AS yang saat ini telah tembus Rp 18.400.,14
+18,finance,S1,1.0364,1.0364,7,Menurutnya Indonesia bisa memanfaatkan situasi ini dengan meningkatkan investasi.,8
+18,finance,S2,1.8609,1.8609,9,"Amran mengatakan, investasi yang masuk ke Indonesia dapat menambah devisa ke dalam negeri.",1
+18,finance,S3,0.644,0.644,3,"Jadinya, masuknya modal asing, terutama dalam bentuk dolar AS, berpotensi menambah devisa di pasar domestik sehingga membantu mengurangi tekanan terhadap rupiah.",11
+18,finance,S4,0.3161,0.3161,1,"""Iya, kan kalau investasinya cepat kan ujungnya devisa masuk kan?",15
+18,finance,S5,1.2162,1.2162,7,"Jadi kalau investasi, kalau ingin pertumbuhan baik, investasi, APBN, konsumsi, ekspor impor.",6
+18,finance,S6,0.5822,0.5822,4,"Tapi yang menjadi motor penggerak adalah investasi,"" kata dia dalam konferensi pers di kediamannya Kalibata, Jakarta Selatan, Rabu (23/12/2026).",13
+18,finance,S7,1.4843,1.4842,8,"Menurutnya berdasarkan pertemuan dengan 20 ekonom di kediamannya pagi ini, minat investasi baik dari dalam dan luar negeri cukup banyak.",2
+18,finance,S8,1.3345,1.3345,8,Jadi peluang menambah investasi sangat tinggi.,4
+18,finance,S9,1.3632,1.3631,6,"""Investasi kita luar biasa minat dalam negeri dan luar negeri.",3
+18,finance,S10,0.9521,0.952,6,"Seperti kunjungan Bapak Presiden, luar biasa yang berminat untuk investasi di Indonesia,"" jelasnya.",9
+18,finance,S11,1.2995,1.2996,5,"Sebagai informasi, nilai tukar dolar Amerika Serikat (AS) melemah terhadap rupiah pagi ini.",5
+18,finance,S12,0.7291,0.7292,2,Mata uang Paman Sam kini berada di level Rp 18.400-an.,10
+18,finance,S13,1.0402,1.0403,3,"Dikutip dari data Bloomberg, Rabu (23/12/2026), nilai tukar dolar AS berada pada level Rp 18.438 atau melemah 0,04%.",7
+18,finance,S14,0.6432,0.6432,2,"Selanjutnya, pergerakan dolar AS terhadap sejumlah mata uang lainnya bervariasi namun cenderung stagnan. [Gambas:Video 20detik]",12
+19,finance,S0,1.041,1.1282,2,PT Pertamina (Persero) melaporkan telah memangkas 63 anak usaha dari total target 118 entitas melalui program streamlining atau konsolidasi bisnis.,5
+19,finance,S1,1.2809,1.3882,3,"Hingga akhir tahun, Pertamina menargetkan dapat kembali memangkas 14 entitas.",3
+19,finance,S2,0.4497,0.4874,1,"Hal itu disampaikan Wakil Direktur Utama Pertamina, Oki Muraza kepada Kepala BP BUMN sekaligus COO Danantara Indonesia Dony Oskaria dalam pertemuan di Wisma Danantara Indonesia, Jakarta, Rabu (9/12) lalu.",9
+19,finance,S3,0.7576,0.821,2,"""Waktu itu 118 entitas kita streamline-kan 109, alhamdulillah 63 sudah selesai, Pak,"" ujar Oki dalam keterangan tertulis dikutip, Rabu (23/12/2026).",8
+19,finance,S4,1.5036,1.6295,4,"Atas laporan itu, Dony meminta agar proses streamlining berjalan sesuai jadwal dan target yang telah disepakati.",2
+19,finance,S5,0.916,0.9927,2,Dia menekankan pentingnya menjaga konsistensi pelaksanaan agar penataan entitas dapat diselesaikan sesuai arah transformasi yang telah ditetapkan.,6
+19,finance,S6,1.1037,1.1961,3,"""Mengenai streamlining, saya harapkan proses ini bisa berjalan sesuai dengan schedule-schedule yang kita sepakati,"" ujar Dony.",4
+19,finance,S7,1.6176,1.7531,5,Dony juga mengingatkan pentingnya melihat proses penataan tersebut secara menyeluruh dengan mempertimbangkan arah besar transformasi perusahaan.,1
+19,finance,S8,0.15,0.1626,0,"Melalui langkah tersebut, Pertamina diharapkan memiliki struktur organisasi yang lebih sederhana dan efektif sehingga dapat memperkuat daya saing serta kinerja perusahaan.",11
+19,finance,S9,0.4341,0.4705,1,"""Kita harus melihat big picture-nya, yang besar dan bagus.",10
+19,finance,S10,0.8959,0.9709,3,"Dalam proses streamlining ini kalau ada kendala, nanti silakan disampaikan, termasuk juga kendala di regulasi yang harus kita bereskan ya,"" pungkas Dony.",7
+20,finance,S0,0.7591,0.759,10,"Libur Natal dan Tahun Baru selalu menjadi momen yang dinantikan untuk menghabiskan waktu bersama keluarga, sahabat, maupun orang-orang terdekat.",35
+20,finance,S1,1.9388,1.9388,31,"Beragam kegiatan menarik pun bisa menjadi pilihan untuk mengisi waktu liburan, mulai dari menikmati suasana Natal yang meriah, menyaksikan pertunjukan spesial, hingga menghabiskan malam pergantian tahun dengan hiburan yang berkesan.",1
+20,finance,S2,0.9212,0.9212,12,"Di kawasan Pantai Indah Kapuk (PIK), pengunjung dapat menemukan berbagai pilihan destinasi wisata dengan karakter dan pengalaman berbeda.",26
+20,finance,S3,1.1878,1.1878,19,"Mulai dari Indonesia Design District (IDD), Land's End, Aloha PIK, hingga Batavia PIK, masing-masing menghadirkan rangkaian acara spesial untuk memeriahkan perayaan Natal dan menyambut Tahun Baru 2027.",11
+20,finance,S4,0.5774,0.5774,6,"Advertising & Promotion Director Agung Sedayu Group, DWK Miranda, mengatakan libur Natal dan Tahun Baru merupakan momen istimewa untuk berkumpul dan menciptakan pengalaman menyenangkan bersama keluarga maupun orang-orang terdekat.",41
+20,finance,S5,1.7079,1.7078,25,"""Berbagai rangkaian acara yang dihadirkan, antara lain di Indonesia Design District, Land's End, Aloha PIK, dan Batavia PIK, kami ingin memberikan lebih banyak pilihan aktivitas dan hiburan bagi masyarakat untuk menikmati suasana liburan akhir tahun.",2
+20,finance,S6,0.5786,0.5786,8,"Setiap destinasi memiliki daya tarik dan pengalaman tersendiri, sehingga pengunjung dapat menemukan keseruan yang berbeda dalam satu kawasan PIK,"" ujar Miranda dalam keterangannya, Rabu (23/12/2026).",40
+20,finance,S7,1.0989,1.0989,20,Indonesia Design District (IDD) menjadi salah satu destinasi yang menawarkan pengalaman Natal dengan suasana yang istimewa.,14
+20,finance,S8,0.7743,0.7744,13,"Sepanjang 1-31 Desember 2026, pengunjung dapat menikmati Christmas Snowfall yang hadir setiap hari dengan jadwal berbeda.",34
+20,finance,S9,0.5022,0.5022,8,"Pada hari kerja, pertunjukan salju berlangsung pukul 18.00, 18.30, dan 19.00 WIB, sementara pada akhir pekan tersedia empat sesi, yaitu pukul 18.00, 18.20, 18.40, dan 19.00 WIB.",43
+20,finance,S10,0.8734,0.8735,16,"Suasana Natal semakin semarak dengan Santa Meet & Greet, Window Display Competition yang menghadirkan dekorasi etalase kreatif, serta Christmas Weekend Performance yang melengkapi pengalaman berkunjung bersama keluarga.",30
+20,finance,S11,1.018,1.018,17,"Beralih ke suasana pantai, Land's End menghadirkan perayaan Natal dengan nuansa liburan yang santai dan penuh keceriaan.",18
+20,finance,S12,0.5455,0.5456,5,"Pengunjung dapat bertemu langsung dengan Santa melalui Santa Meet & Greet, sekaligus menyaksikan Santa Santarina Parade yang meramaikan area kawasan.",42
+20,finance,S13,0.9355,0.9355,16,"Tidak hanya itu, setiap akhir pekan hingga penghujung tahun, Land's End juga menghadirkan Christmas Carnaval Show dengan beragam hiburan yang cocok dinikmati bersama keluarga.",23
+20,finance,S14,0.9895,0.9895,18,Perpaduan suasana tepi pantai dan pertunjukan tematik menjadikan tempat ini pilihan menarik untuk menghabiskan waktu liburan.,21
+20,finance,S15,1.2716,1.2715,24,"Tidak ketinggalan, Aloha PIK turut menghadirkan kemeriahan Natal dengan suasana yang juga khas kawasan pantai dan deretan pilihan kuliner.",7
+20,finance,S16,0.9115,0.9116,15,"Christmas Carol akan menghadirkan lantunan lagu-lagu Natal yang mempercantik suasana liburan, sementara Santarina Parade siap menyapa dan menghibur pengunjung di area kawasan.",27
+20,finance,S17,0.9994,0.9993,19,"Dengan suasana terbuka, pilihan makanan dan minuman, serta area yang nyaman untuk berkumpul, Aloha PIK menjadi destinasi yang pas untuk menikmati waktu santai bersama keluarga maupun teman.",20
+20,finance,S18,1.0349,1.0349,16,"Sementara itu, Batavia PIK menawarkan pengalaman Natal dengan sentuhan budaya dan hiburan yang lebih beragam.",16
+20,finance,S19,0.9565,0.9565,13,"Pada 25 Desember 2026, pengunjung dapat menikmati Walking Character Christmas, Jember Fashion Carnival Special Performance Christmas, serta Christmas Carol yang menghadirkan alunan lagu-lagu Natal dan suasana penuh kehangatan.",22
+20,finance,S20,0.7043,0.7043,11,Kemeriahan di Batavia PIK kemudian berlanjut hingga malam pergantian tahun melalui konser bertajuk Sunset to Midnight.,39
+20,finance,S21,1.245,1.2449,21,"Menghadirkan hiburan dari waktu matahari terbenam hingga menjelang tengah malam, acara ini menjadi pilihan menarik bagi pengunjung yang ingin merayakan malam Tahun Baru dalam suasana yang meriah.",8
+20,finance,S22,1.1439,1.1438,18,Beragam rangkaian acara di empat destinasi tersebut memberikan pilihan aktivitas yang dapat disesuaikan dengan suasana liburan yang diinginkan.,12
+20,finance,S23,1.0105,1.0105,15,"Mulai dari menikmati pertunjukan salju dan bertemu Santa, menyaksikan parade serta pertunjukan spesial, hingga menikmati konser akhir tahun, semuanya dapat ditemukan dalam satu kawasan.",19
+20,finance,S24,0.7926,0.7926,13,"Bagi wisatawan dari luar kota yang ingin menikmati rangkaian acara Natal dan Tahun Baru tanpa terburu-buru, di kawasan ini juga memiliki pilihan akomodasi yang nyaman. seperti Osaka Hotel dan Golden Tulip Essentials Hotel.",32
+20,finance,S25,0.8819,0.8818,14,"Sementara itu, Oakwood Hotel bisa menjadi pilihan bagi pengunjung yang ingin menikmati pengalaman menginap dengan pemandangan kawasan yang indah dari jendela kamar.",29
+20,finance,S26,0.7379,0.7379,10,"Dan yang lebih menarik lagi, Oakwood Hotel dan Golden Tulip Essentials Hotel juga menghadirkan paket New Year's Eve Dinner yang dapat menjadi pilihan untuk merayakan malam pergantian tahun dengan suasana berbeda.",37
+20,finance,S27,1.2433,1.2432,20,"Dengan pilihan destinasi wisata, hiburan, kuliner, hingga akomodasi yang tersedia, PIK menawarkan pengalaman liburan akhir tahun yang semakin lengkap.",9
+20,finance,S28,0.7382,0.7382,13,"Tidak hanya menawarkan tempat untuk berjalan-jalan, tetapi juga menghadirkan pengalaman liburan yang menyenangkan, penuh kebersamaan, dan tentunya menjadi momen berkesan untuk menutup tahun 2026 serta menyambut tahun yang baru.",36
+20,finance,S29,1.0614,1.0614,16,Suasana meriah natal dan akhir tahun juga dapat dinikmati melalui berbagai rangkaian acara menarik di kawasan Sedayu City Kelapa Gading dan Green Lake City.,15
+20,finance,S30,1.3468,1.3467,19,"Dua destinasi unggulan lainnya yakni Grand Waterfront dan La Vela Green Lake City yang menghadirkan pengalaman liburan dengan beragam hiburan, aktivitas keluarga, hingga pertunjukan tematik yang dapat dinikmati bersama orang-orang terdekat.",5
+20,finance,S31,0.8606,0.8606,11,"Di Grand Waterfront Sedayu City Kelapa Gading, kemeriahan Natal dihadirkan melalui acara bertajuk 'Christmas by the Lake' yang berlangsung pada 5-26 Desember 2026.",31
+20,finance,S32,1.1255,1.1255,18,"Mengusung suasana Natal yang hangat dan penuh keceriaan, pengunjung dapat menikmati dua atraksi utama, yaitu Santa Parade dan Snow by the Lake.",13
+20,finance,S33,0.93,0.9301,13,"Sementara itu, La Vela Green Lake City menghadirkan beragam aktivitas yang berlangsung mulai 5 Desember 2026 hingga 10 Januari 2027.",24
+20,finance,S34,1.6698,1.6698,28,"Mengusung suasana khas Eropa, La Vela menawarkan pilihan hiburan yang lebih beragam, mulai dari Christmas Market, pertunjukan musik, aktivitas kebugaran, workshop kreatif, hingga parade Natal dan perayaan malam Tahun Baru.",3
+20,finance,S35,0.8832,0.8831,13,Beragam aktivitas tersebut memberikan pilihan pengalaman yang dapat dinikmati oleh berbagai kalangan.,28
+20,finance,S36,1.0327,1.0327,18,"Mulai dari keluarga yang ingin menikmati suasana Natal, anak-anak yang tertarik dengan parade dan pengalaman salju, hingga pengunjung yang ingin menghabiskan waktu dengan kegiatan musik, olahraga, dan kreativitas.",17
+20,finance,S37,1.5478,1.5479,21,"Rangkaian Libur Natal dan Tahun 2026 di Kawasan PIK Aloha : Wonderland Of Cherishmas - 20 Desember 2026, Onde Making jam 16:00 di Alamanda Hall - 26 Desember 2026, Golden Hour Flow jam 16:00 di White Sand Beach - 26 Desember 2026, Christmas Carol ""Voice Of Joy"" jam 18:00 di Around Aloha - 27 Desember 2026, Santarina Parade jam 16:00 di Around Aloha - 27 Desember 2026, Saturday Bloom Yoga jam 16:00 di White Sand Beach Batavia PIK: The Magic Of Christmas, A Thousand Lights - 25 Desember 2026, JFC Special Performance Christmas - 25 - 26 Desember 2026, Walking Character Christmas - 25 - 26 Desember 2026, Christmas Carol - 29 Desember 2026, Nusantara Workshop by Batavia Tales - 31 Desember 2026, BATAVIA PIK Year End Concert: Sunset to Midnight Land's End:The Magic Of Christmas, A Thousand Lights - Setiap akhir pekan, Christmas Carnaval Show - 20 Desember 2026, Christmas Carol ""Voice of Joy"" by Paramabira Choir - 25 Desember 2026, Santa Meet & Greet - 25-26 Desember 2026, Christmas Melodies - 26-27 Desember 2026, Santa Santarina Parade IDD PIK2 - 1-31 Desember 2026, Christmas Snow Fall Weekdays: 18:00 | 18:30 | 19:00 Weekends: 18:00 | 18:20 | 18:40 | 19:00 - 24-26 Desember 2026, Santa Meet & Greet - 24-31 Desember 2026, Window Display Competition Tarif Hotel Libur Natal Libur Tahun Baru Rangkaian Libur Natal dan Tahun 2026 di Sedayu City Kelapa Gading Grand Water Front - 5-26 Desember 2026, Santa Parade dan Snow by the Lake La Vela Green Lake City - 19 Desember - Sing Me a Melody, jam 13.00-17.00 WIB di Lumiere Chapel.",4
+20,finance,S38,0.7918,0.7919,10,"Pertunjukan musik dari Flore Music Lesson. - 19-20 Desember - Sing Along Christmas, jam 16.00-18.00 WIB di Canal Plaza.",33
+20,finance,S39,0.4824,0.4824,6,"Aktivitas bernyanyi bersama dengan iringan musik dari ENTRATA Music School. - 23-25 Desember - Craft & Cheer, jam 10.00-21.00 WIB di Romeo Lobby.",44
+20,finance,S40,1.3412,1.3413,23,"Aktivitas kreatif bersama Des Caritas ES yang dapat menjadi pilihan untuk mengisi waktu liburan. - 25 Desember - The Christmas Parade, jam 16.00-17.00 WIB di sekitar La Vela.",6
+20,finance,S41,1.1992,1.1993,21,"Parade spesial Natal yang menghadirkan suasana perayaan semakin meriah. - 25 dan 31 Desember - Live Snow Experience, jam 17.00-18.00 WIB di Lumiere Chapel.",10
+20,finance,S42,0.93,0.93,14,"Pengalaman menikmati sensasi salju sebagai salah satu atraksi spesial Natal di La Vela. - 31 Desember - New Year Celebration, jam 19.00-00.00 WIB di Canal Plaza.",25
+20,finance,S43,0.718,0.718,11,Perayaan malam pergantian tahun untuk menyambut datangnya 2027 bersama kemeriahan suasana La Vela. [Gambas:Video 20detik],38
+21,finance,S0,1.828,1.981,7,"KEK Industropolis Batang mencatat nilai investasi tenant hingga Desember 2026 telah mencapai Rp 79,6 triliun atau setara US$ 4,3 miliar.",2
+21,finance,S1,0.15,0.1626,0,Perkembangan ini menjadi salah satu yang dibahas dalam rangkaian kegiatan Indonesia SEZ Outlook 2027.,21
+21,finance,S2,1.4893,1.6141,6,"Sekretaris Kementerian Koordinator Bidang Perekonomian sekaligus Ketua Tim Pelaksana Dewan Nasional KEK, Susiwijono Moegiarso, mengatakan, KEK khususnya yang bergerak di sektor industri manufaktur, memberikan kontribusi nyata terhadap pertumbuhan ekonomi daerah maupun nasional.",6
+21,finance,S3,0.6924,0.7503,4,"Ia menyoroti pertumbuhan ekonomi Kabupaten Batang yang mencapai sekitar 8%, dengan tingkat Incremental Capital Output Ratio(ICOR) berkisar 3,5 hingga 4.",12
+21,finance,S4,0.8765,0.9499,4,"""Yang ada KEK industri manufakturnya, itu pertumbuhannya jauh di atas pertumbuhan nasional dan ICOR-nya itu cukup rendah, cukup bagus, sekitar 3,5 sampai 4.",9
+21,finance,S5,0.5296,0.5739,2,"Jadi ini sebagai contoh kalau Kawasan Ekonomi Khusus itu bisa berkontribusi nyata di dalam mendorong PDRB di daerah dan PDB nasional,"" ujar Susiwijono dalam keterangannya, Rabu (23/12/2026).",17
+21,finance,S6,1.5055,1.6316,7,"Menurutnya, keberadaan KEK dengan basis industri manufaktur menjadi salah satu sumber pertumbuhan ekonomi daerah yang berperan penting dalam memperkuat perekonomian nasional.",5
+21,finance,S7,1.2765,1.3834,5,"Sejalan dengan hal tersebut, KEK Industropolis Batang mencatat hingga Desember 2026 telah memiliki 100 tenant yang terdiri atas 60 tenant industri dan 40 tenant komersial.",7
+21,finance,S8,0.6085,0.6595,3,"Area yang telah ditempati tenant mencapai 513,9 hektare, dengan seluruh area pengembangan fase pertama seluas 450 hektare telah terserap.",16
+21,finance,S9,0.6608,0.7161,3,"Sementara itu, realisasi investasi KEK pada periode Januari hingga September 2026 mencapai Rp 4,46 triliun atau 78,5% dari target tahun 2026.",14
+21,finance,S10,1.6119,1.7468,8,"Direktur Utama KEK Industropolis Batang, Marfan Trihartiko, memaparkan bahwa pengembangan kawasan ke depan diarahkan pada penguatan klaster industri strategis, peningkatan kesiapan infrastruktur, serta pengembangan ekosistem kota industri yang mampu menjawab kebutuhan investasi jangka panjang.",4
+21,finance,S11,0.7825,0.848,4,Salah satu fokus pengembangan adalah klaster Modern Textile & Garmentyang diarahkan untuk mendukung pertumbuhan industri tekstil dan garmen berorientasi ekspor.,11
+21,finance,S12,1.0201,1.1055,5,Pengembangan klaster ini juga membuka peluang kolaborasi antarkawasan industri dalam memperkuat rantai pasok dan membangun ekosistem industri yang saling melengkapi.,8
+21,finance,S13,0.8391,0.9094,5,"Tidak hanya berfokus pada aktivitas industri, KEK Industropolis Batang juga mengembangkan konsep Future Industrial Citymelalui masterplan kawasan seluas 4.300 hektare yang mengusung pendekatan Smart City, Green Industry,dan Future Industry.",10
+21,finance,S14,0.6823,0.7395,3,"Konsep tersebut mengintegrasikan ekosistem industri dengan hunian, layanan kesehatan, pendidikan, perdagangan, serta berbagai fasilitas pendukung kehidupan pekerja dan masyarakat.",13
+21,finance,S15,1.8536,2.009,10,Kebutuhan terhadap ekosistem hunian menjadi bagian penting seiring dengan pertumbuhan aktivitas industri dan tenaga kerja.,1
+21,finance,S16,0.4959,0.5374,2,Jumlah tenaga kerja di kawasan diproyeksikan meningkat dari 15.757 orang pada 2026 menjadi 39.367 orang pada 2030.,19
+21,finance,S17,0.6401,0.6938,3,"Sejalan dengan itu, kebutuhan hunian pekerja diproyeksikan mencapai 7.873 tempat tidur pada 2030 berdasarkan asumsi pangsa pasar sebesar 20 persen.",15
+21,finance,S18,0.4364,0.4729,2,"Di sisi lain, penguatan investasi juga didorong melalui perluasan jejaring kerja sama internasional.",20
+21,finance,S19,0.5098,0.5525,2,"Deputi Bidang Koordinasi Perniagaan dan Ekonomi Digital Kementerian Koordinator Bidang Perekonomian, Ali Murtopo Simbolon, memaparkan peluang penjajakan kemitraan dengan sejumlah negara, termasuk Korea Selatan, Rusia, Irlandia, dan India.",18
+21,finance,S20,1.6612,1.8002,9,Ali juga menyoroti peluang pengembangan kerja sama antara negara-negara BRICS dan KEK Industropolis Batang sebagai bagian dari upaya memperluas akses kemitraan dan investasi internasional.,3
+21,finance,S21,0.15,0.1626,0,Peluang tersebut direncanakan untuk ditindaklanjuti melalui agenda di Beijing pada Januari 2027. [Gambas:Video 20detik],22
+22,finance,S0,1.2857,1.2856,9,Serikat pekerja Indonesia dan China akan bekerja sama dalam program pendidikan dan pengembangan kewirausahaan bagi buruh.,4
+22,finance,S1,0.2341,0.2342,1,Program tersebut dijadwalkan mulai berjalan pada awal 2027 di Beijing dan Jakarta.,16
+22,finance,S2,1.3488,1.3488,10,"Kerja sama ini disepakati oleh ASEAN Trade Union Council (ASEAN TUC) dan All China Federation of Trade Unions (ACFTU), organisasi serikat pekerja terbesar di China.",3
+22,finance,S3,1.4742,1.4742,11,Presiden ASEAN TUC Andi Gani Nena Wea mengatakan kerja sama tersebut bertujuan meningkatkan kualitas sumber daya manusia (SDM) dan kapasitas organisasi serikat pekerja.,2
+22,finance,S4,0.3683,0.3683,3,"""Gerakan buruh tidak hanya berbicara soal perjuangan upah dan kesejahteraan.",15
+22,finance,S5,1.0414,1.0414,8,"Karena itu, kerja sama pendidikan dan kemampuan berwirausaha dengan ACFTU ini sangat penting untuk masa depan buruh,"" kata Andi Gani dalam keterangannya, Rabu (23/12/2026).",8
+22,finance,S6,0.876,0.876,6,"Dalam pertemuan di Beijing, Andi Gani bertemu dengan anggota Komite Eksekutif ACFTU bidang Hubungan Internasional Ma Jin dan Wakil Direktur Jenderal Zheng Jiaheng.",11
+22,finance,S7,0.6255,0.6255,6,Ia didampingi Wakil Sekretaris Jenderal ASEAN TUC Hermanto Ahmad dan staf hubungan luar negeri Ditha Julieta.,13
+22,finance,S8,0.9111,0.9111,7,Program kerja sama tersebut akan mencakup pertukaran pengalaman dan pengetahuan mengenai penguatan organisasi serikat pekerja serta pengembangan kemandirian ekonomi.,10
+22,finance,S9,0.9633,0.9633,7,"Selain bertemu dengan pengurus ACFTU, Andi Gani juga mengunjungi sejumlah unit usaha milik organisasi tersebut di bidang perhotelan dan pariwisata.",9
+22,finance,S10,1.2099,1.2099,11,"Menurutnya, pengalaman ACFTU dalam mengembangkan unit usaha dapat menjadi bahan pembelajaran bagi organisasi buruh di kawasan ASEAN.",6
+22,finance,S11,0.5501,0.5501,4,"""Kita ingin belajar bagaimana organisasi buruh tidak hanya kuat dalam memperjuangkan hak-hak pekerja, tapi mampu membangun kekuatan ekonomi melalui unit-unit usaha yang produktif.",14
+22,finance,S12,1.1951,1.1951,8,"Ini bisa menjadi inspirasi bagi serikat pekerja di ASEAN,"" ujarnya.",7
+22,finance,S13,1.8494,1.8494,13,Andi Gani yang juga menjabat sebagai Presiden Konfederasi Serikat Pekerja Seluruh Indonesia (KSPSI) berharap kerja sama tersebut dapat mempererat hubungan gerakan buruh ASEAN dan China.,1
+22,finance,S14,0.8362,0.8362,6,ASEAN TUC saat ini memiliki basis keanggotaan sekitar 22 juta pekerja.,12
+22,finance,S15,1.231,1.231,10,Andi Gani menjadi orang Indonesia pertama yang menjabat sebagai Presiden ASEAN TUC. [Gambas:Video 20detik],5
+23,finance,S0,1.2985,1.2985,6,Bursa Efek Indonesia (BEI) mengumumkan hasil pemeriksaan terhadap tiga saham yang diduga mengalami manipulasi transaksi.,3
+23,finance,S1,1.2208,1.2208,6,"BEI juga menjatuhkan denda total Rp 1,22 miliar kepada tiga sekuritas yang terbukti terlibat dalam praktik manipulasi saham melalui pola transaksi terkoordinasi (coordinated trading).",4
+23,finance,S2,0.3705,0.3705,2,"Tiga saham tersebut adalah PT Fuji Finance Indonesia Tbk (FUJI) untuk periode transaksi 2 Maret 2026 hingga 30 Oktober 2026, PT Capital Financial Indonesia Tbk (CASA) periode 25 November 2025 hingga 2 November 2026, dan PT Nusantara Sawit Sejahtera Tbk (NSSS) periode 1 Desember 2025 hingga 30 Oktober 2026.",10
+23,finance,S3,1.1583,1.1583,6,"Berdasarkan hasil pemeriksaan, BEI menemukan indikasi pelanggaran aturan di bidang pasar modal dalam transaksi ketiga saham tersebut.",5
+23,finance,S4,0.6154,0.6154,3,Terdapat dugaan manipulasi dilakukan melalui coordinated trading dan/atau pengaturan transaksi dengan jeda waktu penempatan pesanan yang relatif singkat (pre-arranged trade).,9
+23,finance,S5,1.5167,1.5167,8,"""Bursa menemukan adanya indikasi pelanggaran terhadap peraturan perundang-undangan di bidang Pasar Modal terkait dugaan manipulasi transaksi saham FUJI yang dilakukan oleh pihak-pihak tertentu dengan cara melakukan pola pertemuan transaksi antar pihak tersebut dan/atau pola pertemuan transaksi dengan selisih waktu penempatan pesanan/order yang relatif sempit,"" tulis pengumuman BEI, dikutip Rabu (23/12/2026).",2
+23,finance,S6,1.5249,1.5249,7,"Kemudian tiga sekuritas yang dijatuhkan sanksi peringatan tertulis dan denda adalah PT KB Valbury Sekuritas atas manipulasi saham FUJI, PT Pacific Sekuritas Indonesia untuk manipulasi saham CASA, dan PT Samuel Sekuritas Indonesia untuk kasus transaksi saham NSSS.",1
+23,finance,S7,0.6753,0.6753,2,"Adapun rincian denda yang dijatuhkan yakni Valbury Sekuritas sebesar Rp 225 juta, Pacific Sekuritas sebesar Rp 500 juta, dan Samuel Sekuritas Rp 500 juta.",8
+23,finance,S8,0.6914,0.6914,4,Sanksi tersebut dijatuhkan karena perusahaan terkait ketidakpatuhan terhadap peraturan pasar modal.,7
+23,finance,S9,0.9281,0.9281,4,"""Berdasarkan hasil Pemeriksaan Bursa diketahui bahwa terdapat ketidakpatuhan terhadap Peraturan terkait dengan Pelaksanaan Pengendalian Internal dan Pengawasan Transaksi Bursa,"" terang BEI. [Gambas:Video 20detik]",6
+24,finance,S0,0.8669,0.933,9,"Harga emas Antam kembali melemah di perdagangan, Rabu (23/12/2026).",10
+24,finance,S1,1.2684,1.3651,9,Harga emas Antam 24 karat turun hingga Rp 8.000 per gram menjadi Rp 2.430.000 per gram.,2
+24,finance,S2,0.8706,0.937,9,"Berdasarkan situs Logam Mulia Antam, satuan harga emas hari ini yang terkecil ukuran 0,5 gram berada di angka Rp 1.265.000.",9
+24,finance,S3,1.1415,1.2285,9,Sementara harga emas 10 gram dijual dengan harga Rp 23.850.000 dan ukuran emas terbesar yakni 1.000 gram (1 kg) dibanderol Rp 2.370.600.000.,4
+24,finance,S4,1.0399,1.1192,9,"Jika ditarik dalam sepekan terakhir, harga emas Antam turun tajam dari rentang Rp 2.483.000-Rp 2.430.000 per gram.",7
+24,finance,S5,1.1209,1.2063,9,"Sementara dalam sebulan terakhir, harga emas Antam bergerak turun dari rentang Rp 2.505.000 per gram.",5
+24,finance,S6,1.0829,1.1654,10,"Sementara itu, untuk buyback emas Antam hari ini turun sebesar Rp 10.000 dan berada di level Rp 2.149.000 per gram.",6
+24,finance,S7,0.9272,0.9979,9,"Harga buyback adalah jika Anda ingin menjual emas, maka Antam akan membelinya dengan harga tersebut.",8
+24,finance,S8,0.1877,0.202,1,"Sesuai Peraturan Menteri Keuangan (PMK) Nomor 34 Tahun 2017, pembelian emas batangan akan dikenakan PPh 22 sebesar 0,9%.",11
+24,finance,S9,0.15,0.1614,0,"Jika ingin mendapatkan potongan pajak lebih rendah sebesar 0,45%, harus menyertakan NPWP untuk transaksinya.",12
+24,finance,S10,1.1896,1.2803,9,"Berikut rincian Harga Emas Hari Ini dari Antam 1 Gram hingga 1.000 Gram, Rabu (23/12/2026).",3
+24,finance,S11,1.3045,1.404,9,"Harga emas 0,5 gram: Rp 1.265.000 Harga emas 1 gram: Rp 2.430.000 Harga emas 2 gram Rp 4.810.000 Harga emas 3 gram Rp 7.197.000 Harga emas 5 gram: Rp 11.965.000 Harga emas 10 gram: Rp 23.850.000 Harga emas 25 gram: Rp 59.460.000 Harga emas 50 gram: Rp 118.755.000 Harga emas 100 gram: Rp 237.360.000 Harga emas 250 gram: Rp 593.090.000 Harga emas 500 gram: Rp 1.185.900.000 Harga emas 1.000 gram: Rp 2.370.600.000. [Gambas:Video 20detik]",1
+25,sport,S0,1.078,1.0781,4,PP PBSI menyambut positif rencana Badminton World Federation (BWF) menerapkan Automated Line Call System (ALCS) mulai 2027.,11
+25,sport,S1,1.2418,1.2418,6,"Meski demikian, PBSI meminta jaminan akurasi sistem tersebut, termasuk prosedur penanganan jika terjadi kendala teknis.",6
+25,sport,S2,0.9046,0.9046,6,BWF akan mulai memberlakukan sistem penilaian otomatis tersebut pada 1 Januari 2027.,15
+25,sport,S3,0.3521,0.3521,2,Malaysia Open 2027 yang berlangsung pada 21-31 Januari akan menjadi turnamen pertama yang menggunakannya.,23
+25,sport,S4,0.62,0.6201,4,ALCS merupakan teknologi yang mengambil alih tugas hakim garis dalam menentukan apakah shuttlecock jatuh di dalam atau di luar lapangan.,19
+25,sport,S5,0.603,0.6031,3,Sistem ini menggunakan kamera untuk mendeteksi posisi jatuhnya shuttlecock dan memberikan keputusan secara otomatis.,21
+25,sport,S6,1.2311,1.2312,8,"Dengan penerapan ALCS, pemain tidak lagi dapat mengajukan challenge atas keputusan garis pada lapangan yang menggunakan sistem tersebut.",7
+25,sport,S7,1.0956,1.0957,5,"BWF akan menerapkan ALCS di seluruh lapangan turnamen World Tour level Super 500, Super 750, dan Super 1000.",10
+25,sport,S8,0.9094,0.9094,4,"Sementara itu, pada turnamen Super 100 dan Super 300, sistem hanya digunakan di lapangan yang disiarkan melalui televisi.",14
+25,sport,S9,1.2062,1.2062,7,"Kepala Bidang Pembinaan dan Prestasi Pelatnas PP PBSI, Eng Hian, menilai penerapan teknologi tersebut merupakan bagian dari perkembangan bulu tangkis modern.",8
+25,sport,S10,0.9807,0.9807,5,"Sistem ini diharapkan dapat meningkatkan objektivitas, akurasi, dan kualitas pertandingan.",13
+25,sport,S11,1.1564,1.1564,5,"""Kami menyambut positif penerapan Automated Line Call System (ALCS) yang akan mulai diberlakukan BWF pada 2027.",9
+25,sport,S12,1.444,1.4439,7,"Ini merupakan bagian dari perkembangan teknologi dalam bulutangkis yang diharapkan dapat meningkatkan objektivitas, akurasi, dan kualitas pertandingan,"" kata Eng Hian dalam keterangan tertulisnya Rabu (23/12/2026).",3
+25,sport,S13,0.6469,0.6468,4,"Dari sisi pembinaan dan prestasi, Eng Hian yang akrab disapa Didi menegaskan perubahan tersebut perlu diantisipasi oleh atlet maupun pelatih.",18
+25,sport,S14,1.2513,1.2513,6,PBSI akan mendorong sosialisasi dan adaptasi agar para atlet memahami mekanisme penerapan sistem baru tersebut.,5
+25,sport,S15,0.6059,0.6059,1,"""Kami akan mendorong sosialisasi dan adaptasi terhadap sistem baru ini, sehingga para atlet dapat memahami mekanisme penerapannya dan tidak mengalami kesulitan saat bertanding,"" ujarnya.",20
+25,sport,S16,1.6961,1.6961,12,"Meski mendukung penerapan ALCS, PBSI tetap menyoroti konsistensi dan akurasi teknologi tersebut.",1
+25,sport,S17,0.7597,0.7597,2,Prosedur penanganan apabila terjadi gangguan teknis di lapangan juga menjadi perhatian federasi.,17
+25,sport,S18,1.3051,1.3052,6,"""Hal lain yang juga menjadi perhatian adalah konsistensi dan akurasi sistem, termasuk bagaimana prosedur yang diterapkan apabila terjadi kendala teknis di lapangan.",4
+25,sport,S19,0.7784,0.7784,5,"Kami berharap BWF dapat memastikan seluruh aspek tersebut berjalan dengan baik,"" tutur Eng Hian.",16
+25,sport,S20,1.0403,1.0402,6,PBSI berharap atlet Indonesia dapat segera beradaptasi dengan perkembangan regulasi dan teknologi pertandingan.,12
+25,sport,S21,0.5234,0.5234,1,"Dengan begitu, mereka tetap mampu tampil maksimal dan kompetitif di level internasional.",22
+25,sport,S22,1.5699,1.5698,7,"""Pada akhirnya, kami ingin atlet Indonesia dapat beradaptasi dengan setiap perkembangan regulasi dan teknologi pertandingan, sehingga tetap mampu tampil maksimal dan kompetitif di level internasional,"" pungkas Eng Hian.",2
+26,sport,S0,1.4115,1.7643,3,Keputusan pensiun Marc Marquez membuat Ducati berpacu dengan waktu mencari penggantinya.,4
+26,sport,S1,1.714,2.1425,3,"Apakah Jorge Martin sempat diminta Ducati agar ""comeback""?",2
+26,sport,S2,0.6041,0.7551,1,Marquez membuat kejutan besar setelah memilih gantung helm di akhir MotoGP 2026.,10
+26,sport,S3,0.4726,0.5908,1,"Padahal, Marquez sukses merengkuh titel juara dunia kesepuluh, plus sejatinya masih terikat kontrak dengan Ducati sampai 2028.",11
+26,sport,S4,0.15,0.1875,0,Kekhawatiran mengenai kondisi fisik dan risiko pengelihatan ganda berulang melatarbelakangi pengambilan keputusan itu.,14
+26,sport,S5,0.6178,0.7722,1,"Sekalipun, pebalap berusia 33 tahun ini jelas masih mampu bersaing dengan pebalap-pebalap yang lebih muda.",9
+26,sport,S6,1.3534,1.6918,3,Rumor mengenai pebalap pengganti Marc Marquez lantas bermunculan.,5
+26,sport,S7,0.15,0.1875,0,"Pada prosesnya, Ducati menggaet Raul Fernandez dari Trackhouse setelah menebus kontraknya.",15
+26,sport,S8,1.4879,1.8598,3,"Sebelum pabrikan Italia itu merekrut Fernandez, apakah Jorge Martin sempat menjadi opsi?",3
+26,sport,S9,0.4438,0.5547,1,"Meski sudah teken kontrak dengan Yamaha sejak Juli silam, Martinator bisa dibilang ideal sebagai tandem Pedro Acosta.",12
+26,sport,S10,0.15,0.1875,0,"Martin sangat familiar dengan Desmosedici usai empat tahun memperkuat Pramac, selain itu dia juga jaminan kompetitif (sekali juara dunia, sekali runner-up).",16
+26,sport,S11,1.9086,2.3857,5,"Agen Jorge Martin , Albert Valera, tak menolak rumor Ducati.",1
+26,sport,S12,0.15,0.1875,0,"""Ini adalah sebuah perkara yang sangat rahasia, jadi saya tidak bisa menjawab.",17
+26,sport,S13,0.7759,0.9699,2,"Kami toh fokus pada Yamaha, dan tantangan yang ada di depan,"" kata dia kepada GPOne.",7
+26,sport,S14,0.425,0.5312,1,"""Apa yang bisa saya katakan adalah kami telah belajar dari masa lalu untuk bersabar, sangat sabar.",13
+26,sport,S15,1.0537,1.3172,4,"Jika Jorge sukses dengan Aprilia, yang mana sebuah pekerjaan yang fantastis, saya pikir dia juga bisa melakukannya di Yamaha.",6
+26,sport,S16,0.7318,0.9147,2,"Selama bertahun-tahun kami telah belajar bahwa Anda harus percaya, dan berkomitmen 100 persen pada proyeknya,"" lugas Valera.",8
+27,sport,S0,1.568,1.8653,8,Johann Zarco mengaku pernah nyaris bertandem dengan Marc Marquez di Honda.,2
+27,sport,S1,1.6169,1.9234,8,Zarco menilai ada kerugian menjadi rekan setim Marquez.,1
+27,sport,S2,0.8709,1.0361,5,"Selama sembilan musim berkiprah di MotoGP, Zarco cuma sekali memperkuat tim pabrikan, alias sebagian besar balapan untuk tim-tim satelit.",7
+27,sport,S3,0.4959,0.59,2,Adalah KTM yang menampung Zarco pada musim 2019 usai melakoni dua musim pertama yang impresif bersama Tech3.,12
+27,sport,S4,1.3304,1.5826,7,Zarco sesungguhnya punya kesempatan menyeberang ke Honda pabrikan sebelum bersepakat dengan KTM.,3
+27,sport,S5,0.8559,1.0182,5,"Seandainya, kepindahan itu terwujud Zarco akan berbagi garasi yang sama dengan Marc Marquez.",8
+27,sport,S6,0.7679,0.9135,6,"Situasi yang menurut Zarco akan rumit, meski setidaknya akan kompetitif di atas lintasan.",10
+27,sport,S7,0.7356,0.8751,4,"""Aku punya kesempatan pertamaku menjadi seorang pebalap tim pabrikan, tapi manajerku tidak menanganinya dengan baik, dan aku bergabung dengan KTM terlalu cepat,"" sahut rider Prancis itu kepada Motosprint.",11
+27,sport,S8,0.3803,0.4524,2,"""Ketika itu, tidak ada ruang di Yamaha, tapi ada di Honda, di mana Dani Pedrosa sudah selesai di sana.",13
+27,sport,S9,1.2321,1.4656,7,"Mungkin bergabung dengan tim itu akan membuat perbedaan,"" ungkap Johann Zarco .",5
+27,sport,S10,0.7901,0.94,4,"""Jadi rekan setim Marc bisa menghancurkan kariermu, tapi dengan mentalitas, usia, dan energi yang kupunya ketika itu, mungkin aku bisa saja setidaknya selalu finis kedua,"" celetuk dia.",9
+27,sport,S11,1.3254,1.5767,6,Marc Marquez selalu berhasil mengungguli rekan-rekan setimnya di tim mana pun.,4
+27,sport,S12,0.15,0.1784,0,"Selain Pedrosa, juara dunia sepuluh kali tersebut mengalahkan rider-rider top juara dunia macam Jorge Lorenzo sampai Francesco Bagnaia.",14
+27,sport,S13,0.15,0.1784,0,"""Kurasa hal itu sehubungan dengan kemampuan dia melaju kencang di motor-motor yang berbeda.",15
+27,sport,S14,0.15,0.1784,0,Padahal dia tidak dapat menemukan setingan sempurna untuk motornya.,16
+27,sport,S15,1.0304,1.2258,4,"Hal itu bisa menimbulkan dampak negatif buat rekan setimnya,"" imbuh Johann Zarco .",6
+28,sport,S0,0.9418,1.1346,2,Anthony Susanto menjaga harapan Indonesia meraih gelar di ajang Men's World Tennis Championship 2026 .,5
+28,sport,S1,0.4602,0.5545,1,Dia baru saja lolos ke perempatfinal ganda putra.,8
+28,sport,S2,0.8291,0.9989,2,"Pada laga 16 Besar Seri VI M-15 di Nusa Dua Tennis Court, Selasa (22/12/2026), Anthony yang berpasangan dengan pemain Singapura Shaheed Alam menghadapi kompatriotnya Gunawan Trismuwantara dan Lucky Chandra Kurniawan.",7
+28,sport,S3,1.0745,1.2946,3,"Anthony/Shaheed sukses memenangi duel ini dua set langsung, 6-4 dan 6-4 dalam tempo 1 jam 10 menit.",2
+28,sport,S4,0.15,0.1807,0,"""Saya bertanding cukup rileks serta bersyukur memiliki partner yang sangat mendukung dan mengerti dengan pola permainannya, menjadi salah satu kunci kemenangannya.",9
+28,sport,S5,0.15,0.1807,0,"Namun kami harus lebih fokus, mengingat pertandingan berikutnya bakal tidak mudah,"" ujar Anthony dalam rilis kepada detikSport.",10
+28,sport,S6,1.0588,1.2757,2,"Anthony/Shaheed sudah ditunggu pasangan Chin Kuan Lai/Daniil Sarksian, setelah keduanya menghentikan ganda muda tuan rumah, Rafalentino Ali Da Costa/Ethan David Zapp.",3
+28,sport,S7,1.031,1.2422,2,"Kegigihan maupun perjuangan dari Falen serta Ethan yang merupakan runner up Seri IV M-15 September lalu, ternyata masih belum cukup untuk menghentikan laju dari Chin Kuan Lai/Daniil Sarksian yang menang 6-3 dan 7-6 tie break 5 Kekalahan juga dialami wakil tuan rumah lainnya Aldhito Dwi Ramadhan Kurniwan/Rafa Jeconia Verdasco Mangunsong saat bertemu Abraham Saba/Denis Vishenchuk Vishenko dengan straight set, 4-6 dan 6-7 tie break 6, pada laga yang berdurasi selama 1 jam 22 menit.",4
+28,sport,S8,1.7305,2.0849,3,"Sementara itu di sektor tunggal putra, para petenis Indonesia seperti Muhamad Rifqi Fitriadi, Nathan Barki dan Anthony Susanto baru akan bertanding hari Rabu (23/12/2026).",1
+28,sport,S9,0.8741,1.0531,1,"Rifqi akan menghadapi Calvin Mueller dari Jerman, Nathan Barki bertemu unggulan kedua asal Latvia Robert Strombachs serta Anthony melawan petenis dari Jepang, Riku Takahata.",6
+29,sport,S0,1.2576,1.3037,8,KONI DKI Jakarta baru saja menggelar Rapat Kerja (Raker) Provinsi 2026.,7
+29,sport,S1,0.2793,0.2895,2,Agenda utamanya adalah konsolidasi terkait rencana kerja 2027.,22
+29,sport,S2,0.9546,0.9896,8,Raker Provinsi itu digelar bersama cabang olahraga.,14
+29,sport,S3,1.3879,1.4387,13,"Dengan slogan 'Bergerak Untuk Jakarta Juara', Raker digelar di Gedung KONI DKI Jakarta Lantai 4, Jalan Tanah Abang I, Jakarta Pusat, Selasa (22/12).",4
+29,sport,S4,1.3758,1.4262,11,Raker 2026 menjadi komitmen KONI DKI Jakarta bersama seluruh pengurus provinsi (pengprov) cabor dalam melakukan pembinaan prestasi.,5
+29,sport,S5,1.477,1.5311,11,"Raker dihadiri oleh Asisten Kesejahteraan Rakyat (Askesra) Sekda Provinsi DKI Jakarta, Ali Maulana Hakim, dan Kadispora DKI Jakarta, Andri Yansyah dan Wakil Ketua Umum V KONI Pusat Tursandi Alwi.",3
+29,sport,S6,1.1711,1.214,9,"""Raker bukan sekedar agenda rutin tapi menjadi forum konsolidasi KONI,"" tegas Asisten Kesejahteraan Rakyat (Askesra) Sekda Provinsi DKI Jakarta, Ali Maulana Hakim,yang membacakan sambutan Gubernur Pramono Anung.",10
+29,sport,S7,1.308,1.356,14,"Ali menyatakan, untuk menuju Jakarta Juara, Raker menjadi forum konsolidasi strategis untuk menentukan arah prestasi ke depan di PON 2028 hingga pentas internasional.",6
+29,sport,S8,1.0072,1.0441,9,"""Dukungan Pemprov DKI itu full kepada olahraga dan Jakarta menjadi ekosistem olahraga pada prestasi puncak.",13
+29,sport,S9,0.475,0.4924,3,"Bukan hanya event, pertandingan atau sekedar anggaran tapi dukungan pemprov untuk menjadi puncak prestasi,"" terang mantan Wali Kota Jakarta Utara ini.",19
+29,sport,S10,2.0149,2.0889,14,Ali juga mengapresiasi hasil prestasi Jakarta yakni pada 2026 menjadi juara umum PON Pantai dan juara umum di PON Bela Diri 2025.,1
+29,sport,S11,0.15,0.1555,0,"""Cabor yang belum bisa menghasilkan medali emas harus dievaluasi secara ketat.",24
+29,sport,S12,0.9282,0.9623,6,"Jangan ditutupi Target utama adalah juara umum PON ke XXII,"" terang Ali.",16
+29,sport,S13,1.1892,1.2328,11,"Tahun 2027 yang Menentukan Ketua Umum KONI DKI Jakarta Hidayat Humaid mengatakan Raker mengagendakan evaluasi program kerja 2026, rancangan kerja 2027 dan penerimaan anggota baru KONI.",8
+29,sport,S14,0.5689,0.5898,5,"2027 kata dia, merupakan tahun yang sangat menentukan karena akan menghadapi Babak Kualifikasi (BK) PON.",18
+29,sport,S15,0.6902,0.7157,4,"""Target kita bukan cuma meloloskan atlet tapi harus peringkat tinggi.",17
+29,sport,S16,0.946,0.981,3,"Yang lolos tapi peringkat rendah atau biasa tidak kita berangkatkan ke PON,"" ucapnya.",15
+29,sport,S17,0.271,0.2809,1,"Menurut Hidayat, setiap cabor harus memiliki target jelas, realistis dan jelas.",23
+29,sport,S18,1.0644,1.1035,6,"""Sukses BK kualifikasi adalah kunci juara umum PON.",11
+29,sport,S19,1.0298,1.0679,4,"Yang lolos tapi peringkat rendah tidak kita berangkatkan ke PON,"" ungkapnya.",12
+29,sport,S20,1.1822,1.2256,9,Sementara Wakil Ketua Umum V KONI Pusat Tursandi Alwi juga mengpresiasi atas prestasi PON Pantai yang berhasil mennjadi juara umum.,9
+29,sport,S21,1.5543,1.6114,11,DKI juga juara umum PON Bela Diri.,2
+29,sport,S22,0.4026,0.4173,3,"""Modal ini penting untuk Jakarta dalam memajukan olahraga.",21
+29,sport,S23,0.4648,0.4819,3,"Jakarta harus mempersiapkan diri sebagai penyangga PON NTT dan NTB,"" tambahnya.",20
+30,sport,S0,1.6434,1.6433,17,Pengurus Pusat Persatuan Binaraga Fitness Indonesia (PP PBFI) menyambut baik kepastian cabang olahraga (cabor) binaraga fitness kembali dipertandingkan pada SEA Games Malaysia 2027 .,2
+30,sport,S1,0.7386,0.7386,11,"Ketua Umum PP PBFI, Irwan Alwi, menilai kesempatan tersebut menjadi momentum bagi Indonesia untuk kembali meraih prestasi di level Asia Tenggara.",20
+30,sport,S2,1.0729,1.0729,13,Kepastian masuknya binaraga fitness dalam daftar cabang olahraga SEA Games 2027 ditetapkan melalui pertemuan Federasi Pesta Olahraga Asia Tenggara (SEAGF Meeting) pada 18 Desember 2026.,11
+30,sport,S3,1.6551,1.655,18,"""PP PBFI menyambut baik cabor binaraga fitness bisa dipertandingkan di SEA Games Malaysia 2027.",1
+30,sport,S4,1.1104,1.1105,15,"Ini momentum bagi kami untuk mempersembahkan medali emas bagi Kontingen Indonesia setelah 14 tahun absen di SEA Games,"" kata Irwan Alwi saat dihubungi, Selasa (22/12/2026).",10
+30,sport,S5,1.1586,1.1586,17,Tim binaraga Indonesia terakhir kali tampil di pesta olahraga terbesar Asia Tenggara tersebut pada SEA Games Myanmar 2013.,7
+30,sport,S6,0.5573,0.5574,5,"Saat itu, Indonesia berhasil menyumbangkan medali emas, perak, dan perunggu.",23
+30,sport,S7,1.1594,1.1594,17,"Sebelumnya, binaraga Indonesia juga memiliki catatan prestasi membanggakan di SEA Games.",6
+30,sport,S8,0.982,0.982,18,"Sejumlah atlet yang pernah mengharumkan nama Indonesia di antaranya Zarmi Bachtiar yang meraih medali perak pada SEA Games 1981, serta Levi Rumbewas yang mendominasi kelas lightweight dengan meraih emas pada SEA Games 1987, 1989, dan 1991.",13
+30,sport,S9,0.7612,0.7612,13,"Prestasi binaraga Indonesia berlanjut pada SEA Games 1997 dengan kontribusi sejumlah atlet, seperti Ade Rai, Asrelawandi, Wempi Wungau, dan Syafrizaldi.",19
+30,sport,S10,1.1131,1.1131,15,"Sementara itu, pada SEA Games Vietnam 2021 yang penyelenggaraannya berlangsung pada 2022, binaraga sebenarnya masuk dalam daftar cabang olahraga yang dipertandingkan.",9
+30,sport,S11,0.3444,0.3444,4,"Namun, Indonesia tidak mengirimkan atlet karena terkendala anggaran.",24
+30,sport,S12,1.4843,1.4843,19,"""Cabor binaraga fitness itu dipertandingkan pada SEA Games Vietnam 2022, tetapi kita tidak mengirimkan atlet karena masalah dana,"" jelas Irwan.",3
+30,sport,S13,1.1269,1.1268,16,"Untuk menghadapi SEA Games Malaysia 2027, PP PBFI telah menyiapkan delapan atlet binaraga fitness yang akan bersaing di lima nomor putra dan tiga nomor putri.",8
+30,sport,S14,0.7722,0.7723,8,Irwan optimistis para atlet memiliki peluang untuk menyumbangkan medali bagi Kontingen Indonesia.,18
+30,sport,S15,0.5777,0.5777,8,"Bahkan, PP PBFI membidik dua medali emas sebagai target pada ajang tersebut.",22
+30,sport,S16,0.9199,0.9199,15,"Karena itu, persiapan atlet terbaik akan segera dilakukan agar Indonesia bisa memaksimalkan kesempatan saat kembali tampil di SEA Games.",15
+30,sport,S17,0.609,0.6091,5,"""Kita punya peluang mempersembahkan dua medali emas buat Kontingen Indonesia.",21
+30,sport,S18,0.8235,0.8235,12,"Makanya, kita akan segera mempersiapkan atlet terbaik untuk tampil di SEA Games Malaysia 2027 nanti,"" tegasnya.",17
+30,sport,S19,1.2862,1.2862,16,"Selain membidik prestasi di level internasional, kembalinya binaraga fitness ke SEA Games juga menjadi momentum bagi PP PBFI untuk memperjuangkan eksistensi cabang olahraga tersebut di tingkat nasional.",4
+30,sport,S20,0.9067,0.9067,11,Irwan berharap KONI Pusat dapat memasukkan binaraga fitness ke dalam daftar cabang olahraga yang dipertandingkan pada Pekan Olahraga Nasional (PON) XXII 2028 di Nusa Tenggara Barat (NTB) dan Nusa Tenggara Timur (NTT).,16
+30,sport,S21,1.2176,1.2175,16,"Menurutnya, keikutsertaan binaraga fitness di SEA Games 2027 dapat menjadi salah satu pertimbangan untuk memberikan ruang bagi cabang olahraga tersebut dalam pesta olahraga nasional.",5
+30,sport,S22,0.9606,0.9606,12,"""PP PBFI dan Pengprov PBFI se-Indonesia sudah mengirimkan surat resmi kepada KONI Pusat untuk memasukkan cabor binaraga fitness di PON XXII NTT/NTB 2028.",14
+30,sport,S23,1.019,1.019,15,"Makanya, kami berharap KONI Pusat bisa memberikan tempat pada cabor yang dipertandingkan di SEA Games Malaysia 2027,"" pungkas Irwan.",12
+31,sport,S0,2.1839,2.1838,10,Kejuaraan WU Games Universitas Indonesia 2026 kembali digelar.,1
+31,sport,S1,0.9892,0.9892,6,"Memasuki edisi ketujuh, ajang yang menjadi bagian dari kalender resmi Pengurus Besar Wushu Indonesia (PB WI) tersebut diikuti 1.000 atlet dari 14 provinsi dan 14 perguruan tinggi.",7
+31,sport,S2,0.5689,0.5689,3,"Kejuaraan yang melibatkan promotor event Pierre Rousseau Prawira ini berlangsung di Balairung Universitas Indonesia (UI), Depok, Jawa Barat, pada 21-24 Desember 2026.",17
+31,sport,S3,0.2812,0.2812,1,"WU Games 2026 dibuka secara resmi Wakil Rektor Bidang Riset, Inovasi, Mahasiswa dan Alumni Prof. Dr. Hamdi Muluk, M.Si., Psikolog.",21
+31,sport,S4,1.3379,1.3379,9,"Ketua Panitia WU Games Universitas Indonesia, Muhammad Adriyan, mengatakan antusiasme peserta pada penyelenggaraan tahun ini sangat tinggi.",6
+31,sport,S5,0.9293,0.9294,4,"Menariknya, kejuaraan tersebut tidak hanya diikuti atlet usia muda, tetapi juga peserta dari berbagai kelompok usia, mulai dari balita hingga veteran berusia 70 tahun.",10
+31,sport,S6,0.7458,0.7458,2,"""Peserta mencakup rentang usia yang sangat luas, mulai dari kategori balita hingga veteran berusia 70 tahun.",14
+31,sport,S7,0.8999,0.8999,6,"Secara keseluruhan, ajang ini mempertandingkan 520 kategori dengan total 2.200 penampilan,"" kata Adriyan seusai pembukaan WU Games Universitas Indonesia, Senin (21/12/2026) malam.",11
+31,sport,S8,0.9829,0.9829,7,"Menurut Adriyan, keberhasilan WU Games Universitas Indonesia mencapai edisi ketujuh tidak lepas dari dukungan penuh pihak kampus, baik dalam bentuk rekomendasi maupun penyediaan fasilitas.",8
+31,sport,S9,0.9489,0.9489,7,Kejuaraan yang awalnya digagas sebagai kompetisi antarsasana wushu pada 2016 itu terus berkembang dari tahun ke tahun.,9
+31,sport,S10,0.4833,0.4833,1,"Setelah sempat terhenti pada periode 2019-2022, penyelenggaraannya kembali berlanjut sejak 2023 hingga sekarang dengan skala yang semakin besar.",20
+31,sport,S11,1.6333,1.6333,9,"""Dimulai pada awal 2016, WU Games Universitas Indonesia yang melibatkan antarsasana wushu ini sempat terhenti pada 2019 hingga 2022, lalu berlanjut kembali sejak 2023 hingga sekarang.",4
+31,sport,S12,0.4999,0.4999,2,"Alhamdulillah, kini sudah berkembang menjadi kejuaraan tingkat nasional,"" jelas mahasiswa Ilmu Keperawatan angkatan 2024 tersebut.",18
+31,sport,S13,0.6441,0.6441,4,"Sementara itu, Ketua Bidang Hubungan Antar Lembaga dan Luar Negeri PB WI, Gde Sardjana, yang hadir mewakili Ketua Umum PB WI Airlangga Hartarto, mengapresiasi konsistensi Universitas Indonesia dalam menyelenggarakan kejuaraan tersebut.",16
+31,sport,S14,1.8197,1.8197,12,"Menurut Gde, WU Games Universitas Indonesia memiliki peran penting dalam mendukung pembinaan atlet wushu nasional.",2
+31,sport,S15,0.4983,0.4984,2,"Melalui kompetisi seperti ini, para atlet mendapatkan kesempatan untuk mengasah kemampuan sekaligus menambah pengalaman bertanding.",19
+31,sport,S16,1.7857,1.7857,10,"""PB WI sangat terbantu dengan kejuaraan yang digelar Universitas Indonesia ini.",3
+31,sport,S17,0.7036,0.7036,4,"Anak-anak bisa mendapatkan pengalaman bertanding dalam upaya meraih prestasi di ajang event lebih tinggi,"" kata Gde.",15
+31,sport,S18,0.8721,0.8721,4,"Ia menambahkan, keterlibatan perguruan tinggi dalam menyelenggarakan kompetisi berskala nasional menjadi salah satu faktor penting dalam memperkuat ekosistem pembinaan wushu Indonesia.",12
+31,sport,S19,0.8157,0.8157,4,"Hal tersebut juga sejalan dengan perkembangan kompetisi olahraga mahasiswa, seperti Campus League yang baru-baru ini digelar di Universitas Pelita Harapan (UPH).",13
+31,sport,S20,1.3761,1.3762,7,"Kompetisi tersebut diharapkan dapat menjadi bagian dari jalur pembinaan atlet mahasiswa sebelum berlaga di ajang yang lebih tinggi, termasuk Pekan Olahraga Mahasiswa Nasional (POMNAS).",5
+32,sport,S0,1.7528,1.7528,12,Legenda hidup bulutangkis Viktor Axelsen menilai format baru turnamen BWF akan menguntungkan gaya bermain tunggal putra Kanada Victor Lai.,3
+32,sport,S1,2.5198,2.5199,17,Hal itu disampaikan Axelsen saat bertemu Lai baru-baru ini.,1
+32,sport,S2,0.7951,0.7951,5,Keduanya juga sempat membahas soal format baru BWF dalam pertemuan tersebut.,18
+32,sport,S3,1.3929,1.393,9,BWF akan mulai menerapkan sistem baru mulai tahun depan.,6
+32,sport,S4,0.4401,0.4401,2,Mulai dari perubahan sistem skor dari 3x21 menjadi 3x15 hingga durasi pertandingan yang diperpanjang menjadi 11 hari dari sebelumnya hanya 6 hari.,25
+32,sport,S5,1.3463,1.3462,4,"Secara khusus untuk turnamen Super 1000 seperti Malaysia Open, All England, Indonesia Open, China Open, dan Denmark Open.",7
+32,sport,S6,0.8456,0.8457,4,"""Kami membicarakan sistem penilaian baru.",17
+32,sport,S7,0.438,0.438,2,"Menurut saya, gayanya sangat cocok dengan sistem tersebut.",26
+32,sport,S8,0.8572,0.8573,6,"Dia agresif dan permainan di net-nya selalu menyenangkan untuk ditonton,"" kata Axelsen mengutip laman BWF, Selasa (22/12/2026).",16
+32,sport,S9,1.6811,1.6811,11,"Peraih dua medali emas Olimpiade Tokyo dan Paris ini juga mengucapkan selamat kepada Lai atas tahun luar biasa yang dijalaninya, serta mendoakan yang terbaik untuk Lai di tahun depan.",5
+32,sport,S10,1.1534,1.1534,7,Lai melesat di tahun ini sebagai atlet tunggal putra peringkat tiga dunia.,9
+32,sport,S11,0.6895,0.6895,3,"Atlet 22 tahun tersebut menjadi ancaman sektor tunggal putra, khususnya pemain Indonesia.",22
+32,sport,S12,0.6754,0.6753,3,"Lai mengalahkan Jonatan Christie di babak final Indonesia Open 2026, sekaligus meraih gelar Super 1000 pertamanya.",23
+32,sport,S13,0.5645,0.5644,2,Kemudian disusul dengan kemenangan di Korea Open pada bulan November.,24
+32,sport,S14,1.1418,1.1417,4,"Victor Lai juga berhasil mencapai semifinal pada debutnya di All England dan kemudian mencatatkan enam kali penampilan di semifinal, Denmark Open, China Open, Canada Open, India Open, termasuk medali perunggu kedua di Kejuaraan Dunia di New Delhi.",10
+32,sport,S15,0.7694,0.7693,4,"Saya mengucapkan selamat kepadanya atas tahun yang luar biasa, dan senang sekali bisa bertemu dengannya.",19
+32,sport,S16,0.2774,0.2774,1,Dia pada dasarnya mengatakan hal yang sama.,28
+32,sport,S17,0.9991,0.9991,7,"Saya mendoakan yang terbaik untuknya di tahun 2027,"" ujar Axelsen.",13
+32,sport,S18,0.3261,0.3261,1,"""Kami berbincang sebentar tentang latihannya; dia memiliki tim yang bagus,"" tambahnya.",27
+32,sport,S19,1.7484,1.7484,11,"Sementara itu, Lai mengaku pertemuan pertamanya dengan Axelsen merupakan kehormatan luar biasa.",4
+32,sport,S20,1.0,1.0,1,Ia mengagumi mentalitas dan pengorbanan sang idola.,11
+32,sport,S21,0.9032,0.9032,5,"""Merupakan kehormatan yang luar biasa bisa bertemu Viktor untuk pertama kalinya.",15
+32,sport,S22,0.2566,0.2566,1,Dia orang yang sangat baik dan selalu bersedia membantu.,29
+32,sport,S23,1.0,1.0,1,Saya mengagumi mentalitasnya serta semua pengorbanan yang dia lakukan untuk menjadi atlet seperti sekarang.,12
+32,sport,S24,0.6992,0.6992,6,"Saya berharap bisa melanjutkan warisan para legenda hebat ini,"" kata Lai.",20
+32,sport,S25,1.8551,1.8551,12,Baik Axelsen maupun Lai sejatinya sempat nyaris bertemu dalam turnamen BWF.,2
+32,sport,S26,0.9694,0.9694,7,"Keduanya tampil di France Open 2025, yang ternyata menjadi turnamen terakhir Axelsen sebelum ia mengumumkan pensiunnya pada April 2026.",14
+32,sport,S27,1.2124,1.2124,8,Pengumuman pensiun Axelsen bertepatan dengan kemunculan Lai di BWF World Tour.,8
+32,sport,S28,0.6903,0.6903,4,"""Saya melihatnya di ruang tunggu pemain dan seharusnya saya menghampirinya untuk berbincang,"" kata Lai.",21
+33,sport,S0,2.6158,2.6157,21,Perbasi DKI Jakarta mulai menyiapkan program khusus untuk memperkuat pembinaan bola basket nomor 3x3 putra dan putri.,1
+33,sport,S1,0.9747,0.9747,9,"Di bawah kepemimpinan Ketua Umum Lexyndo Hakim , organisasi bola basket Ibu Kota itu membidik prestasi maksimal, termasuk medali emas pada Pekan Olahraga Nasional (PON) 2028.",18
+33,sport,S2,0.4653,0.4653,3,Program tersebut mencakup pembinaan jangka pendek dan jangka panjang.,29
+33,sport,S3,1.8066,1.8066,18,"Langkah ini menjadi bagian dari strategi Perbasi DKI Jakarta untuk memperluas fondasi prestasi, mengingat selama ini pembinaan dan pencapaian di nomor 5x5, baik putra maupun putri, telah berjalan secara konsisten.",5
+33,sport,S4,1.7015,1.7015,18,"Kini, Perbasi DKI Jakarta ingin memberikan perhatian lebih serius terhadap nomor 3x3 agar memiliki sistem pembinaan yang terarah dan berkelanjutan.",6
+33,sport,S5,0.8198,0.8199,7,Evaluasi hasil PON XXI Aceh-Sumut 2024 menjadi salah satu alasan di balik penyusunan program tersebut.,24
+33,sport,S6,1.2547,1.2547,12,"Pada ajang itu, tim 3x3 putra dan putri DKI Jakarta belum berhasil menyumbangkan medali.",12
+33,sport,S7,0.8778,0.878,6,"Hasil tersebut menjadi bahan evaluasi untuk memperbaiki persiapan, meningkatkan kualitas atlet, serta menyusun pola latihan yang sesuai dengan karakteristik permainan 3x3.",20
+33,sport,S8,1.2834,1.2834,14,"Ketua Umum Perbasi DKI Jakarta, Lexyndo Hakim, mengatakan pengembangan nomor 3x3 membutuhkan perencanaan matang dan komitmen jangka panjang.",10
+33,sport,S9,1.0246,1.0245,10,"Menurutnya, keberhasilan pembinaan basket 5x5 harus menjadi modal untuk mengembangkan nomor pertandingan lainnya.",16
+33,sport,S10,1.8296,1.8296,17,"""Selama ini kita DKI Jakarta memiliki tradisi pembinaan dan prestasi yang kuat di nomor 5x5, baik putra maupun putri.",4
+33,sport,S11,0.3357,0.3356,2,Tradisi tersebut tentu harus kita pertahankan.,32
+33,sport,S12,0.396,0.3961,3,"Namun, kita juga harus berani melakukan evaluasi dan membangun kekuatan baru.",30
+33,sport,S13,0.8374,0.8374,9,"Hasil PON sebelumnya di nomor 3x3 menjadi momentum bagi kami untuk menyiapkan program yang lebih serius, terarah, dan berkelanjutan,"" ujar Lexy di sela-sela Rapat Kerja KONI DKI Jakarta 2026, Selasa (22/12/2026).",22
+33,sport,S14,1.246,1.2459,13,"Dalam tahap awal, Perbasi DKI Jakarta berencana memulai seleksi atlet putra dan putri pada awal 2027.",13
+33,sport,S15,0.6895,0.6896,3,Proses tersebut akan dilanjutkan dengan penyusunan program latihan hingga pelaksanaan Pemusatan Latihan Daerah (Pelatda).,26
+33,sport,S16,1.0086,1.0086,11,Perbasi DKI juga akan melibatkan pelatih khusus 3x3 serta sejumlah pemangku kepentingan yang memiliki pengalaman dan kompetensi dalam pengembangan nomor tersebut.,17
+33,sport,S17,0.8208,0.8209,9,Pelibatan tenaga ahli dinilai penting karena basket 3x3 memiliki karakteristik permainan yang berbeda dari nomor 5x5.,23
+33,sport,S18,0.3272,0.3273,1,"Intensitas pertandingan yang tinggi, kecepatan transisi, kemampuan mengambil keputusan, penguasaan ruang, hingga koordinasi antarpemain membutuhkan pendekatan latihan tersendiri.",33
+33,sport,S19,0.3103,0.3103,2,"Karena itu, pembinaan tidak hanya difokuskan pada pembentukan tim, tetapi juga peningkatan kualitas individu dan pemahaman taktik sesuai standar FIBA 3x3.",34
+33,sport,S20,1.4998,1.4997,14,"Lexy menjelaskan, target jangka pendek program tersebut adalah membentuk tim 3x3 putra dan putri DKI Jakarta yang kompetitif serta mampu memberikan kontribusi maksimal bagi kontingen Ibu Kota pada PON 2028.",7
+33,sport,S21,1.2012,1.2011,11,"Namun, ambisi Perbasi DKI Jakarta tidak berhenti pada perburuan medali.",14
+33,sport,S22,1.4237,1.4238,13,Organisasi tersebut juga ingin membangun sistem pembinaan yang mampu menghasilkan atlet berkualitas untuk memperkuat Tim Nasional 3x3 Indonesia.,8
+33,sport,S23,1.3051,1.3051,13,"""Target kami tentu mempersiapkan tim putra dan putri Jakarta agar mampu meraih hasil terbaik di PON 2028.",9
+33,sport,S24,0.2292,0.2292,1,"Tetapi, cita-cita kami tidak berhenti di sana.",36
+33,sport,S25,1.0272,1.0273,11,Kami ingin ke depan ada atlet-atlet 3x3 asal Jakarta yang menjadi andalan Tim Nasional Indonesia.,15
+33,sport,S26,0.6986,0.6986,8,"Jadi, yang sedang kami bangun bukan hanya tim untuk satu kejuaraan, melainkan sebuah ekosistem pembinaan yang bisa melahirkan prestasi secara berkelanjutan,"" tegasnya.",25
+33,sport,S27,1.2548,1.2547,11,Pengembangan nomor 3x3 tersebut juga sejalan dengan upaya memperkuat ekosistem bola basket nasional.,11
+33,sport,S28,0.2405,0.2405,2,"Peraturan organisasi Perbasi Pusat telah mengatur 3x3 sebagai disiplin tersendiri, mulai dari ketentuan pertandingan, penyelenggaraan kompetisi berjenjang, peringkat atlet FIBA, hingga kebutuhan tenaga keolahragaan.",35
+33,sport,S29,0.486,0.4859,4,Ketentuan tersebut menjadi landasan bagi setiap daerah untuk mengembangkan pembinaan 3x3 secara lebih terstruktur dan profesional.,28
+33,sport,S30,2.0801,2.08,20,"Bagi Perbasi DKI Jakarta, penguatan nomor 3x3 merupakan bagian dari upaya mempersiapkan masa depan bola basket Ibu Kota.",2
+33,sport,S31,0.5694,0.5694,4,"Prestasi tidak hanya diukur dari perolehan medali, tetapi juga dari kemampuan organisasi membangun sistem pembinaan yang membuka peluang bagi lahirnya atlet-atlet potensial.",27
+33,sport,S32,0.3801,0.3801,3,"""Medali adalah target yang harus kita perjuangkan, tetapi fondasi pembinaan adalah sesuatu yang harus kita perhatikan secara saksama.",31
+33,sport,S33,0.9401,0.9401,11,"Kami ingin memastikan bahwa basket 3x3 Jakarta juga memiliki arah yang jelas, pembinaan yang konsisten, dan kesempatan untuk terus berkembang.",19
+33,sport,S34,0.201,0.201,1,"Sebab, masa depan olahraga tidak dibangun dalam satu malam, melainkan melalui kerja bersama dan komitmen yang dijaga dari waktu ke waktu,"" tutupnya.",37
+33,sport,S35,1.966,1.9659,19,"Melalui program tersebut, Perbasi DKI Jakarta berharap dapat memperkuat posisi Ibu Kota sebagai salah satu pusat pengembangan bola basket nasional.",3
+33,sport,S36,0.8718,0.8718,8,"Selain membidik prestasi di PON 2028, program ini diharapkan mampu melahirkan atlet-atlet 3x3 berkualitas yang dapat bersaing di level internasional.",21
+34,sport,S0,1.2105,1.2105,9,Danilo Petrucci ikut menanggapi kembali mencuatnya polemik lama antara Valentino Rossi dan Marc Marquez.,8
+34,sport,S1,1.1448,1.1449,4,"Menurutnya, hanya kedua pebalap tersebut yang benar-benar mengetahui detail perseteruan mereka.",10
+34,sport,S2,0.7525,0.7525,6,Rivalitas Rossi dan Marquez kembali menjadi perbincangan setelah Marquez pensiun dari MotoGP dan Rossi menerbitkan autobiografinya.,17
+34,sport,S3,0.4325,0.4325,3,"Sejumlah kisah lama, termasuk perseteruan keduanya pada 2015, kembali mendapat sorotan.",23
+34,sport,S4,1.0956,1.0955,9,"Petrucci, yang memiliki hubungan dekat dengan Rossi, memilih tidak ikut menghakimi konflik tersebut.",13
+34,sport,S5,0.5687,0.5688,4,Dia menilai tidak ada orang lain yang sepenuhnya mengetahui apa yang terjadi di antara kedua legenda MotoGP itu.,22
+34,sport,S6,1.1016,1.1017,4,"""Ini adalah kisah yang hanya mereka berdua yang benar-benar mengetahui detailnya.",12
+34,sport,S7,0.7487,0.7487,6,"Saya berharap pembicaraan lebih banyak tertuju pada apa yang terjadi di lintasan saat ini,"" ujar Petrucci dalam wawancara dengan Radio Tele Galileo, seperti dikutip Motosan .",18
+34,sport,S8,1.5449,1.5448,12,"Dalam kesempatan tersebut, Petrucci juga menanggapi anggapan bahwa dirinya pernah membantu Rossi saat balapan.",2
+34,sport,S9,0.4278,0.4278,2,Dia membantah memberikan bantuan khusus kepada The Doctor.,24
+34,sport,S10,1.3244,1.3244,11,"Menurut Petrucci, bantuan antarpebalap yang berteman lebih banyak terjadi saat latihan.",5
+34,sport,S11,0.6435,0.6435,3,"Dalam balapan, situasinya berbeda dan tidak ada bantuan seperti yang ditudingkan.",19
+34,sport,S12,1.3227,1.3227,10,"Ketika berteman dengan seorang pebalap, kalian saling membantu di lintasan.",6
+34,sport,S13,0.6164,0.6164,3,"Terkadang salah satu lebih cepat, terkadang yang lain, dan kalian saling membantu saat latihan.",21
+34,sport,S14,0.7891,0.7892,5,"Namun, dalam balapan, hal seperti itu sebenarnya tidak pernah terjadi,"" jelasnya.",16
+34,sport,S15,1.6036,1.6035,12,"Petrucci justru mengakui Rossi banyak membantunya sepanjang karier, baik di dalam maupun di luar lintasan.",1
+34,sport,S16,1.4342,1.4341,12,"Dia bahkan merasa ingin membalas kebaikan tersebut ketika ada kesempatan.Namun, menurut Petrucci, Rossi lebih sering membantunya karena biasanya memiliki kecepatan lebih baik.",4
+34,sport,S17,0.801,0.801,4,"""Valentino banyak membantu saya, di dalam maupun di luar lintasan, sehingga saya merasa ingin membalas bantuannya ketika diperlukan.",15
+34,sport,S18,1.4562,1.4562,8,"Namun, saya tidak merasa benar-benar membantu Valentino.",3
+34,sport,S19,0.8111,0.8111,6,"Justru dia yang lebih banyak membantu saya sepanjang karier, karena biasanya dia sedikit lebih cepat dari saya,"" tuturnya.",14
+34,sport,S20,1.2612,1.2611,11,Petrucci juga mengenang kebiasaan Rossi yang membiarkannya mengikuti dari belakang ketika mereka bertemu di lintasan.,7
+34,sport,S21,1.136,1.136,9,Pengalaman tersebut menjadi kesempatan bagi Petrucci untuk belajar dari salah satu pebalap terbaik.,11
+34,sport,S22,0.6221,0.622,4,"""Dia adalah salah satu dari sedikit pebalap yang selalu membiarkan saya mengikutinya ketika bertemu di lintasan.",20
+34,sport,S23,1.1509,1.1509,9,"Saya belajar banyak darinya,"" kata Petrucci.",9
+35,sport,S0,1.9088,1.9087,12,Pebulutangkis Malaysia Aaron Chia masih menunggu pengumuman pasangan barunya untuk menghadapi kualifikasi Olimpiade Los Angeles 2028.,2
+35,sport,S1,0.8509,0.8509,4,Keputusan tersebut berada di tangan tim pelatih yang dipimpin Herry Iman Pierngadi (Herry IP).,15
+35,sport,S2,0.3193,0.3194,1,Situasi itu menyusul keputusan Soh Wooi Yik untuk pensiun dari bulutangkis.,24
+35,sport,S3,1.7384,1.7383,12,Aaron pun harus bersiap membangun kembali kerja sama dengan pasangan baru demi menjaga peluang tampil di Olimpiade.,4
+35,sport,S4,1.0509,1.0509,7,Aaron mengaku sudah berdiskusi dengan para pelatih mengenai karakter dan kualitas pasangan yang diinginkannya.,12
+35,sport,S5,1.0112,1.0113,4,"Ia menyebut tim pelatih telah mengambil keputusan final, tetapi pengumuman resmi belum disampaikan.",13
+35,sport,S6,0.6034,0.6034,4,"""Saya telah menyarankan dan juga mendiskusikannya dengan para pelatih.",19
+35,sport,S7,1.508,1.5081,6,Mereka sudah membuat keputusan final.,5
+35,sport,S8,0.5656,0.5657,3,"Tapi untuk saat ini, saya akan menyerahkannya kepada mereka untuk membuat pengumuman,"" kata Aaron dikutip dari laman New Straits Times , Selasa (22/12/2026).",20
+35,sport,S9,0.6317,0.6317,5,Peraih dua medali perunggu Olimpiade itu berharap mendapatkan pasangan ganda putra yang memiliki semangat juang dan komitmen tinggi.,18
+35,sport,S10,1.3618,1.3618,8,"Menurutnya, keduanya harus memiliki tujuan yang sama untuk memperjuangkan tempat di Olimpiade Los Angeles 2028.",9
+35,sport,S11,1.4684,1.4683,8,"""Dengan hanya dua tahun tersisa sebelum Olimpiade Los Angeles, sehingga tak ada waktu untuk membangun.",6
+35,sport,S12,0.7746,0.7746,6,"Siapa pun partner baru saya, kami harus siap untuk memperjuangkan tujuan kami sejak awal,"" ujar Aaron.",16
+35,sport,S13,1.7447,1.7447,11,Aaron optimistis Herry IP dan tim pelatih akan memilih pasangan yang tepat.,3
+35,sport,S14,0.3321,0.3321,1,Ia dijadwalkan mendapatkan informasi lebih lanjut mengenai keputusan tersebut pada Jumat mendatang.,22
+35,sport,S15,1.3916,1.3915,8,Sejumlah nama mulai dikaitkan sebagai kandidat pasangan baru Aaron.,8
+35,sport,S16,0.4561,0.4561,2,"Di antaranya adalah juara dunia junior Kang Khai Xing dan Tee Kai Wun, yang pernah berpasangan dengannya pada Asian Games 2026.",21
+35,sport,S17,0.7458,0.7458,5,Kang menjadi salah satu kandidat kuat setelah tidak lagi memiliki pasangan tetap.,17
+35,sport,S18,0.943,0.943,5,"Sementara itu, pengalaman bermain bersama Aaron di Asian Games membuat Tee juga masuk dalam daftar opsi.",14
+35,sport,S19,1.4111,1.411,9,Aaron sendiri tidak terlalu khawatir menghadapi tantangan membangun chemistry dengan pasangan baru.,7
+35,sport,S20,1.1843,1.1842,6,Pengalamannya tampil di dua Olimpiade menjadi modal untuk menjalani proses kualifikasi menuju Los Angeles.,10
+35,sport,S21,0.2678,0.2678,1,"Dua tahun bukan waktu yang lama, tapi aku tidak sombong.",25
+35,sport,S22,1.9935,1.9935,14,"Saya percaya, dan memiliki pengalaman yang cukup untuk melewati periode kualifikasi Olimpiade satu tahun, bahkan dengan pasangan baru,"" kata Aaron.",1
+35,sport,S23,1.1483,1.1483,8,"""Saya telah bermain di dua Olimpiade, dan saya tahu semua orang memulai dengan pijakan yang sama ketika kualifikasi dimulai.",11
+35,sport,S24,0.3314,0.3314,1,"Terlepas dari peringkat Anda, semua orang memulai dengan nol poin.",23
+35,sport,S25,0.2572,0.2572,1,"Jadi saya tidak berpikir itu akan terlalu sulit bagi saya,"" ujarnya.",26
+36,sport,S0,1.4432,1.4432,3,Badminton Asia telah melakukan undian yang akan tampil di Badminton Asia Mixed Team Championship 2027.,1
+36,sport,S1,0.3636,0.3636,1,"Hasilnya, Indonesia bergabung dengan Malaysia.",7
+36,sport,S2,1.0374,1.0374,3,"Badminton Asia Mixed Team Championship atau Kejuaraan Tim Campuran Bulutangkis Asia akan berlangsung di Qingdao Conson Gymnasium, Qingdao, Shandong, China, mulai 12-17 Januari 2027.",4
+36,sport,S3,1.2792,1.2792,4,"Menatap ajang tersebut, Badminton Asia melakukan undian untuk tim-tim peserta.",2
+36,sport,S4,1.2732,1.2732,3,"Dari hasil undian yang dilakukan Selasa (22/12/2026), tim bulutangkis Indonesia masuk dalam Grup B bersama Malaysia, Filipina, dan Kazakhstan.",3
+36,sport,S5,0.9009,0.9009,3,"Sejauh ini, program latihan dan persiapan menuju Badminton Asia Mixed Team Championships (BATMC) dan Malaysia Open 2027 sudah dimulai sejak 21 Desember 2026.",5
+36,sport,S6,0.7025,0.7025,1,Grup A China India Hong Kong Grup B Indonesia Malaysia Filipina Kazakhstan Grup C Jepang Thailand Uni Emirat Arab Myanmar Grup D Korea Taiwan Singapura Macau.,6
+37,sport,S0,0.9009,0.9431,6,"Giacomo Agostini, Valentino Rossi, dan Marc Marquez punya catatan istimewa dalam sejarah balap motor.",11
+37,sport,S1,1.2774,1.3372,9,"Ketiganya pernah membukukan 12 fastest lap dalam satu musim di kelas premier, jumlah terbanyak dalam daftar rekor tersebut.",4
+37,sport,S2,0.7106,0.7439,5,Catatan paling menonjol ditorehkan Agostini pada musim 1972.,12
+37,sport,S3,1.0471,1.0961,9,Pebalap legendaris Italia itu mencatatkan lap tercepat dalam 12 dari 13 balapan yang diikutinya bersama MV Agusta.,10
+37,sport,S4,0.6025,0.6308,4,Valentino Rossi menyamai catatan tersebut pada 2003.,15
+37,sport,S5,1.2162,1.2732,9,"Saat masih membela Honda, The Doctor membukukan 12 fastest lap dari 16 balapan atau 75 persen dari seluruh seri musim itu.",7
+37,sport,S6,0.5539,0.5799,6,Marc Marquez juga pernah mencapai angka serupa.,17
+37,sport,S7,1.3787,1.4433,11,Pebalap asal Spanyol tersebut mencatatkan 12 fastest lap pada musim 2014 dan kembali mengulanginya pada 2019.,3
+37,sport,S8,1.6622,1.7401,12,"Pada 2014, Marquez membukukan 12 fastest lap dari 18 balapan.",2
+37,sport,S9,1.1262,1.179,10,"Lima tahun kemudian, dia kembali mencapai angka tersebut dengan mencatatkan 12 lap tercepat dari 19 seri yang diikutinya.",9
+37,sport,S10,0.7038,0.7368,8,"Dengan demikian, Marquez menempati dua posisi dalam lima catatan terbaik.",13
+37,sport,S11,1.2204,1.2775,9,"Sementara itu, posisi berikutnya ditempati Mick Doohan yang membukukan 11 fastest lap dari 15 balapan pada musim 1997.",6
+37,sport,S12,0.5838,0.6112,5,Dominasi Agostini juga terlihat pada musim 1968.,16
+37,sport,S13,1.1907,1.2464,9,"Saat itu, seperti merujuk data Motosan , dia mencatatkan fastest lap dalam seluruh 10 balapan yang diikutinya di kelas 500cc.",8
+37,sport,S14,1.6931,1.7724,15,"Di luar lima catatan teratas, sejumlah pebalap lain juga pernah membukukan sembilan fastest lap dalam satu musim.",1
+37,sport,S15,0.15,0.157,0,Mereka di antaranya Dani Pedrosa pada 2012 dan Casey Stoner pada 2008.,19
+37,sport,S16,1.2599,1.3189,10,"Sementara itu, Mike Hailwood mencatatkan delapan fastest lap pada musim 1965.",5
+37,sport,S17,0.2659,0.2783,1,"Daftar tersebut mencakup kelas premier, termasuk era 500cc sebelum berganti nama menjadi MotoGP.",18
+37,sport,S18,0.6066,0.635,6,Catatan para pebalap dari generasi berbeda itu memperlihatkan persaingan panjang dalam urusan mencetak lap tercepat di kejuaraan dunia balap motor.,14
+38,sport,S0,1.9634,1.9634,16,"Ketua Umum KONI Pusat Marciano Norman meminta NTB, NTT, dan DKI Jakarta mulai menyosialisasikan Pekan Olahraga Nasional (PON) XXII/2028 sejak 2027.",3
+38,sport,S1,0.3327,0.3327,2,Sosialisasi perlu dilakukan lebih awal agar masyarakat mengetahui dan ikut menyambut ajang olahraga nasional tersebut.,24
+38,sport,S2,1.6103,1.6102,15,"Arahan itu disampaikan Marciano saat mengukuhkan dan melantik Ketua Umum Panitia Besar (PB) PON XXII/2028 wilayah NTB, Gubernur NTB Lalu Muhamad Iqbal, di Lombok, Selasa (22/12/2026).",5
+38,sport,S3,1.3078,1.3078,14,"Dalam kesempatan yang sama, Marciano juga mengukuhkan dan melantik Ketua Umum KONI NTB periode 2026-2030, Mohan Roliskana.",7
+38,sport,S4,1.1614,1.1614,11,"""Saya mengucapkan selamat kepada jajaran kepengurusan KONI NTB masa bakti 2026-2030 dan jajaran PB PON XXII/2028 wilayah NTB yang baru saja dilantik.",11
+38,sport,S5,0.5459,0.5459,7,"Semoga amanah ini dapat dijalankan dengan penuh tanggung jawab, dedikasi, dan integritas demi kemajuan olahraga di NTB,"" ujar Marciano Norman dalam keterangan tertulisnya.",18
+38,sport,S6,2.3208,2.3208,18,Marciano meminta KONI NTB dan PB PON XXII/2028 wilayah NTB bekerja sama untuk menyukseskan lima aspek utama atau panca sukses PON.,1
+38,sport,S7,0.3367,0.3367,1,"Kelimanya meliputi sukses penyelenggaraan, prestasi, administrasi, perekonomian, dan publikasi.",23
+38,sport,S8,1.2871,1.2871,12,Penetapan NTB dan NTT sebagai tuan rumah bersama PON 2028 telah diputuskan dalam Musornaslub KONI 2022.,8
+38,sport,S9,0.4415,0.4415,4,"Karena itu, Marciano menilai saat ini menjadi momentum bagi kedua daerah untuk membuktikan kepercayaan tersebut melalui kerja nyata.",20
+38,sport,S10,1.1992,1.1992,10,"Pada PON XXII/2028, DKI Jakarta juga akan berperan sebagai wilayah penyangga dengan menggelar sebagian nomor pertandingan yang venuenya tidak tersedia di NTB dan NTT.",10
+38,sport,S11,1.1011,1.1011,8,Marciano meminta ketiga wilayah bekerja sama dan menjaga kualitas penyelenggaraan.,12
+38,sport,S12,1.4344,1.4344,12,"""Baik NTT, NTB, maupun DKI Jakarta harus bersama-sama bekerja.",6
+38,sport,S13,0.8684,0.8685,5,"Kualitas penyelenggaraan dan publikasi harus sama baiknya,"" tegas Marciano.",15
+38,sport,S14,1.7431,1.743,15,"Untuk memasyarakatkan PON XXII/2028, Marciano mendorong NTB, NTT, dan DKI Jakarta memulai rangkaian sosialisasi pada 2027.",4
+38,sport,S15,0.2012,0.2012,1,"Kegiatannya dapat diawali dengan peluncuran di masing-masing wilayah, hitung mundur satu tahun menuju PON, serta berbagai aktivitas lainnya.",25
+38,sport,S16,0.3473,0.3473,2,"""PON merupakan satu-satunya multievent olahraga nasional yang selalu kita diselenggarakan empat tahun sekali.",22
+38,sport,S17,0.2009,0.2009,1,"Melihat dari segi penyelenggaraannya harus lebih baik,"" ujarnya.",26
+38,sport,S18,0.8295,0.8295,10,"Marciano berharap PON XXII/2028 tidak hanya menghasilkan atlet-atlet Indonesia berprestasi dunia, tetapi juga menjadi momentum promosi sport tourism.",16
+38,sport,S19,0.6275,0.6275,6,"Dengan demikian, penyelenggaraan PON diharapkan dapat meninggalkan dampak ekonomi jangka panjang bagi masyarakat di daerah tuan rumah.",17
+38,sport,S20,1.0305,1.0305,12,"""NTB merupakan daerah yang ingin dikunjungi masyarakat Indonesia karena keindahan alamnya,"" kata Marciano.",13
+38,sport,S21,0.9778,0.9778,12,"Dari sisi prestasi, Marciano juga berharap kontingen NTB mampu memaksimalkan status tuan rumah untuk bersaing di papan atas klasemen nasional.",14
+38,sport,S22,1.2229,1.2229,14,"""Saya berharap NTB dapat menembus peringkat 7 besar, seperti capaian NTB pada PON Pantai I/2026 Jakarta yang menjadi peringkat terbaik dalam 10 tahun terakhir,"" katanya.",9
+38,sport,S23,0.4486,0.4485,5,Optimisme tersebut didukung potensi atlet NTB yang dinilai mampu bersaing di tingkat regional hingga dunia.,19
+38,sport,S24,2.1023,2.1023,18,"Untuk menjaga konsistensi pembinaan, Marciano meminta KONI NTB dan PB PON XXII/2028 wilayah NTB memperkuat kolaborasi dengan pemerintah daerah, pihak swasta, dan masyarakat.",2
+38,sport,S25,0.3579,0.3579,3,Tata kelola organisasi yang solid juga harus menjadi fondasi dalam mempersiapkan penyelenggaraan PON.,21
+39,sport,S0,1.4538,1.4538,6,Pengurus Pusat Persatuan Bola Voli Seluruh Indonesia (PP PBVSI) menyambut positif kembalinya voli pantai ke dalam daftar cabang olahraga SEA Games 2027 di Malaysia.,4
+39,sport,S1,1.4171,1.4171,6,PBVSI pun membidik medali emas dari cabang tersebut.,5
+39,sport,S2,0.6284,0.6284,3,"Wakil Kepala Bidang Pembinaan Prestasi (Wakabid Binpres) PP PBVSI, Loudry Maspaitella, menyebut keputusan tersebut merupakan hasil perjuangan Indonesia dan menjadi keuntungan bagi Merah Putih.",11
+39,sport,S3,1.983,1.983,6,"Menurut Loudry, jika voli pantai tidak dipertandingkan, Indonesia berpotensi kehilangan peluang meraih medali dari sektor putra maupun putri.",1
+39,sport,S4,1.0176,1.0176,4,"Padahal, kedua sektor tersebut dinilai memiliki potensi besar untuk menyumbangkan medali.",9
+39,sport,S5,1.8595,1.8595,6,"""Sektor putra disebut berpeluang meraih medali emas, sementara sektor putri berpotensi menyumbangkan medali perak,"" kata Loudry dalam keterangan tertulisnya, dikutip Selasa (22/12/2026).",3
+39,sport,S6,1.9108,1.9108,8,"Loudry menegaskan, voli pantai masih menjadi salah satu andalan Indonesia dalam perburuan medali emas di SEA Games.",2
+39,sport,S7,1.1174,1.1174,4,Kepastian cabang olahraga tersebut dipertandingkan juga memberikan ruang lebih luas bagi PBVSI untuk menyusun program pembinaan.,7
+39,sport,S8,0.4701,0.4701,1,"Dengan begitu, federasi dapat mematangkan persiapan atlet secara lebih terarah sebelum berlaga di Malaysia pada 2027.",14
+39,sport,S9,1.1981,1.1981,5,"Sementara itu, Loudry mengakui persaingan di sektor voli indoor putra Asia Tenggara diprediksi berlangsung ketat.",6
+39,sport,S10,0.6218,0.6218,2,Sejumlah negara dinilai terus mengalami perkembangan dan peningkatan kualitas permainan.,12
+39,sport,S11,0.2701,0.2701,1,"""Vietnam menjadi salah satu lawan yang patut diwaspadai.",17
+39,sport,S12,0.5676,0.5676,2,"Tim tersebut dinilai menunjukkan perkembangan positif sehingga Indonesia dituntut melakukan persiapan serius agar tetap mampu bersaing dan mempertahankan prestasi,"" tuturnya.",13
+39,sport,S13,0.3901,0.3901,2,Adapun hasil sebagai runner-up di Asian Games 2026 Nagoya disebut menjadi modal positif bagi Indonesia untuk menatap multievent terbesar di Asia Tenggara tersebut.,15
+39,sport,S14,0.6922,0.6923,2,"Sebelumnya, Menpora Erick Thohir menegaskan penambahan nomor pertandingan harus segera ditindaklanjuti dengan penguatan program pembinaan dan persiapan atlet.",10
+39,sport,S15,1.1034,1.1034,5,Langkah itu diperlukan untuk memaksimalkan peluang Indonesia meraih medali.,8
+39,sport,S16,0.299,0.299,1,"""Sekarang saatnya kita memastikan setiap peluang yang telah diperjuangkan dapat dikonversi menjadi prestasi yang membanggakan Indonesia,"" tegas Erick.",16
+40,sport,S0,2.1987,2.276,17,Komite Olimpiade Indonesia ( KOI ) berhasil memperjuangkan penambahan tiga cabang olahraga (cabor) dalam penyelenggaraan SEA Games 2027 di Malaysia.,1
+40,sport,S1,1.2942,1.3398,7,Keberhasilan tersebut merupakan hasil diplomasi KOI dalam mengawal arahan Presiden RI Prabowo Subianto serta dukungan Menteri Pemuda dan Olahraga (Menpora) Erick Thohir.,5
+40,sport,S2,1.5569,1.6116,14,Keputusan penambahan cabang olahraga tersebut disahkan dalam rapat Southeast Asian Games Federation (SEAGF) di Malaysia pada 18 Desember 2026.,2
+40,sport,S3,0.7162,0.7414,3,"Tiga cabor yang berhasil ditambahkan adalah panjat tebing, triatlon, dan voli pantai.",19
+40,sport,S4,1.0196,1.0555,7,"Komite Eksekutif KOI, Harry Warganegara, mengatakan keberhasilan ini menjadi bukti upaya Indonesia dalam memperjuangkan kepentingan kontingen Merah Putih di ajang olahraga terbesar Asia Tenggara tersebut.",12
+40,sport,S5,0.947,0.9804,5,"""Keberhasilan ini adalah bukti nyata bahwa KOI mampu menjalankan amanah dan mengawal lobi Bapak Presiden Prabowo serta dukungan resmi Bapak Menpora Erick Thohir demi kepentingan Merah Putih.",13
+40,sport,S6,0.6191,0.6409,5,"Selain itu, capaian ini menegaskan bahwa KOI tetap sukses merawat persahabatan dan semangat kebersamaan negara-negara ASEAN dalam membangun prestasi menuju Asian Games dan Olimpiade,"" kata Harry Warganegara.",21
+40,sport,S7,1.2533,1.2974,10,"Menurut Harry, perjuangan tersebut bermula dari perhatian Presiden Prabowo yang sebelumnya meminta Perdana Menteri Malaysia Anwar Ibrahim untuk meninjau kembali daftar cabang olahraga dan nomor pertandingan SEA Games 2027.",6
+40,sport,S8,1.0805,1.1185,9,Presiden secara khusus mendorong agar cabang-cabang olahraga Olimpiade turut dipertimbangkan.,11
+40,sport,S9,1.1015,1.1403,7,Arahan tersebut kemudian diperkuat melalui surat resmi Menpora Erick Thohir kepada SEAGF dan Kementerian Pemuda dan Olahraga Malaysia.,10
+40,sport,S10,0.7313,0.757,5,Dukungan pemerintah itu menjadi landasan bagi KOI untuk melanjutkan diplomasi di tingkat federasi olahraga kawasan.,15
+40,sport,S11,1.4306,1.4809,10,"Sebelumnya, penyusunan daftar cabang olahraga SEA Games 2027 telah berlangsung sejak 2025.",3
+40,sport,S12,1.1293,1.169,9,"Malaysia Organizing Committee (MASOC) menetapkan daftar awal cabang olahraga pada Juli 2026, kemudian mengumumkan nomor pertandingan pada Oktober 2026.",8
+40,sport,S13,1.1126,1.1517,9,"Dalam proses tersebut, Indonesia menghadapi tantangan karena sekitar 49 persen cabang olahraga yang dipertandingkan pada SEA Games Thailand 2025 sempat tidak masuk dalam daftar awal edisi 2027.",9
+40,sport,S14,0.15,0.1553,0,Perjuangan Indonesia kemudian berlanjut dalam General Assembly Association of National Olympic Committees (ANOC) di Hong Kong pada 7-10 Desember 2026.,25
+40,sport,S15,0.7165,0.7419,2,"Ketua KOI, Raja Sapta Oktohari, bersama tim melakukan pendekatan langsung kepada Presiden SEAGF Tan Sri Muhamad Norza.",18
+40,sport,S16,0.5542,0.5737,4,"Upaya diplomasi tersebut juga mendapat dukungan dari sejumlah negara ASEAN, yakni Thailand, Singapura, Vietnam, dan Filipina.",23
+40,sport,S17,0.6634,0.6867,5,"""Dinamika pembahasan sempat bergerak dari sekadar wacana penambahan nomor pertandingan-seperti voli pantai di bawah bola voli-hingga komunikasi lanjutan pasca-ANOC yang akhirnya membuka ruang penambahan cabor.",20
+40,sport,S18,0.5966,0.6175,3,"Dari awalnya satu cabor yakni panjat tebing (sport climbing), berkembang menjadi tiga cabor lewat lobi lanjutan bersama federasi internasional dan Asia.",22
+40,sport,S19,0.7252,0.7508,5,"Alhamdulillah, hal itu resmi ditetapkan pada rapat SEAGF di Malaysia, 18 Desember 2026 kemarin,"" jelas Harry Warganegara.",16
+40,sport,S20,0.7227,0.7483,2,Ia juga menyampaikan apresiasi kepada Presiden SEAGF Tan Sri Muhamad Norza atas dukungan dan sikap terbuka dalam proses pembahasan tersebut.,17
+40,sport,S21,0.7585,0.7851,7,"Menurutnya, penambahan cabang olahraga tentu berdampak pada biaya penyelenggaraan yang harus ditanggung negara tuan rumah.",14
+40,sport,S22,1.2996,1.3453,9,"Dengan keputusan terbaru itu, SEA Games 2027 akan mempertandingkan total 46 cabang olahraga, 75 disiplin, dan 494 nomor pertandingan.",4
+40,sport,S23,1.2346,1.278,9,"Jumlah tersebut bertambah dari daftar awal yang ditetapkan pada 30 Oktober 2026, yakni 43 cabang olahraga, 72 disiplin, dan 473 nomor pertandingan.",7
+40,sport,S24,0.5379,0.5569,5,"Penambahan ini diharapkan dapat menjaga peluang Indonesia dalam persaingan perebutan medali, sekaligus memberikan kesempatan lebih luas bagi atlet Merah Putih untuk menunjukkan kemampuan mereka di SEA Games 2027.",24
+41,sport,S0,0.15,0.194,0,Setelah libur lebih dari sebulan Amman Mineral Men's World Tennis Championship 2026 kembali bergulir.,12
+41,sport,S1,0.15,0.194,0,Persaingan Seri VI diprediksi makin panas.,13
+41,sport,S2,0.5774,0.7467,1,"Even tenis pria berkategori M-15, akan dilangsungkan 21-27 Desember di lapangan tenis Bali Beach Country Club, Nusa Dua, Bali, dengan total hadiah 20 ribu dolar AS.",9
+41,sport,S3,0.8119,1.0498,2,"Untuk babak kualifikasi akan diikuti 32 petenis dari tuju negara termasuk tuan rumah Indonesia, untuk memperebutkan jatah delapan tiket ke babak utama.",6
+41,sport,S4,0.4297,0.5557,1,"Kualifikasi sudah dimulai sejak, Minggu (20/12/2026).",10
+41,sport,S5,1.9148,2.476,5,"Sayangnya, Indonesia belum mampu menambah kuota pemain di babak utama karena Gunawan Trismuwantara dan Lucky Chandra Kurniawan kandas.",1
+41,sport,S6,1.5356,1.9857,4,"Bertanding dilapangan B Bali Beach Country Club, pertarungan antara Lucky Chandra Kurniawan melawan Riku Takahata yang sempat tertunda akibat turunnya hujan, akhirnya menjadi milik pemain Jepang lewat kemenangan 7-5 dan 6-4.",3
+41,sport,S7,0.15,0.194,0,"""Saya memang kurang konsisten dalam laga itu.",14
+41,sport,S8,0.15,0.194,0,"Apalagi intensitas serangan lawan yang lebih tajam bikin saya kerepotan,"" ungkap Lucky seusai pertandingan.",15
+41,sport,S9,0.6674,0.863,2,"Meski dirinya cukup terganggu dengan penundaan pertandingan akibat hujan, namun Lucky enggan menjadikan itu sebagai alasan kekalahan mengingat seluruh pemain juga mengalami hal yang sama.",8
+41,sport,S10,1.6354,2.1148,4,Sementara itu Gunawan Trismuwantara takluk tiga set dari petenis kelahiran Rusia Evgenii Tiurnev.,2
+41,sport,S11,0.9579,1.2386,2,"Kalah 3-6 di set pertama, Gunawan membalasnya dengan 6-4, di set kedua.",5
+41,sport,S12,0.7056,0.9124,2,"Lalu, di set ketiga yang menggunakan format super tiebreak, Gunawa dipaksa takluk dengan skor tipis 7-10 pada laga berdurasi 1 jam 12 menit.",7
+41,sport,S13,0.3445,0.4455,1,"Dengan tumbangnya dua pemain tersebut, Indonesia cuma diwakili tiga orang yakni Muhamad Rifqi Fitriadi, Nathan Barki, dan Anthony Susanto.",11
+41,sport,S14,1.4198,1.836,4,"Sementara di sektor ganda putra, Indonesia menurunkan empat wakil, yakni Rafalentino Ali Da Costa/Ethan David Zapp, Gunawan Trismuwantara/Lucky Chandra Kurniawan, Aldito Dwi Kurniwan/Rafa Mangunsong. serta Anthony Susanto yang berpartner dengan petenis Singapura Shaheed Alam.",4
+42,sport,S0,1.8172,2.1683,6,Pengurus Pusat Indonesia Cycling Federation (PP ICF) menyiapkan 17 pesepeda untuk menuju SEA Games 2027.,2
+42,sport,S1,0.15,0.179,0,Mereka terdiri dari empat disiplin berbeda.,18
+42,sport,S2,1.5037,1.7942,6,"Para atlet ditetapkan dalam Rapat Koordinasi Nasional (Rakornas) ICF di Jakarta, Senin (21/12/2026).",4
+42,sport,S3,1.9636,2.343,5,"Mereka ditetapkan di hadapan tim review Kemenpora, yang terdiri dari enam atlet balap sepeda jalan raya (road race), tiga sepeda gunung (mountain bike), dua BMX trial. dan enam balap sepeda trek (track cycling).",1
+42,sport,S4,1.3804,1.6471,5,"Mengusung tema 'Transformasi ICF: Konsolidasi Organisasi, Sinergi Program, Kolaborasi, dan Akselerasi Prestasi Menuju Panggung Dunia', Rakornas ini menjadi forum untuk mengevaluasi capaian tahun 2026 sekaligus menyelaraskan program kerja pengurus pusat dan daerah untuk tahun 2027.",5
+42,sport,S5,1.6055,1.9157,5,"""Rakornas harus menghasilkan evaluasi yang objektif terhadap capaian organisasi tahun 2026, meliputi tata kelola, pembinaan atlet nasional, kompetisi, sumber daya manusia, infrastruktur, dan tentunya kemitraan strategis,"" kata Sekjen PP ICF Jadi Rajagukguk.",3
+42,sport,S6,0.15,0.179,0,"""Target kita bukan hanya medali, tetapi atlet Indonesia profesional, berintegritas, dan mampu bersaing di tingkat dunia,"" ujarnya menambahkan.",19
+42,sport,S7,0.4273,0.5099,1,Sejumlah pesepeda berpengalaman turut masuk dalam daftar tersebut.,17
+42,sport,S8,0.6733,0.8034,1,"Beberapa di antaranya adalah; Bernard van Aert, Terry Yudha Kusuma, M Andy Royan, hingga Rio Akbar.",11
+42,sport,S9,0.8296,0.9899,3,"Bersamaan dengan itu, PP ICF juga menyiapkan lima pelatih dan delapan personel tim pendukung.",9
+42,sport,S10,0.15,0.179,0,Diharapkan hal ini bisa mengoptimalkan persiapan para atlet untuk menghadapi pentas internasional.,20
+42,sport,S11,1.0138,1.2096,3,Ketua Umum KONI Pusat Marciano Norman yang hadir dalam pembukaan memberikan apresiasi terhadap capaian atlet balap sepeda Indonesia sekaligus menekankan pentingnya kesinambungan pembinaan dari daerah hingga nasional.,8
+42,sport,S12,0.7941,0.9475,3,"""Rakornas ini sangat penting karena salah satu agendanya adalah konsolidasi dan evaluasi,"" ucap Marciano.",10
+42,sport,S13,0.6105,0.7285,1,Adapun ICF kini dipimpin Wakapolri Komjen Pol Wahyu Hadiningrat sebagai Pelaksana Tugas (Plt) menggantikan Listyo Sigit Prabowo.,12
+42,sport,S14,1.2508,1.4924,4,"Dalam SK ICF, Wahyu menjabat Plt untuk masa bakti 2025-2029.",7
+42,sport,S15,0.4656,0.5555,1,"""Seluruh tata kelola pengambilan keputusan serta kesinambungan kepemimpinan harus berpedoman pada anggaran dasar, anggaran rumah tangga, peraturan organisasi, dan kebijakan resmi,"" tutur Jadi Rajagukguk.",13
+42,sport,S16,0.4327,0.5163,1,Dimas Nur Fadhil Road race putri 4.,15
+42,sport,S17,0.15,0.179,0,Ida Ayu Manik Laksmi 5.,21
+42,sport,S18,0.4592,0.5479,1,Dewika Mulya Sova Mountain bike 7.,14
+42,sport,S19,0.4312,0.5145,1,Della Anjar Wulan BMX time trial 10.,16
+42,sport,S20,1.3414,1.6005,3,Rio Akbar Track cycling 12.,6
+43,sport,S0,1.4617,1.4617,5,"Bos Gresini Nadia Padovani mengungkapkan, Joan Mir sempat mempertimbangkan pensiun.",3
+43,sport,S1,1.4279,1.4279,8,Mir diharapkan bisa bangkit seperti Marc Marquez usai gabung Gresini.,4
+43,sport,S2,0.7701,0.7701,5,Pebalap Spanyol itu untuk pertama kalinya memperkuat tim satelit setelah setuju menyeberang ke Gresini.,9
+43,sport,S3,0.8901,0.8901,5,"Sebelumnya, Mir mencuat bersama Suzuki di mana dia menggondol satu titel juara dunia (2020), lalu bernaung di Honda selama empat musim.",8
+43,sport,S4,0.499,0.499,3,Karier Mir bersama pabrikan Jepang itu bisa dibilang berada di titik terendah.,12
+43,sport,S5,0.6653,0.6653,4,Mir sulit kompetitif sehingga finis terbaiknya cuma di posisi 15 klasemen akhir (2025).,10
+43,sport,S6,0.545,0.545,3,"Mir bahkan finis di luar 20 besar back to back di dua musim pertama, sebelum menyudahi MotoGP 2026 di urutan 18.",11
+43,sport,S7,1.7218,1.7218,6,"Padovani mengungkapkan, Joan Mir bertekad membuktikan diri di Gresini.",2
+43,sport,S8,1.3176,1.3176,6,"Padovani menilai, Mir bisa mengambil inspirasi dari kesuksesan Marc Marquez.",5
+43,sport,S9,0.9252,0.9252,4,"Sekadar informasi, mantan superstar balap motor Spanyol itu kompetitif lagi setelah semusim bersama Gresini, lalu memenangi dua titel juara dunia usai dipromosikan ke Ducati pabrikan.",7
+43,sport,S10,0.3076,0.3076,1,"""Dengar, dia harus memilih antara berhenti atau ikut bersama kami -- maksud saya, seandainya kami tidak menghubungi dia, dia pasti sudah balapan sama sekali,"" ujar Padovani kepada saluran YouTube TalkGP.",14
+43,sport,S11,0.3799,0.3799,2,"""Dan fakta bahwa kami menghubungi dia, membangkitkan gairah dia kembali ke dalam permainan ini dan membuktikan dirinya.",13
+43,sport,S12,0.9861,0.9861,5,"Jadi ini sangat penting buat kami, well, Anda balapan untuk sebuah tim yang bukan tim pabrikan, melainkan tim satelit -- sedikit seperti yang dilakukan Marc."" ""Seorang juara dunia seperti Marc tidak akan pernah bergabung dengan sebuah tim satelit, tapi gairah dia untuk mencoba Ducati, untuk kembali dalam permainan ini -- dan pastinya, kami jadi batu loncatan buat dia; kami tahu betul soal ini karena seorang juara dunia seperti dia pantas mendapatkan motor itu."" Apa yang terjadi kemudian adalah dia pergi, Ducati memberi dia kontrak, dan dia lantas memenangi dua titel juara dunia.",6
+43,sport,S13,2.1028,2.1028,9,"Kami berharap Mir akan melakukan yang sama dengan kami,"" Padovani mengungkapkan.",1
+44,sport,S0,1.5078,1.5078,8,Pecinta tinju menanti duel Artur Beterbiev vs Dmitry Bivol jilid tiga.,3
+44,sport,S1,0.3175,0.3175,2,"Kabar-kabarnya sih, mungkin di tahun 2027 nanti.",13
+44,sport,S2,0.7516,0.7516,5,"Dirangkum dari berbagai sumber, Artur Beterbiev menandatangani kesepakatan untuk tiga pertarungan dengan RCC Boxing Promotions pada 11 Desember 2026.",9
+44,sport,S3,1.209,1.209,8,"Nah, RCC juga yang menggelar dua laga terakhir Dmitry Bivol di Rusia.",6
+44,sport,S4,0.3726,0.3726,2,"Bivol baru pertahankan sabuk kelas berat ringan (WBA, IBF, WBO, dan The Ring) kontra Callum Smith 12 Desember kemarin.",12
+44,sport,S5,1.0701,1.0701,7,Artur Beterbiev baru akan naik ring lagi pada 20 Februari 2027.,7
+44,sport,S6,0.7271,0.7271,6,"Beterbiev bakal berlaga di Rusia, namun belum ada pengumuman siapa lawannya.",10
+44,sport,S7,1.7796,1.7796,10,"Diyakini, laga ketiga Beterbiev nanti direncanakan sebagai trilogi kontra Dmitry Bivol.",2
+44,sport,S8,0.5098,0.5098,3,"Namun, trilogi itu belum resmi di-booking, kubu Bivol sendiri menyebut belum ada kesepakatan.",11
+44,sport,S9,1.9103,1.9103,9,"Sejauh ini, Artur Beterbiev vs Dmitry Bivol masih punya kedudukan 1-1.",1
+44,sport,S10,1.2372,1.2372,8,"Beterbiev jadi pemenang di tahun 2024, setahun kemudian Bivol mengalahkannya.",5
+44,sport,S11,0.3148,0.3148,2,Hasil kedua laga itu adalah sama-sama majority decision.,14
+44,sport,S12,1.4322,1.4322,9,Beterbiev sudah berusia 41 tahun dan Bivol sudah berusia 36 tahun.,4
+44,sport,S13,0.8605,0.8605,5,"Beterbiev punya rekor 21-1 dengan 20 kemenangan KO, Bivol dengan rekor 26-1 dengan 12 kemenangan KO.",8
+45,sport,S0,1.9879,2.0995,8,Ducati merekrut Raul Fernandez dari Trackhouse setelah Marc Marquez pensiun.,1
+45,sport,S1,1.257,1.3275,5,"Manajer Fernandez, Paco Sanchez, menegaskan pebalapnya bukanlah pengganti Marquez.",6
+45,sport,S2,0.4305,0.4546,2,Marquez memilih gantung helm di akhir 2026 setelah berkarier selama 14 tahun di MotoGP.,13
+45,sport,S3,0.7701,0.8134,3,"Mantan superstar balap motor Spanyol ini merengkuh delapan gelar juara, berbagi rekor dengan Giacomo Agostini di kelas teratas.",10
+45,sport,S4,0.9854,1.0407,4,"Selain itu, Marc Marquez juga memiliki sederet rekor yang sejauh ini tidak dapat disamai.",9
+45,sport,S5,0.15,0.1584,0,"Di antaranya, jumlah kemenangan grand prix terbanyak dalam semusim (13), pole position dalam semusim (13) dan secara keseluruhan (78).",16
+45,sport,S6,1.3021,1.3751,5,"Sementara itu, Raul Fernandez dipilih Ducati untuk mengisi kursi pebalap yang ditinggalkan Marquez.",5
+45,sport,S7,1.0104,1.0671,3,Pebalap berusia 26 tahun itu akan berbagi garasi dengan Pedro Acosta sampai akhir 2028.,8
+45,sport,S8,1.057,1.1163,4,"Paco Sanchez mengatakan, Fernandez cuma harus tampil sebaik mungkin untuk Ducati.",7
+45,sport,S9,1.3919,1.4699,6,"Pasalnya, Marc Marquez mustahil digantikan pebalap mana pun.",3
+45,sport,S10,1.341,1.4163,4,"""Raul akan jadi seorang pebalap untuk tim Ducati pabrikan, seperti Pedro Acosta.",4
+45,sport,S11,1.4469,1.5281,5,"Tidak ada pengganti untuk Marc, karena Marquez itu tidak tergantikan.",2
+45,sport,S12,0.3079,0.3252,1,"Dia itu seorang legenda hidup dari olahraga ini, dan sudah mencapai angka-angka yang mustahil dilampaui,"" cetus Sanchez.",15
+45,sport,S13,0.5411,0.5715,3,"""Raul harus fokus pada pekerjaan dia, dan memberikan segenap kemampuannya di setiap balapan.",12
+45,sport,S14,0.4282,0.4522,1,Kami akan mendapatkan motor dan tim untuk bersaing demi titel juara.,14
+45,sport,S15,0.7426,0.7843,4,"Pastinya ini bukan pekerjaan yang mudah, karena ada banyak pebalap yang tangguh, dan terlebih kami masih harus melihat motor mana yang ada unggul di beberapa balapan pertama."" ""Namun, saya yakin dia tidak akan mengecewakan manajemen Ducati , yang sudah menaruh kepercayaan besar kepada dia,"" ungkap Paco Sanchez dalam wawancaranya dengan Mundo Deportivo.",11
+46,sport,S0,1.8337,2.0249,10,Tuntas sudah World Esports Championship (WEC) 2026 .,1
+46,sport,S1,0.15,0.1656,0,Tuan rumah Indonesia keluar sebagai juara lewat torehan tiga medali emas.,17
+46,sport,S2,1.0,1.1043,1,"Pada laga final di ICE BSD, Minggu (20/12/2026), Indonesia mendapat tiga medali emas dari kategori Mobile Legend: Bang Bang (MLBB) Putra, MLBB Putri, dan Dota 2.",6
+46,sport,S3,1.0,1.1043,1,"Sementara itu, satu sisanya adalah medali perunggu diperoleh dari kategori PUBG Mobile.",7
+46,sport,S4,0.9037,0.998,6,Ketua Umum Pengurus Besar Esports Indonesia (PB ESI) Muhammad Herindra menyampaikan kebanggaannya atas pencapaian tersebut.,10
+46,sport,S5,1.2595,1.3908,6,Ia menilai keberhasilan WEC 2026 merupakan hasil kerja keras dan kolaborasi berbagai pihak dalam mempersiapkan hingga menyelenggarakan kejuaraan dunia tersebut.,3
+46,sport,S6,0.6679,0.7376,2,"""Kita patut berbangga apa yang kita targetkan dalam World Esports Championship dapat tercapai.",14
+46,sport,S7,1.241,1.3704,6,"Dan itu merupakan kerja keras yang telah diwujudkan oleh para atlet,"" ujar Herindra setelah penutupan WEC 2026.",4
+46,sport,S8,0.6594,0.7282,4,"Herindra menegaskan, keberhasilan tersebut harus menjadi motivasi untuk mempertahankan prestasi Indonesia pada kompetisi internasional berikutnya.",15
+46,sport,S9,0.8503,0.9389,5,"PB ESI akan terus memperkuat pembinaan atlet, termasuk mempersiapkan regenerasi dan menghadapi WEC berikutnya di Kazakhstan pada 2027.",11
+46,sport,S10,0.15,0.1656,0,"""Tetap kita akan siapkan agar intinya kita tetap menjadi juara dunia,"" sambungnya.",18
+46,sport,S11,0.8097,0.8942,5,Presiden International Esports Federation (IESF) Vlad Marinescu turut mengapresiasi kerja kolektif yang berhasil menghadirkan WEC 2026 dalam waktu persiapan singkat.,12
+46,sport,S12,1.1707,1.2928,5,"Menurut dia, komunitas esports Indonesia, federasi nasional, pelatih, dan panitia bekerja intensif demi menyelenggarakan kejuaraan berkualitas bagi para atlet.",5
+46,sport,S13,0.7491,0.8272,2,"""Bersama komunitas Indonesia, federasi nasional, para pelatih, dan seluruh panitia yang bekerja hingga setiap sehari, kami menghadirkan kejuaraan dunia yang luar biasa hanya dalam dua bulan, tanpa kompromi demi para atlet,"" ujar Vlad.",13
+46,sport,S14,0.545,0.6018,3,Menteri Pemuda dan Olahraga Erick Thohir menilai keberhasilan tersebut sejalan dengan besarnya potensi demografi Indonesia.,16
+46,sport,S15,0.9829,1.0854,5,Sekitar 125 juta penduduk Indonesia berusia di bawah 30 tahun menjadi modal penting bagi pengembangan esports sebagai olahraga sekaligus sektor ekonomi baru.,8
+46,sport,S16,1.4171,1.5649,7,"""Esports ini olahraga masa depan.",2
+46,sport,S17,0.9101,1.0051,4,"Kita harus dukung olahraga esports ini sebagai pertumbuhan ekonomi baru, pembukaan lapangan pekerjaan, sekaligus prestasi,"" ungkap Erick.",9
+47,sport,S0,1.4466,1.7688,8,"Manajer Raul Fernandez , Paco Sanchez, mengatakan Aprilia tak menghargai pebalapnya.",3
+47,sport,S1,1.3886,1.6978,8,"Aprilia tak mempromosikan Fernandez ke tim pabrikan, sebelum digaet Ducati.",4
+47,sport,S2,1.4694,1.7967,8,"Raul Fernandez sejatinya masih akan membela Trackhouse, tim satelit Aprilia, setelah memperpanjang kontraknya hingga 2028.",2
+47,sport,S3,0.15,0.1834,0,"Namun, Ducati memilih pebalap Spanyol itu untuk menggantikan Marc Marquez, yang pensiun di akhir musim lalu.",12
+47,sport,S4,1.0427,1.2749,6,"Pada prosesnya, Trackhouse melepas Raul Fernandez ke Ducati setelah kontraknya ditebus seharga 10 juta euro.",6
+47,sport,S5,0.9733,1.1901,5,Fernandez akhirnya memutuskan afiliasinya dengan Aprilia setelah empat musim.,7
+47,sport,S6,1.7231,2.1068,9,Sanchez mengkritik Aprilia setelah Raul Fernandez resmi berseragam Ducati.,1
+47,sport,S7,0.315,0.3852,2,"Disebutkan dia, tim Borgo Panigale itu bahkan sudah lama mengintai Fernandez sejak berlaga di kelas menengah.",10
+47,sport,S8,0.6803,0.8318,4,"""Saya kira Aprilia meremehkan dia, dan tidak pernah memberi dia kesempatan untuk lompat ke tim pabrikan, sesuatu yang justru dilakukan Ducati,"" sengat Paco Sanchez kepada Mundo Deportivo.",8
+47,sport,S9,0.4187,0.512,3,"""Ducati telah memantau Raul selama bertahun-tahun, paling tidak sejak penampilan fantastis dia di Moto2.",9
+47,sport,S10,0.15,0.1834,0,"Gigi Dall'Igna itu seorang genius dalam mengenali bakat seorang pebalap, tanpa harus mempertimbangkan hasil mereka."" ""Menurut saya, mereka telah menghargai karier olahraganya, usia mudanya, bakatnya, serta tekad yang ia tunjukkan saat menghadapi balapan.",13
+47,sport,S11,0.287,0.351,2,"Raúl sudah tahu rasanya memenangi balapan di MotoGP, dan itu selalu menjadi sebuah jaminan,"" Sanchez menambahkan.",11
+47,sport,S12,1.2553,1.5348,7,Raul Fernandez sendiri menghabiskan empat musim di Trackhouse.,5
+47,sport,S13,0.15,0.1834,0,"Musim 2026 menandai performa terbaik berusia 26 tahun itu setelah meraih delapan podium, termasuk dua kemenangan balapan grand prix, sekali pole, dan finis ketujuh di klasemen akhir.",14
+48,sport,S0,1.1997,1.1997,9,JJ Equestrian Center baru saja menggelar Kejuaraan Nasional Equestrian 2026 .,7
+48,sport,S1,0.6688,0.6689,3,DKI Jakarta keluar sebagai juara umum.,18
+48,sport,S2,0.859,0.859,8,"Kejurnas itu digelar di venue berkuda megah yang berlokasi di Depok, Jawa Barat, 15-20 Desember 2026.",11
+48,sport,S3,0.5247,0.5247,4,"Kejuaraan yang menjadi salah satu agenda bergengsi di penghujung musim kompetisi ini diikuti oleh 10 kontingen dengan melibatkan 161 pasangan atlet dan kuda yang berkompetisi pada kategori Dressage dan Jumping, baik nomor Beregu maupun Individual.",22
+48,sport,S4,1.0683,1.0683,6,"Berlangsung selama enam hari, Kejurnas menyuguhkan persaingan kompetitif antarkontingen dalam perebutan medali hingga berakhir dengan keberhasilan DKI Jakarta meraih gelar Juara Umum.",10
+48,sport,S5,0.8005,0.8006,4,"Teknologi Arena Dukung Kelancaran Kejurnas Meski sempat terkendala cuaca hujan deras, secara keseluruhan rangkaian pertandingan Kejurnas dapat berjalan dengan lancar.",13
+48,sport,S6,0.7648,0.7648,5,Dukungan infrastruktur dan teknologi arena pertandingan menjadi salah satu faktor penting di balik kesuksesan penyelenggaraan kejuaraan tersebut.,15
+48,sport,S7,0.7882,0.7882,5,Penerapan teknologi Subsoil Irrigation System pada arena pertandingan utama JJ Equestrian Center berperan dalam menjaga kelembapan permukaan arena saat cuaca panas sekaligus membantu mengatasi genangan air ketika hujan turun.,14
+48,sport,S8,0.4671,0.4672,3,Teknologi tersebut turut menunjang kenyamanan dan keamanan atlet maupun kuda selama menjalani pertandingan.,23
+48,sport,S9,1.6841,1.6841,14,"""Secara keseluruhan Kejurnas berjalan lancar dengan menghadirkan pertandingan-pertandingan yang kompetitif dari seluruh kontingen yang berpartisipasi,"" ujar Ketua Penyelenggara Kejurnas Equestrian 2026, Jessie Cuaca, dalam rilis kepada detikSport.",2
+48,sport,S10,0.8562,0.8562,7,"Kelas U14, Langkah Positif Menuju Regenerasi Atlet Terselenggara berkat kolaborasi JJ Equestrian Center dengan Pengprov PORDASI DKI Jakarta selaku tuan rumah, Kejurnas kali ini juga menghadirkan format baru melalui penambahan kelas pertandingan kelompok umur U14, sesuai dengan kebijakan PP PORDASI.",12
+48,sport,S11,0.6329,0.6329,4,"Kehadiran kelas U14 memberikan warna tersendiri dalam penyelenggaraan Kejurnas, sekaligus membuka kesempatan bagi para atlet usia dini untuk menunjukkan kemampuan mereka di pentas nasional.",19
+48,sport,S12,1.2671,1.2671,9,"""Penambahan kelas pertandingan U14 sangat berdampak positif sebagai ajang pembinaan bagi para atlet usia dini agar berkesempatan mengikuti kompetisi di level nasional, yang juga diharapkan menjadi tahapan regenerasi atlet berkuda equestrian di Indonesia,"" lanjut Jessie.",6
+48,sport,S13,1.5287,1.5286,10,"Jessie menegaskan bahwa melalui penyelenggaraan Kejurnas kali ini, JJ Equestrian Center berkomitmen untuk terus mendukung program pengembangan olahraga berkuda equestrian di Tanah Air.",4
+48,sport,S14,2.0446,2.0447,13,"DKI Jakarta Akhiri Dominasi Jawa Barat, Papua Selatan Curi Perhatian Persaingan dalam perebutan gelar Juara Umum Kejurnas Equestrian 2026 berakhir dengan keberhasilan Kontingen DKI Jakarta memuncaki klasemen akhir perolehan medali dengan koleksi 6 emas, 2 perak, dan 4 perunggu.",1
+48,sport,S15,1.1419,1.1419,8,Capaian tersebut sekaligus mengakhiri dominasi Kontingen Jawa Barat yang selama empat tahun berturut-turut menyandang gelar Juara Umum Kejurnas.,9
+48,sport,S16,0.6779,0.6779,4,"Tahun ini, Jawa Barat menempati posisi runner-up dengan raihan 3 medali emas, 2 perak, dan 1 perunggu.",17
+48,sport,S17,0.5438,0.5438,3,Tak kalah menarik adalah pencapaian Kontingen Papua Selatan.,21
+48,sport,S18,0.6257,0.6257,3,"Dalam penampilan perdananya, Papua Selatan langsung mencuri perhatian dengan menembus tiga besar klasemen akhir perolehan medali berkat koleksi 3 emas dan 1 perunggu.",20
+48,sport,S19,1.5951,1.5951,14,"Keberhasilan Papua Selatan menjadi salah satu catatan menarik dalam Kejurnas tahun ini, sekaligus memberikan gambaran positif mengenai perkembangan potensi olahraga berkuda equestrian di dalam negeri.",3
+48,sport,S20,1.3481,1.3481,10,Menutup Musim Kompetisi dengan Semangat Pengembangan Kejurnas Equestrian 2026 merupakan kompetisi terakhir di kalender 2026 yang diwarnai masifnya perkembangan olahraga berkuda equestrian di Indonesia.,5
+48,sport,S21,1.1492,1.1492,8,"Kesuksesan penyelenggaraan Kejurnas, persaingan antarkontingen yang kompetitif, serta terbukanya ruang pembinaan bagi atlet usia dini menjadi modal positif dalam menyongsong musim kompetisi mendatang.",8
+48,sport,S22,0.7635,0.7635,6,"""Atas nama segenap panitia penyelenggara, kami mengucapkan terima kasih atas dukungan para sponsor serta seluruh kontingen berikut seluruh komponen di dalamnya yang telah berpartisipasi di Kejurnas tahun ini, dan semoga ke depannya olahraga berkuda equestrian semakin maju dan lebih berkembang lagi,"" tutup Jessie.",16
+49,sport,S0,1.1812,1.2114,9,Narantraya Jeihan Widjaya kembali tampil gemilang di Kejuaraan Nasional (Kejurnas) PORDASI 2026 .,10
+49,sport,S1,1.3595,1.3944,12,"Atlet berkuda berusia 12 tahun itu berhasil merebut medali emas kelas Jumping Individu U-14 setelah melewati persaingan ketat dalam tiga babak pertandingan yang digelar di JJ Equestrian Centre, Sawangan, Depok, Jawa Barat.",5
+49,sport,S2,1.0522,1.0792,7,"Mewakili kontingen Papua Selatan, Jeihan turun bersama kudanya yang bernama Diego Arterix.",18
+49,sport,S3,0.3557,0.3649,1,Perjalanannya menuju podium tertinggi juga tidak mudah.,31
+49,sport,S4,1.0643,1.0915,7,"Ia harus menuntaskan Round 1, Round 2, hingga babak ketiga atau jump-off untuk memastikan gelar juara.",17
+49,sport,S5,1.245,1.2769,12,"Pada Round 1, Jeihan langsung menunjukkan penampilan solid.",8
+49,sport,S6,1.1348,1.1638,5,"Ia menyelesaikan lintasan dengan catatan waktu 51,63 detik tanpa penalti, baik dari kesalahan lompatan maupun batas waktu.",13
+49,sport,S7,0.4772,0.4894,3,Hasil tersebut membuatnya berada di jajaran terdepan persaingan.,30
+49,sport,S8,0.5737,0.5884,3,Tantangan semakin besar pada Round 2.,28
+49,sport,S9,0.9432,0.9673,7,Jeihan kembali dituntut menjaga kecepatan dan ketepatan saat melewati setiap rintangan.,21
+49,sport,S10,0.3526,0.3616,2,Ia pun mampu mengatasinya dengan sangat baik.,32
+49,sport,S11,1.8741,1.922,12,"Bersama Diego Arterix, Jeihan mencatatkan waktu 43,09 detik dan kembali menyelesaikan lintasan tanpa penalti.",1
+49,sport,S12,0.53,0.5436,4,Catatan sempurna Jeihan di dua babak awal ternyata juga dibukukan Dellicia Beby kotingen asal Jawa Tengah yang menunggangi kuda bernama Wilo.,29
+49,sport,S13,0.6117,0.6274,4,Kedua rider sama-sama mengumpulkan nol penalti sehingga pertandingan harus dilanjutkan ke babak jump-off untuk menentukan siapa yang berhak membawa medali emas.,27
+49,sport,S14,1.0488,1.0756,10,"Pada babak penentuan, Jeihan kembali tampil tenang.",19
+49,sport,S15,0.8966,0.9195,4,Ia mampu menjaga ritme dan kecepatan Diego Arterix saat melewati rintangan.,23
+49,sport,S16,1.4786,1.5164,11,"Hasilnya, Jeihan membukukan waktu 36,69 detik tanpa penalti.",3
+49,sport,S17,1.0999,1.1282,9,Catatan tersebut memastikan dirinya keluar sebagai juara kelas Jumping Individu U-14.,15
+49,sport,S18,1.32,1.3537,7,"Sedangkan, Dellicia harus puas membawa pulang medali perak setelah menyelesaikan jump-off dalam waktu 46,54 detik dengan total 13 penalti, terdiri dari satu penalti waktu dan 12 penalti lompatan.",6
+49,sport,S19,1.1465,1.1758,10,"Sementara itu, medali perunggu diraih oleh Alsha Hafidza Fajri kontingen asal Sumatera Barat bersama kuda Jadi Jaya Joy, dengan total empat penalti dalam dua babak awal dan catatan waktu 43,87 detik pada Round 2.",12
+49,sport,S20,1.2377,1.2694,10,Emas di nomor individu ini melengkapi pencapaian Jeihan di Kejurnas Pordasi 2026.,9
+49,sport,S21,0.6622,0.6792,5,"Sehari sebelumnya, dia lebih dulu menyumbangkan medali perak untuk Kontingen Papua Selatan di kategori Jumping Beregu U-14.",26
+49,sport,S22,1.0865,1.1144,9,Dua hasil tersebut menunjukkan konsistensinya dalam persaingan nomor jumping pada kejuaraan nasional kali ini.,16
+49,sport,S23,1.6034,1.6446,16,Jeihan bukan nama baru dalam persaingan olahraga berkuda nasional.,2
+49,sport,S24,0.733,0.7519,3,"Sepanjang 2026, atlet berusia 12 tahun itu telah mengikuti sejumlah kompetisi dan mengoleksi beberapa podium.",25
+49,sport,S25,0.897,0.9201,5,"Salah satunya di Piala Panglima TNI 2026, ketika dia menjadi runner-up kelas Show Jumping 105 cm U-21 bersama kuda Willoo.",22
+49,sport,S26,0.15,0.1538,0,Prestasi lainnya datang dari JJ All Star 2026.,34
+49,sport,S27,1.3166,1.3504,10,"Bersama kuda Lady Bolero, Jeihan meraih posisi kedua di kelas Show Jumping 95 cm U-18.",7
+49,sport,S28,0.7764,0.7964,6,Dia juga finis di posisi ketiga pada kelas 80 cm U-16 dan 90 cm U-18.,24
+49,sport,S29,0.2896,0.297,1,"Sementara di Djiugo Next Adventure 2026, Jeihan mendapatkan runner up, Dia juga pernah menjadi runner-up di Shark Anantya.",33
+49,sport,S30,1.4008,1.4368,12,Deretan hasil tersebut memperlihatkan perkembangan Jeihan dalam menghadapi persaingan di berbagai kelas dan kejuaraan.,4
+49,sport,S31,0.9768,1.002,6,"Meski masih berusia 12 tahun, dia sudah mampu bersaing dengan atlet-atlet dari berbagai daerah, termasuk di kelas yang memiliki tingkat persaingan lebih tinggi.",20
+49,sport,S32,1.1078,1.1362,7,Tambahan emas di Kejurnas Pordasi 2026 pun menjadi pencapaian penting bagi Jeihan sekaligus Kontingen Papua Selatan.,14
+49,sport,S33,1.1669,1.1968,11,Keberhasilannya menyabet emas dalam kategori individu tanpa penalti dan perunggu dalam kategori beregu menjadi bukti penampilan solid di lintasan dan menambah catatan prestasinya di cabang olahraga berkuda nasional,11

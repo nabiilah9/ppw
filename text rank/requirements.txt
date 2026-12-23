@@ -1,0 +1,6 @@
+streamlit>=1.55
+requests
+beautifulsoup4
+pandas
+numpy
+scikit-learn

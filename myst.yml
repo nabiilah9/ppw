@@ -16,6 +16,7 @@ project:
     - file: Klasifikasi-Berita-TfIdf.ipynb
     - file: Klasifikasi-Berita-TfIdf-Pca.ipynb
     - file: skipgram.ipynb
+    - file: TextRank.ipynb
 
 site:
   template: book-theme

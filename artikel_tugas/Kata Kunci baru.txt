@@ -1,0 +1,39 @@
+    (
+        "automatic essay scoring"
+        OR "automated essay scoring"
+        OR "automatic short answer scoring"
+        OR "automated short answer scoring"
+        OR "automated short answer grading"
+        OR "essay assessment"
+        OR "automated writing evaluation"
+        OR "short answer assessment"
+    )
+    AND
+    (
+        "semantic similarity"
+        OR "cosine similarity"
+        OR "semantic textual similarity"
+        OR "sentence embedding"
+        OR "text embedding"
+        OR "word embedding"
+        OR "Transformer"
+        OR "BERT"
+        OR "Sentence-BERT"
+        OR "large language model"
+        OR "pre-trained language model"
+        OR "TF-IDF"
+        OR "Word2Vec"
+        OR "machine learning"
+        OR "deep learning"
+    )
+    AND
+    (
+        "student answer"
+        OR "student response"
+        OR "reference answer"
+        OR "model answer"
+        OR "answer key"
+        OR "Indonesian language"
+        OR "Bahasa Indonesia"
+    )
+)

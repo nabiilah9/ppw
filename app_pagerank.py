@@ -43,8 +43,22 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; PageRankCrawler/1.0; student-
 SKIP_EXT = (".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".ico", ".pdf", ".zip", ".rar", ".gz",
             ".mp3", ".mp4", ".avi", ".mov", ".css", ".js", ".xml", ".json", ".doc", ".docx", ".xls",
             ".xlsx", ".ppt", ".pptx", ".exe", ".dmg", ".apk", ".woff", ".woff2")
-LEVEL_DOMAIN = "Domain (antarwebsite)"
-LEVEL_URL = "Halaman (URL)"
+
+# Level graph selalu domain (antarwebsite).
+LEVEL = "Domain (antarwebsite)"
+
+# Pengaturan tetap (dibuat maksimal; tidak lagi tampil di sidebar).
+MAX_PAGES = 1000          # maks halaman dikunjungi
+MAX_LINKS = 200           # maks tautan per halaman
+MAX_PER_DOMAIN = 200      # maks halaman per domain
+FOLLOW_EXTERNAL = True    # ikuti tautan ke domain lain
+STRIP_QUERY = True        # abaikan query string
+RESPECT_ROBOTS = True     # patuhi robots.txt
+WORKERS = 16              # thread paralel
+TIMEOUT = 30              # detik
+DELAY = 0.0               # jeda per request
+DAMPING = 0.85            # damping factor PageRank
+VIEWER_NODES = 1500       # maks node dikirim ke viewer
 
 
 # ============================================================================ URL
@@ -69,7 +83,7 @@ def ensure_scheme(url):
 
 
 def domain_of(url):
-    """Domain dari URL. Nama tanpa skema (mis. 'en.wikipedia.org' dari file hasil level domain) dianggap host."""
+    """Domain dari URL (tanpa 'www.')."""
     host = urlparse(url if "://" in url else "//" + url).netloc.lower()
     return host[4:] if host.startswith("www.") else host
 
@@ -163,53 +177,30 @@ def crawl(cfg, on_progress):
             "max_depth": cfg["max_depth"]}
 
 
-# ============================================================================ Upload
-def parse_upload(file):
-    """Terima graph_edges.csv (kolom source,target) atau graph.json (nodes/edges)."""
-    name = file.name.lower()
-    depth_of = {}
-    if name.endswith(".json"):
-        d = json.load(file)
-        raw = d.get("edges") or d.get("links") or []
-        edges = [(str(e["source"]), str(e["target"])) for e in raw]
-        depth_of = {str(n["id"]): n["depth"] for n in d.get("nodes", []) if n.get("depth") is not None}
-    else:
-        df = pd.read_csv(file)
-        df.columns = [c.strip().lower() for c in df.columns]
-        if not {"source", "target"} <= set(df.columns):
-            raise ValueError("CSV harus punya kolom 'source' dan 'target'.")
-        edges = list(zip(df["source"].astype(str), df["target"].astype(str)))
-    edges = sorted({(u, v) for u, v in edges if u != v})
-    if not edges:
-        raise ValueError("File tidak berisi edge.")
-    return {"source": "upload", "seed": file.name, "edges": edges, "pages": [], "depth_of": depth_of,
-            "max_depth": None}
-
-
 # ============================================================================ Graph & PageRank
-def build_graph(edges, level, depth_of):
+def build_graph(edges, depth_of):
+    """Graph level domain: URL digabung per domain, tautan internal domain dibuang."""
     G = nx.DiGraph()
-    node_depth = {}
-    if level == LEVEL_DOMAIN:
-        for u, v in edges:
-            a, b = domain_of(u), domain_of(v)
-            if a != b:
-                G.add_edge(a, b)
-        for url, d in depth_of.items():
-            dom = domain_of(url)
-            node_depth[dom] = min(d, node_depth.get(dom, d))
-    else:
-        G.add_edges_from(edges)
-        node_depth = dict(depth_of)
-    return G, node_depth
+    node_depth, internal = {}, defaultdict(int)
+    for u, v in edges:
+        a, b = domain_of(u), domain_of(v)
+        if a != b:
+            G.add_edge(a, b)
+        else:
+            internal[a] += 1          # tautan di dalam domain sendiri (dihitung, tidak jadi edge)
+    for url, d in depth_of.items():
+        dom = domain_of(url)
+        node_depth[dom] = min(d, node_depth.get(dom, d))
+    G.add_nodes_from(node_depth)      # domain seed tetap tampil walau hanya punya tautan internal
+    return G, node_depth, internal
 
 
 def pagerank_power(G, damping=0.85, tol=1e-10, max_iter=200):
     nodes = list(G.nodes())
     n = len(nodes)
     idx = {u: i for i, u in enumerate(nodes)}
-    src = np.array([idx[u] for u, _ in G.edges()])
-    dst = np.array([idx[v] for _, v in G.edges()])
+    src = np.array([idx[u] for u, _ in G.edges()], dtype=int)
+    dst = np.array([idx[v] for _, v in G.edges()], dtype=int)
     out_deg = np.bincount(src, minlength=n).astype(float)
     M = csr_matrix((1.0 / out_deg[src], (dst, src)), shape=(n, n))
     dangling = out_deg == 0
@@ -231,10 +222,10 @@ def detect_communities(G, seed=42):
 
 
 @st.cache_data(show_spinner="Menghitung PageRank & komunitas…")
-def analyze(edges, depth_items, level, damping, viewer_nodes):
+def analyze(edges, depth_items, damping, viewer_nodes):
     depth_of = dict(depth_items)
-    G, node_depth = build_graph(edges, level, depth_of)
-    if G.number_of_edges() == 0:
+    G, node_depth, internal = build_graph(edges, depth_of)
+    if G.number_of_nodes() == 0:
         return None
     pr, iters, history = pagerank_power(G, damping)
     ref = nx.pagerank(G, alpha=damping, tol=1e-10)
@@ -243,18 +234,19 @@ def analyze(edges, depth_items, level, damping, viewer_nodes):
     # komunitas dihitung pada subgraph yang dikirim ke viewer
     order = sorted(G.nodes(), key=lambda n: -pr[n])
     H = G.subgraph(order[:viewer_nodes]).copy()
-    H.remove_nodes_from(list(nx.isolates(H)))
+    H.remove_nodes_from([n for n in nx.isolates(H) if node_depth.get(n) != 0])  # seed tidak dibuang
     comm_of, comms = detect_communities(H)
 
     rank = pd.DataFrame({
         "Node": list(pr), "PageRank": list(pr.values()),
         "In-degree": [G.in_degree(n) for n in pr], "Out-degree": [G.out_degree(n) for n in pr],
+        "Tautan internal": [internal.get(n, 0) for n in pr],
         "Kedalaman": [node_depth.get(n) for n in pr],
     }).sort_values("PageRank", ascending=False).reset_index(drop=True)
     rank.insert(0, "Peringkat", rank.index + 1)
 
     viewer = {
-        "meta": {"level": level, "damping": damping, "n_nodes": H.number_of_nodes(),
+        "meta": {"level": LEVEL, "damping": damping, "n_nodes": H.number_of_nodes(),
                  "n_edges": H.number_of_edges()},
         "nodes": [{"id": n, "pagerank": round(float(pr[n]), 8), "in_degree": H.in_degree(n),
                    "out_degree": H.out_degree(n), "community": comm_of[n], "depth": node_depth.get(n)}
@@ -302,52 +294,25 @@ if "__GRAPH_DATA__" not in (VIEWER_DIR / "app.js").read_text(encoding="utf-8"):
     st.stop()
 
 with st.sidebar:
-    st.header("📥 Sumber data")
-    mode = st.radio("Pilih sumber", ["Crawl website baru", "Unggah hasil (CSV / JSON)"], label_visibility="collapsed")
-
-    if mode == "Crawl website baru":
-        st.caption("Masukkan link website di kolom pada halaman utama.")
-        max_depth = st.slider("Kedalaman crawling", 1, 4, 2,
-                              help="1 = hanya halaman seed. 2 = ditambah halaman yang ditautkan seed, dst. "
-                                   "Makin dalam, graph makin besar dan kompleks.")
-        max_pages = st.number_input("Maks halaman dikunjungi", 5, 1000, 60, step=5)
-        max_links = st.number_input("Maks tautan per halaman", 5, 200, 30, step=5)
-        max_per_domain = st.number_input("Maks halaman per domain", 1, 200, 20)
-        follow_external = st.checkbox("Ikuti tautan ke domain lain", True)
-        strip_query = st.checkbox("Abaikan query string (?a=b)", True)
-        respect_robots = st.checkbox("Patuhi robots.txt", True)
-        with st.expander("Lanjutan"):
-            workers = st.slider("Thread paralel", 1, 16, 8)
-            timeout = st.slider("Timeout (detik)", 3, 30, 8)
-            delay = st.slider("Jeda per request (detik)", 0.0, 2.0, 0.0, 0.1)
-        uploaded = None
-    else:
-        uploaded = st.file_uploader("graph_edges.csv atau graph.json", type=["csv", "json"])
-        st.caption("CSV wajib berkolom `source` dan `target` (hasil notebook).")
-
-    st.header("📐 PageRank & tampilan")
-    level = st.radio("Level node graph", [LEVEL_DOMAIN, LEVEL_URL],
-                     help="Untuk file unggahan, pilih level yang sesuai dengan isi file. "
-                          "Data domain tetap aman dipakai dengan 'Halaman (URL)'.")
-    damping = st.slider("Damping factor (d)", 0.50, 0.99, 0.85, 0.01)
-    viewer_nodes = st.slider("Maks node dikirim ke viewer", 50, 1500, 400, 50,
-                             help="Node dengan PageRank tertinggi. Viewer punya slider sendiri untuk menyaring lagi.")
+    st.header("⚙️ Pengaturan")
+    max_depth = st.slider("Kedalaman crawling", 1, 4, 2,
+                          help="1 = hanya halaman seed. 2 = ditambah halaman yang ditautkan seed, dst. "
+                               "Makin dalam, graph makin besar dan crawling makin lama.")
+    st.caption("Level graph: **Domain (antarwebsite)**. Batas halaman, tautan, dan domain diset maksimal.")
 
 # ---- input link di halaman utama
-run, seed = False, ""
-if mode == "Crawl website baru":
-    st.markdown("##### 1. Masukkan link website")
-    with st.form("crawl_form", border=False):
-        c_in, c_btn = st.columns([5, 1])
-        seed = c_in.text_input("Link website", "https://id.wikipedia.org/wiki/PageRank",
-                               placeholder="https://contoh.com  atau  contoh.com", label_visibility="collapsed")
-        run = c_btn.form_submit_button("🚀 Mulai analisis", type="primary", use_container_width=True)
+st.markdown("##### 1. Masukkan link website")
+with st.form("crawl_form", border=False):
+    c_in, c_btn = st.columns([5, 1])
+    seed = c_in.text_input("Link website", "https://id.wikipedia.org/wiki/PageRank",
+                           placeholder="https://contoh.com  atau  contoh.com", label_visibility="collapsed")
+    run = c_btn.form_submit_button("🚀 Mulai analisis", type="primary", use_container_width=True)
 
-# ---- ambil / simpan hasil ke session_state
+# ---- crawl & simpan hasil ke session_state
 if run:
-    cfg = dict(seed=seed, max_depth=max_depth, max_pages=int(max_pages), max_links=int(max_links),
-               max_per_domain=int(max_per_domain), follow_external=follow_external, strip_query=strip_query,
-               respect_robots=respect_robots, workers=workers, timeout=timeout, delay=delay)
+    cfg = dict(seed=seed, max_depth=max_depth, max_pages=MAX_PAGES, max_links=MAX_LINKS,
+               max_per_domain=MAX_PER_DOMAIN, follow_external=FOLLOW_EXTERNAL, strip_query=STRIP_QUERY,
+               respect_robots=RESPECT_ROBOTS, workers=WORKERS, timeout=TIMEOUT, delay=DELAY)
     with st.status("Menelusuri website dan mengekstraksi tautan…", expanded=True) as status:
         def on_progress(done, total, crawled, n_edges):
             st.write(f"Level {done}/{total} selesai · {crawled} halaman dikunjungi · {n_edges} tautan ditemukan")
@@ -361,25 +326,15 @@ if run:
             status.update(label="Crawling gagal", state="error")
             st.error(str(e))
 
-if uploaded is not None:
-    key = (uploaded.name, uploaded.size)
-    if st.session_state.get("upload_key") != key:
-        try:
-            st.session_state["result"] = parse_upload(uploaded)
-            st.session_state["upload_key"] = key
-        except Exception as e:  # noqa: BLE001
-            st.error(f"Gagal membaca file: {e}")
-
 result = st.session_state.get("result")
 if not result:
     st.info("Masukkan link website di atas lalu klik **Mulai analisis**. Atur kedalaman crawling di sidebar.")
     st.stop()
 
 # ---- analisis
-res = analyze(tuple(result["edges"]), tuple(sorted(result["depth_of"].items())), level, damping, viewer_nodes)
+res = analyze(tuple(result["edges"]), tuple(sorted(result["depth_of"].items())), DAMPING, VIEWER_NODES)
 if res is None:
-    st.warning("Tidak ada tautan antar node. Coba naikkan kedalaman, aktifkan 'Ikuti tautan ke domain lain', "
-               "atau ganti level ke Halaman (URL).")
+    st.warning("Tidak ada tautan antar website. Coba naikkan kedalaman crawling atau gunakan website seed lain.")
     if result["pages"]:
         st.dataframe(pd.DataFrame(result["pages"]))
     st.stop()
@@ -396,14 +351,15 @@ c4.metric("Kepadatan graph", f"{res['density']:.4f}")
 c5.metric("Iterasi PageRank", res["iters"])
 
 top = rank.iloc[0]
-noun = "website" if level == LEVEL_DOMAIN else "halaman"
 others = ", ".join(f"**{r.Node}**" for r in rank.iloc[1:3].itertuples())
-st.success(f"🏆 **Kesimpulan:** {noun} dengan tingkat kepentingan tertinggi adalah **{top['Node']}** "
-           f"(PageRank {top['PageRank']:.5f}), dirujuk oleh {int(top['In-degree'])} {noun} lain. "
+st.success(f"🏆 **Kesimpulan:** website dengan tingkat kepentingan tertinggi adalah **{top['Node']}** "
+           f"(PageRank {top['PageRank']:.5f}), dirujuk oleh {int(top['In-degree'])} website lain. "
            + (f"Disusul {others}." if others else ""))
+if res["n_edges"] == 0:
+    st.warning("Tidak ada tautan ke domain lain. Semua tautan yang ditemukan berada di domain yang sama "
+               "(lihat kolom **Tautan internal** di tab Ranking), atau halaman gagal dibuka (lihat tab Data).")
 if res["n_nodes"] < 8:
-    st.info("Graph masih sangat kecil. Naikkan kedalaman crawling, aktifkan 'Ikuti tautan ke domain lain', "
-            "atau naikkan batas halaman agar hubungan antarwebsite lebih lengkap.")
+    st.info("Graph masih sangat kecil. Naikkan kedalaman crawling agar hubungan antarwebsite lebih lengkap.")
 
 tab_graph, tab_rank, tab_data, tab_info = st.tabs(["🕸️ Graph", "🏅 Ranking", "🗂️ Data", "📖 Penjelasan"])
 
@@ -438,18 +394,20 @@ with tab_data:
     st.dataframe(edge_df, hide_index=True)
 
 with tab_info:
-    depth_txt = result["max_depth"] if result["max_depth"] is not None else "-"
     st.markdown(f"""
 **Alur sistem**
-1. **Crawling (BFS):** dari seed, ambil semua tag `<a href>`, normalisasi URL, lalu kunjungi tautan baru level demi level (kedalaman **{depth_txt}**).
-2. **Graph berarah:** tiap tautan A → B menjadi edge. Pada level *Domain*, URL digabung per domain dan tautan internal dibuang.
-3. **PageRank:** `PR(j) = (1 − d)/N + d · Σ PR(i)/Out(i)` untuk semua i yang menaut ke j, dengan d = **{damping}**.
+1. **Crawling (BFS):** dari seed, ambil semua tag `<a href>`, normalisasi URL, lalu kunjungi tautan baru level demi level (kedalaman **{result['max_depth']}**).
+2. **Graph berarah:** tiap tautan A → B menjadi edge. URL digabung per domain dan tautan internal domain dibuang.
+3. **PageRank:** `PR(j) = (1 − d)/N + d · Σ PR(i)/Out(i)` untuk semua i yang menaut ke j, dengan d = **{DAMPING}**.
    Node tanpa tautan keluar (dangling) membagi skornya merata ke semua node. Iterasi berhenti saat perubahan total < 1e-10.
 4. **Komunitas:** dideteksi dengan algoritma Louvain dan dipakai untuk mewarnai graph.
 
 **Validasi:** selisih maksimum dengan `networkx.pagerank` = `{res['max_diff']:.2e}`.
 
-**Tentang kedalaman:** jumlah halaman tumbuh eksponensial terhadap kedalaman. Batas halaman, tautan per halaman,
-dan halaman per domain menjaga agar crawling tetap cepat. Hormati kebijakan situs target (robots.txt).
+**Tentang kedalaman:** jumlah halaman tumbuh eksponensial terhadap kedalaman. Batas crawling diset maksimal
+({MAX_PAGES} halaman, {MAX_LINKS} tautan/halaman, {MAX_PER_DOMAIN} halaman/domain), jadi kedalaman 3–4 bisa memakan waktu lama.
+Hormati kebijakan situs target (robots.txt).
+
+**Catatan:** tautan di dalam domain yang sama (mis. karir.trunojoyo.ac.id → karir.trunojoyo.ac.id) tidak menjadi edge pada level domain, tetapi dihitung di kolom *Tautan internal*.
 """)
     st.line_chart(pd.DataFrame({"Delta konvergensi": res["history"]}))

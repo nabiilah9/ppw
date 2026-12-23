@@ -1,0 +1,12 @@
+{
+  "tahun_mulai": 2021,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"Automatic Essay Scoring\" OR \"Automated Essay Scoring\" OR \"Automatic Short Answer Scoring\" OR \"Automated Short Answer Scoring\" OR \"Automated Short Answer Grading\" OR \"Essay Assessment\" OR \"Automated Writing Evaluation\" OR \"Short Answer Assessment\") AND (\"Semantic Similarity\" OR \"Cosine Similarity\" OR \"Semantic Textual Similarity\" OR \"Sentence Embedding\" OR \"Text Embedding\" OR \"Word Embedding\" OR \"Transformer\" OR \"BERT\" OR \"Sentence-BERT\" OR \"Large Language Model\" OR \"Pre-trained Language Model\" OR \"TF-IDF\" OR \"Word2Vec\" OR \"Machine Learning\" OR \"Deep Learning\") AND (\"Student Answer\" OR \"Student Response\" OR \"Reference Answer\" OR \"Model Answer\" OR \"Answer Key\" OR \"Indonesian Language\" OR \"Bahasa Indonesia\")) AND PUBYEAR > 2020 AND PUBYEAR < 2027 AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(\"land use\" OR \"land cover\" OR LULC OR \"crop classification\" OR \"crop mapping\" OR \"plantation mapping\") AND TS=(\"cloud cover\" OR \"cloud contamination\" OR \"cloud-prone\" OR \"cloud removal\" OR SAR OR \"Sentinel-1\") AND TS=(\"machine learning\" OR \"deep learning\" OR \"random forest\" OR \"support vector\" OR CNN OR \"U-Net\" OR LSTM OR transformer*) AND TS=(agricultur* OR plantation* OR \"oil palm\" OR rubber OR paddy OR rice)",
+  "sciencedirect": [
+    {
+      "title": "\"automatic essay scoring\" OR \"automated essay scoring\" OR \"automatic short answer scoring\" OR \"automated short answer scoring\" OR \"essay assessment\" OR \"automated writing evaluation\"",
+      "qs": "(\"semantic similarity\" OR \"cosine similarity\" OR \"sentence embedding\" OR \"text embedding\" OR Transformer OR BERT OR \"machine learning\" OR \"deep learning\") AND (\"student answer\" OR \"student response\" OR \"reference answer\" OR \"model answer\" OR \"answer key\" OR Indonesian OR \"Bahasa Indonesia\")"
+    }
+  ]
+}
